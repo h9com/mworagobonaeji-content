@@ -10,8 +10,28 @@ SRC = ROOT / "src" / "phrases"
 OUT = ROOT / "public" / "v1" / "packs" / "phrases.json"
 
 # 카드 합성 규칙(디자인 가이드 v1): 글자 폭 1080-64*2=952px, 문구 최소 56px, 최대 3줄.
-CARD_WIDTH_PX, MIN_FONT_PX, MAX_LINES = 952, 56, 3
-CHARS_PER_LINE = CARD_WIDTH_PX // MIN_FONT_PX  # 한글 1자 ≈ 글자 크기 폭 → 17자
+MAX_LINES = 3
+# 디자인 가이드 v2 합성 규칙: 테마별 글자 폭(px)과 자동 축소 최소 글자 크기(px)
+THEME_FIT = {"warm": (952, 64), "formal": (888, 64), "light": (888, 96)}
+
+NARROW = set(" .,?!·'\"()")
+def text_em(s):
+    """글자 폭을 em으로 어림한다. 한글·영문 1em, 공백·문장부호 0.35em."""
+    return sum(0.35 if ch in NARROW else 1.0 for ch in s)
+
+def card_lines(body, width_px, font_px):
+    """단어 단위 줄바꿈으로 카드 줄 수를 센다. 문구 안의 줄바꿈(\\n)은 그대로 줄을 나눈다."""
+    cap = width_px / font_px
+    n = 0
+    for line in body.split("\n"):
+        cur, k = 0.0, 1
+        for w in line.split(" "):
+            wl = text_em(w)
+            if cur == 0: cur = wl
+            elif cur + 0.35 + wl <= cap: cur += 0.35 + wl
+            else: k += 1; cur = wl
+        n += k
+    return n
 TEXT_ONLY_MAX = 120
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 PLACEHOLDER = re.compile(r"\{[^}]*\}")
@@ -34,6 +54,7 @@ def main(check_only=False):
     rel = load(SRC / "_relations.yaml")["relations"]
     occ = load(SRC / "_occasions.yaml")["occasions"]
     rel_ids = [r["id"] for r in rel]
+    rel_by = {r["id"]: r for r in rel}
     occ_by = {o["id"]: o for o in occ}
     phrases, seen = [], set()
 
@@ -69,9 +90,10 @@ def main(check_only=False):
                     if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
                     if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")
                 else:
-                    lines = sum(max(1, math.ceil(len(l) / CHARS_PER_LINE)) for l in body.split("\n"))
+                    width, min_px = THEME_FIT[rel_by[rid]["theme"]]
+                    lines = card_lines(body, width, min_px)
                     if lines > MAX_LINES:
-                        warnings.append(f"{where}: 카드에서 {lines}줄 (최소 글자 크기 기준) → '{body.replace(chr(10),' / ')}'")
+                        errors.append(f"{where}: {rel_by[rid]['theme']} 카드 최소 {min_px}px에서 {lines}줄 (한 줄 약 {width / min_px:.1f}em) → '{body.replace(chr(10),' / ')}'")
                 tone = tone or guess_tone(body)
                 if tone not in TONES: errors.append(f"{where}: tone은 {TONES} 중 하나")
                 entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "text": text}

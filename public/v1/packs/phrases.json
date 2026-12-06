@@ -1947,7 +1947,7 @@
    "occasion": "chuseok",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 풍성한 한가위 보내세요.\n오가는 길 조심하시고요.",
+   "text": "{name} 풍성한 한가위\n보내세요.\n오가는 길 조심해요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -2506,7 +2506,7 @@
    "occasion": "get_well",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 약 잘 먹고 무리하지 마.\n필요한 거 있으면 바로 연락해.",
+   "text": "{name} 약 잘 먹고 쉬어.\n필요한 거 있으면\n바로 연락해.",
    "imageSub": [
     "get_well",
     "tea",
@@ -2518,7 +2518,7 @@
    "occasion": "get_well",
    "relation": "boss",
    "tone": "formal",
-   "text": "{name} 편찮으시다는 소식 들었습니다.\n하루빨리 쾌차하시길 바랍니다.",
+   "text": "{name} 편찮으시다고 들었습니다.\n하루빨리 쾌차하십시오.",
    "imageSub": [
     "get_well",
     "tea",
@@ -2590,7 +2590,7 @@
    "occasion": "get_well",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 빨리 나아서 건강하게 봐요.\n필요한 거 있으면 말해요.",
+   "text": "{name} 얼른 나아서 봐요.\n필요한 거 있으면\n말해요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -2602,7 +2602,7 @@
    "occasion": "get_well",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 다들 걱정하고 있어요.\n무리하지 말고 쉬어요.",
+   "text": "{name} 다들 걱정해요.\n무리 말고 쉬어요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -2751,7 +2751,7 @@
    "occasion": "long_time",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 잘 지내요?\n문득 같이 일하던 때가 생각나서 연락해요.",
+   "text": "{name} 잘 지내요?\n같이 일하던 때가\n생각나서요.",
    "imageSub": [
     "tea",
     "flower"
@@ -2773,7 +2773,7 @@
    "occasion": "long_time",
    "relation": "client",
    "tone": "formal",
-   "text": "{name} 요즘 어떻게 지내시는지 궁금해 연락드렸습니다.\n가까운 시일에 한번 뵙겠습니다.",
+   "text": "{name} 요즘 어떻게 지내시는지\n궁금해 연락드렸습니다.\n조만간 한번 뵙겠습니다.",
    "imageSub": [
     "tea",
     "flower"
@@ -3070,7 +3070,7 @@
    "occasion": "new_year",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 새해에도 건강 잘 챙기고\n하는 일 다 잘되길 바란다.",
+   "text": "{name} 새해에도 건강하고\n하는 일 다 잘되길.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -3166,7 +3166,7 @@
    "occasion": "new_year",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 같이 잘해 봐요.",
+   "text": "{name} 새해 복 많이\n받으세요.\n올해도 잘해 봐요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -3178,7 +3178,7 @@
    "occasion": "new_year",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 작년에 함께해 줘서 든든했어요.\n새해에도 잘 부탁해요.",
+   "text": "{name} 작년에 든든했어요.\n새해에도\n잘 부탁해요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -3190,7 +3190,7 @@
    "occasion": "new_year",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 올해는 야근은 줄고 좋은 일은 늘어나길 바라요.\n새해 복 많이 받으세요.",
+   "text": "{name} 올해는 야근 줄고\n좋은 일만 늘길 바라요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -3578,7 +3578,7 @@
    "occasion": "promotion",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 승진 진심으로 축하해요.\n앞으로가 더 기대돼요.",
+   "text": "{name} 승진 축하해요.\n앞으로가 더\n기대돼요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -3622,7 +3622,7 @@
    "occasion": "promotion",
    "relation": "client",
    "tone": "formal",
-   "text": "{name} 새 보직 진심으로 축하드립니다.\n늘 좋은 일만 있으시길 바랍니다.",
+   "text": "{name} 새 보직 축하드립니다.\n늘 좋은 일만\n있으시길 바랍니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -3941,7 +3941,7 @@
    "occasion": "seollal",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 떡국 먹고 한 살 더 먹어도\n우린 아직 젊다. 새해 복 많이 받아.",
+   "text": "{name} 떡국 더 먹어도\n우린 아직 젊다.\n새해 복 많이 받아.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -4037,7 +4037,7 @@
    "occasion": "seollal",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 새해 복 많이 받으세요.\n오가는 길 조심하시고요.",
+   "text": "{name} 새해 복 많이\n받으세요.\n오가는 길 조심해요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -4217,7 +4217,7 @@
    "occasion": "teachers_day",
    "relation": "kids_teacher",
    "tone": "formal",
-   "text": "{name} 스승의 날 감사 인사드립니다.\n늘 아이를 따뜻하게 살펴 주셔서\n감사합니다.",
+   "text": "{name} 아이를 늘 따뜻하게\n살펴 주셔서\n감사합니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -4437,7 +4437,7 @@
    "occasion": "thanks",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 늘 챙겨 줘서 고마워요.\n다음엔 제가 커피 살게요.",
+   "text": "{name} 늘 고마워요.\n다음 커피는\n제가 살게요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -4536,7 +4536,7 @@
    "occasion": "wedding",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 결혼 진심으로 축하해.\n둘이 오래오래 행복하게 살아.",
+   "text": "{name} 결혼 축하해.\n둘이 오래오래\n행복하게 살아.",
    "imageSub": [
     "wedding",
     "flower"
@@ -4547,7 +4547,7 @@
    "occasion": "wedding",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 드디어 가는구나. 축하한다.\n좋은 사람 만나서 내가 다 기쁘다.",
+   "text": "{name} 드디어 가는구나.\n좋은 사람 만나서\n내가 다 기쁘다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -4668,7 +4668,7 @@
    "occasion": "wedding",
    "relation": "coworker",
    "tone": "polite",
-   "text": "{name} 결혼 진심으로 축하해요.\n신혼여행 잘 다녀와요. 일은 걱정 말고요.",
+   "text": "{name} 결혼 축하해요.\n신혼여행 잘 다녀와요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -4701,7 +4701,7 @@
    "occasion": "wedding",
    "relation": "client",
    "tone": "formal",
-   "text": "{name} 결혼을 진심으로 축하드립니다.\n두 분의 앞날에 행복이 가득하길 바랍니다.",
+   "text": "{name} 결혼을 진심으로\n축하드립니다.\n늘 행복하시길 바랍니다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -4816,7 +4816,7 @@
    "occasion": "year_end",
    "relation": "friend",
    "tone": "casual",
-   "text": "{name} 올해도 같이 웃어 줘서 고마웠어.\n남은 며칠 잘 마무리하자.",
+   "text": "{name} 올해도 같이 웃어 줘서\n고마웠어.",
    "imageSub": [
     "year_end",
     "snow",
