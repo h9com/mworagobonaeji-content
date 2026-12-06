@@ -21,9 +21,9 @@ from PIL import Image
 SCHEMA = 1
 CARD_W, CARD_H = 1080, 1350
 MAX_WEBP_BYTES = 150 * 1024
-TEXT_ZONES = {"top", "bottom"}
+TEXT_AREAS = {"top", "bottom"}
+THEMES = {"warm", "formal"}
 TEXT_TONES = {"dark", "light"}
-CATEGORIES = {"daily", "holiday", "family_event", "care"}
 PLACEHOLDER = re.compile(r"\{([^}]*)\}")
 
 
@@ -56,14 +56,14 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         if not iid or iid in result:
             errors.append(f"{where}: id가 없거나 중복")
             continue
-        if m.get("textZone") not in TEXT_ZONES:
-            errors.append(f"{where}: textZone은 top|bottom")
+        if m.get("textArea") not in TEXT_AREAS:
+            errors.append(f"{where}: textArea는 top|bottom")
         if m.get("textTone") not in TEXT_TONES:
             errors.append(f"{where}: textTone은 dark|light")
-        if m.get("category") not in CATEGORIES:
-            errors.append(f"{where}: category는 {sorted(CATEGORIES)} 중 하나")
-        if m.get("category") == "family_event" and "조문" in (m.get("tags") or []):
-            errors.append(f"{where}: 조문 이미지는 만들지 않습니다 (문구만)")
+        if m.get("theme") not in THEMES:
+            errors.append(f"{where}: theme은 warm|formal (light는 배경 파일 없음)")
+        if "character" in m or "hasCharacter" in m:
+            errors.append(f"{where}: 캐릭터는 쓰지 않습니다 (character 필드 삭제)")
         path = src / "images" / str(m.get("file", ""))
         if not path.is_file():
             errors.append(f"{where}: 파일 없음 {path}")
@@ -86,42 +86,27 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
             "file": name,
             "w": CARD_W,
             "h": CARD_H,
-            "category": m.get("category"),
-            "tags": m.get("tags") or [],
-            "textZone": m.get("textZone"),
+            "theme": m.get("theme"),
+            "textArea": m.get("textArea"),
             "textTone": m.get("textTone"),
-            "hasCharacter": bool(m.get("hasCharacter", False)),
+            "sub": m.get("sub") or [],
         }
+        if m.get("defaultText"):
+            result[iid]["defaultText"] = m["defaultText"]
     return result
 
 
-def build_phrases(src: Path, errors: list[str]) -> dict:
-    merged = {"occasions": [], "relations": [], "tips": [], "phrases": []}
-    for f in sorted((src / "phrases").glob("*.yaml")):
-        data = load_yaml(f)
-        for k in merged:
-            merged[k].extend(data.get(k) or [])
-    occ = {o["id"]: o for o in merged["occasions"]}
-    rel = {r["id"] for r in merged["relations"]}
-    seen = set()
-    for p in merged["phrases"]:
-        where = f"phrases[{p.get('id')}]"
-        if p.get("id") in seen:
-            errors.append(f"{where}: id 중복")
-        seen.add(p.get("id"))
-        if p.get("occasion") not in occ:
-            errors.append(f"{where}: 없는 occasion {p.get('occasion')}")
-        if p.get("relation") not in rel:
-            errors.append(f"{where}: 없는 relation {p.get('relation')}")
-        bad = [x for x in PLACEHOLDER.findall(p.get("text", "")) if x != "name"]
-        if bad:
-            errors.append(f"{where}: {{name}} 외 자리표시자 금지: {bad}")
-        if occ.get(p.get("occasion"), {}).get("textOnly") and p.get("imageTags"):
-            errors.append(f"{where}: 텍스트 전용 날({p.get('occasion')})에는 imageTags를 두지 않음")
-    for t in merged["tips"]:
-        if t.get("occasion") not in occ or t.get("relation") not in rel:
-            errors.append(f"tips: 없는 occasion/relation {t}")
-    return merged
+def build_phrases(root: Path, errors: list[str]) -> Path | None:
+    """문구는 콘텐츠방의 scripts/build_phrases.py가 검증·생성한다 (public/v1/packs/phrases.json)."""
+    import subprocess
+    script = Path(__file__).with_name("build_phrases.py")
+    r = subprocess.run([sys.executable, str(script)], capture_output=True, text=True)
+    sys.stdout.write(r.stdout)
+    sys.stderr.write(r.stderr)
+    if r.returncode != 0:
+        errors.append("문구 검증 실패 (build_phrases.py 출력 참고)")
+        return None
+    return root / "v1" / "packs" / "phrases.json"
 
 
 def build_pack(path: Path, images: dict, errors: list[str], kind: str) -> dict:
@@ -163,12 +148,18 @@ def main() -> int:
     errors: list[str] = []
 
     images = build_images(src, out, errors)
-    phrases = build_phrases(src, errors)
     packs = []
-    for f in sorted((src / "daily").glob("*.yaml")):
+    # daily/YYYY-MM.yaml만 날짜 팩 (texts.yaml 같은 문구 원본은 제외)
+    for f in sorted((src / "daily").glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].yaml")):
         packs.append(build_pack(f, images, errors, "daily"))
+    # 시즌팩은 images 목록이 있는 파일만 (calendar-plan.yaml 같은 계획 문서는 제외)
     for f in sorted((src / "seasons").glob("*.yaml")):
-        packs.append(build_pack(f, images, errors, "season"))
+        if "images" in load_yaml(f):
+            packs.append(build_pack(f, images, errors, "season"))
+
+    phrases_path = build_phrases(root, errors) if root.resolve() == (Path(__file__).resolve().parent.parent / "public") else None
+    if phrases_path is None and not errors:
+        errors.append("--out은 public이어야 합니다 (build_phrases.py 출력 위치와 맞춤)")
 
     if errors:
         print("검증 실패:", file=sys.stderr)
@@ -181,7 +172,7 @@ def main() -> int:
         rel = f"packs/{p['id']}.json"
         digest = write_json(out / rel, p)
         manifest_packs.append({k: p[k] for k in ("id", "type", "activeFrom", "activeTo")} | {"url": rel, "sha256": digest})
-    digest = write_json(out / "packs/phrases.json", phrases)
+    digest = hashlib.sha256(phrases_path.read_bytes()).hexdigest()
     manifest_packs.append({"id": "phrases", "type": "phrases", "url": "packs/phrases.json", "sha256": digest})
 
     calendars = []
@@ -210,7 +201,8 @@ def main() -> int:
         "notice": None,
     }
     write_json(out / "manifest.json", manifest)
-    print(f"완료: 이미지 {len(images)}장, 팩 {len(packs)}개, 문구 {len(phrases['phrases'])}개, 달력 {len(calendars)}년")
+    n_phrases = len(json.loads(phrases_path.read_text(encoding="utf-8")).get("phrases", []))
+    print(f"완료: 이미지 {len(images)}장, 팩 {len(packs)}개, 문구 {n_phrases}개, 달력 {len(calendars)}년")
     return 0
 
 

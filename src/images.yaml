@@ -1,10 +1,10 @@
-# 배경 메타. 디자인 가이드 v1 "카드 합성 규칙" 기준.
-# textZone: top(0~405px) | bottom(945~1350px)   textTone: dark | light
+# 배경 메타. 기술 설계 v1 필드 기준(콘텐츠방 확정). 캐릭터 없음.
+# theme: warm(정물 사진) | formal(종이 질감). light 테마는 앱이 그리므로 배경 파일이 없다.
+# textArea: top(0~405px) | bottom(945~1350px)   textTone: dark(#1C1C1E) | light(흰 글자 + 그림자)
 images:
   - id: sample-daily-01
     file: sample-daily-01.png
-    category: daily
-    tags: [아침, 겨울]
-    textZone: top
+    theme: warm
+    textArea: top
     textTone: dark
-    hasCharacter: false
+    sub: [morning, winter]

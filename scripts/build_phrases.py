@@ -1,0 +1,92 @@
+"""src/phrases/*.yaml → public/v1/packs/phrases.json (기술 설계 v1 스키마) 생성 + 검증.
+
+사용: python3 scripts/build_phrases.py [--check]   (--check: 검증만, 파일 안 씀)
+오류가 하나라도 있으면 종료 코드 1. 경고는 카드에서 줄이 넘칠 수 있는 문구.
+"""
+import json, re, sys, pathlib, math, yaml
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SRC = ROOT / "src" / "phrases"
+OUT = ROOT / "public" / "v1" / "packs" / "phrases.json"
+
+# 카드 합성 규칙(디자인 가이드 v1): 글자 폭 1080-64*2=952px, 문구 최소 56px, 최대 3줄.
+CARD_WIDTH_PX, MIN_FONT_PX, MAX_LINES = 952, 56, 3
+CHARS_PER_LINE = CARD_WIDTH_PX // MIN_FONT_PX  # 한글 1자 ≈ 글자 크기 폭 → 17자
+TEXT_ONLY_MAX = 120
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
+PLACEHOLDER = re.compile(r"\{[^}]*\}")
+
+def load(p):
+    return yaml.safe_load(p.read_text(encoding="utf-8"))
+
+def main(check_only=False):
+    errors, warnings = [], []
+    rel = load(SRC / "_relations.yaml")["relations"]
+    occ = load(SRC / "_occasions.yaml")["occasions"]
+    rel_ids = [r["id"] for r in rel]
+    occ_by = {o["id"]: o for o in occ}
+    phrases, seen = [], set()
+
+    for f in sorted(SRC.glob("[!_]*.yaml")):
+        doc = load(f)
+        oid = doc["occasion"]
+        if oid not in occ_by:
+            errors.append(f"{f.name}: 알 수 없는 occasion '{oid}'"); continue
+        o = occ_by[oid]
+        for rid, items in doc["phrases"].items():
+            if rid not in rel_ids:
+                errors.append(f"{f.name}: 알 수 없는 relation '{rid}'"); continue
+            for num, text in items.items():
+                pid = f"ph_{oid}_{rid}_{num}"
+                where = f"{f.name} {rid}/{num}"
+                if pid in seen: errors.append(f"{where}: 중복 ID {pid}")
+                seen.add(pid)
+                if not isinstance(text, str) or not text.strip():
+                    errors.append(f"{where}: 빈 문구"); continue
+                for ph in PLACEHOLDER.findall(text):
+                    if ph != "{name}": errors.append(f"{where}: {{name}} 외 자리표시자 {ph}")
+                if "{name}" in text and not text.startswith("{name} "):
+                    errors.append(f"{where}: {{name}}은 맨 앞 + 공백 한 칸으로만")
+                if text.count("{name}") > 1: errors.append(f"{where}: {{name}} 두 번")
+                body = text.replace("{name} ", "", 1)
+                if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
+                if o["textOnly"]:
+                    if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
+                    if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")
+                else:
+                    lines = sum(max(1, math.ceil(len(l) / CHARS_PER_LINE)) for l in body.split("\n"))
+                    if lines > MAX_LINES:
+                        warnings.append(f"{where}: 카드에서 {lines}줄 (최소 글자 크기 기준) → '{body.replace(chr(10),' / ')}'")
+                entry = {"id": pid, "occasion": oid, "relation": rid, "text": text}
+                if not o["textOnly"]: entry["imageSub"] = o.get("imageSub", [])
+                phrases.append(entry)
+
+    tips = []
+    for t in load(SRC / "_tips.yaml")["tips"]:
+        occs = list(occ_by) if t["occasion"] == "*" else [t["occasion"]]
+        rels = rel_ids if t["relations"] == ["*"] else t["relations"]
+        for oc in occs:
+            if oc not in occ_by: errors.append(f"tips: 알 수 없는 occasion {oc}"); continue
+            for r in rels:
+                if r not in rel_ids: errors.append(f"tips: 알 수 없는 relation {r}"); continue
+                # 문구가 실제로 있는 조합에만 팁을 붙인다
+                if any(p["occasion"] == oc and p["relation"] == r for p in phrases):
+                    tips.append({"occasion": oc, "relation": r, "text": t["text"]})
+
+    out = {
+        "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
+        "relations": [{k: r[k] for k in ("id", "name", "honorific")} for r in sorted(rel, key=lambda r: r["order"])],
+        "tips": tips,
+        "phrases": phrases,
+    }
+    for w in warnings: print("경고:", w)
+    for e in errors: print("오류:", e)
+    print(f"문구 {len(phrases)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
+    if errors: sys.exit(1)
+    if not check_only:
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("작성:", OUT.relative_to(ROOT))
+
+if __name__ == "__main__":
+    main("--check" in sys.argv)
