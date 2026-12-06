@@ -1,0 +1,43 @@
+name: 달력 데이터 받기 (천문연)
+
+on:
+  schedule:
+    - cron: "0 0 1 11 *"   # 매년 11월 1일 09:00 KST: 다음 해 달력
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "받을 연도 (공백으로 구분, 예: 2026 2027)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 받기
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          YEARS: ${{ inputs.years }}
+        run: |
+          if [ -z "$YEARS" ]; then YEARS="$(( $(date -u +%Y) + 1 ))"; fi
+          python3 scripts/fetch_calendar.py $YEARS
+      - name: 바뀐 내용을 PR로 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="calendar/$(date -u +%Y%m%d%H%M)"
+          git checkout -b "$branch"
+          git add src/calendar
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "달력 데이터 갱신 (천문연 특일 정보)"
+          git push -u origin "$branch"
+          gh pr create --title "달력 데이터 갱신" --body "천문연 특일 정보 API로 받은 달력입니다. 설·추석 날짜를 확인하고 병합해 주세요." --base main --head "$branch"

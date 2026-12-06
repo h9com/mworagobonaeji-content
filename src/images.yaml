@@ -1,0 +1,10 @@
+# 배경 메타. 디자인 가이드 v1 "카드 합성 규칙" 기준.
+# textZone: top(0~405px) | bottom(945~1350px)   textTone: dark | light
+images:
+  - id: sample-daily-01
+    file: sample-daily-01.png
+    category: daily
+    tags: [아침, 겨울]
+    textZone: top
+    textTone: dark
+    hasCharacter: false
