@@ -112,11 +112,26 @@ def main(check_only=False):
                 if any(p["occasion"] == oc and p["relation"] == r for p in phrases):
                     tips.append({"occasion": oc, "relation": r, "text": t["text"]})
 
+    # 2차 이후(release != 1) 날의 문구는 검사만 하고 내보내지 않는다
+    released = {o["id"] for o in occ if o["release"] == 1}
+    phrases = [p for p in phrases if p["occasion"] in released]
+    tips = [t for t in tips if t["occasion"] in released]
+
+    sayings = []
+    for sy in load(SRC / "_sayings.yaml")["sayings"]:
+        for u in sy["use"]:
+            if u != "daily" and u not in occ_by: errors.append(f"sayings {sy['id']}: 알 수 없는 use {u}")
+        if sy["kind"] == "classic" and not sy.get("source"): errors.append(f"sayings {sy['id']}: 고전 구절은 source 필수")
+        use = [u for u in sy["use"] if u == "daily" or u in released]
+        if use:
+            sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)} | {"use": use})
+
     out = {
         "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
         "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
         "tips": tips,
         "phrases": phrases,
+        "sayings": sayings,  # 선택 필드(PM 결정). 앱은 ignoreUnknownKeys
     }
     from collections import Counter
     tc = Counter((p["relation"], p["tone"]) for p in phrases)
@@ -124,7 +139,7 @@ def main(check_only=False):
         print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
     for w in warnings: print("경고:", w)
     for e in errors: print("오류:", e)
-    print(f"문구 {len(phrases)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
+    print(f"문구 {len(phrases)}개, 사자성어·구절 {len(sayings)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
     if errors: sys.exit(1)
     if not check_only:
         OUT.parent.mkdir(parents=True, exist_ok=True)

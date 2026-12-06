@@ -1,6 +1,6 @@
 # 덕담에 쓰는 사자성어·속담·고전 구절. 해설은 직접 작성.
 # 고전 구절은 원문을 직접 번역하고 출처를 적습니다(저자 사후 70년이 훨씬 지난 원문).
-# 앱 스키마에 아직 자리가 없어 빌드에는 넣지 않습니다(PM 요청 중). 문구·시즌팩 작성 때 참고용.
+# 빌드가 phrases.json의 선택 배열 sayings로 내보냅니다(PM 결정). 출시된 날에 쓰이는 것만 나갑니다.
 sayings:
   - { id: sy_01, kind: idiom, hanja: "萬事亨通", text: "만사형통", meaning: "하는 일마다 막힘없이 잘 풀림", use: [new_year, seollal, cheer] }
   - { id: sy_02, kind: idiom, hanja: "所願成就", text: "소원성취", meaning: "바라던 일을 이룸", use: [new_year, seollal] }

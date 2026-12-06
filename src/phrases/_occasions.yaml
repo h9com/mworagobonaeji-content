@@ -18,4 +18,9 @@ occasions:
   - { id: long_time,     name: "오랜만의 안부", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [tea, flower] }
   - { id: thanks,        name: "감사",        group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [thanks, flower] }
   - { id: cheer,         name: "응원·격려",   group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, sunrise] }
-  # 다음 묶음 후보(40대 수요): 출산·돌 축하, 입학·졸업 축하, 개업·이직 축하, 송별·퇴사 인사, 정월대보름·절기
+  # 그다음 후보: 정월대보름·절기, 이사·집들이
+  # 2차 묶음(release: 2): 문구는 미리 써 두고 빌드는 검사만. 출시 범위는 PM 결정
+  - { id: baby,          name: "출산·돌 축하", group: family_event, calendarKey: null, textOnly: false, release: 2, imageSub: [baby, flower] }
+  - { id: school,        name: "입학·졸업 축하", group: family_event, calendarKey: null, textOnly: false, release: 2, imageSub: [school, flower] }
+  - { id: new_start,     name: "개업·이직 축하", group: family_event, calendarKey: null, textOnly: false, release: 2, imageSub: [cheer, flower] }
+  - { id: farewell,      name: "송별·퇴사 인사", group: care, calendarKey: null, textOnly: false, release: 2, imageSub: [thanks, flower] }

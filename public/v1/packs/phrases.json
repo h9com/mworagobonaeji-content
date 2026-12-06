@@ -4955,5 +4955,143 @@
     "tea"
    ]
   }
+ ],
+ "sayings": [
+  {
+   "id": "sy_01",
+   "kind": "idiom",
+   "text": "만사형통",
+   "hanja": "萬事亨通",
+   "meaning": "하는 일마다 막힘없이 잘 풀림",
+   "use": [
+    "new_year",
+    "seollal",
+    "cheer"
+   ]
+  },
+  {
+   "id": "sy_02",
+   "kind": "idiom",
+   "text": "소원성취",
+   "hanja": "所願成就",
+   "meaning": "바라던 일을 이룸",
+   "use": [
+    "new_year",
+    "seollal"
+   ]
+  },
+  {
+   "id": "sy_03",
+   "kind": "idiom",
+   "text": "무병장수",
+   "hanja": "無病長壽",
+   "meaning": "병 없이 오래 삶",
+   "use": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "sy_04",
+   "kind": "idiom",
+   "text": "가화만사성",
+   "hanja": "家和萬事成",
+   "meaning": "집안이 화목하면 모든 일이 잘 이루어짐",
+   "use": [
+    "seollal",
+    "chuseok"
+   ]
+  },
+  {
+   "id": "sy_05",
+   "kind": "idiom",
+   "text": "송구영신",
+   "hanja": "送舊迎新",
+   "meaning": "묵은해를 보내고 새해를 맞이함",
+   "use": [
+    "year_end",
+    "new_year"
+   ]
+  },
+  {
+   "id": "sy_06",
+   "kind": "idiom",
+   "text": "근하신년",
+   "hanja": "謹賀新年",
+   "meaning": "삼가 새해를 축하드림",
+   "use": [
+    "new_year"
+   ]
+  },
+  {
+   "id": "sy_07",
+   "kind": "idiom",
+   "text": "백년해로",
+   "hanja": "百年偕老",
+   "meaning": "부부가 평생 함께 늙어 감",
+   "use": [
+    "wedding"
+   ]
+  },
+  {
+   "id": "sy_08",
+   "kind": "idiom",
+   "text": "일취월장",
+   "hanja": "日就月將",
+   "meaning": "날마다 달마다 나아짐",
+   "use": [
+    "cheer",
+    "promotion"
+   ]
+  },
+  {
+   "id": "sy_09",
+   "kind": "idiom",
+   "text": "용왕매진",
+   "hanja": "勇往邁進",
+   "meaning": "거침없이 힘차게 나아감",
+   "use": [
+    "promotion",
+    "cheer"
+   ]
+  },
+  {
+   "id": "sy_10",
+   "kind": "proverb",
+   "text": "더도 말고 덜도 말고 한가위만 같아라",
+   "meaning": "늘 추석처럼 넉넉하기를 바라는 말",
+   "use": [
+    "chuseok"
+   ]
+  },
+  {
+   "id": "sy_11",
+   "kind": "proverb",
+   "text": "웃으면 복이 온다",
+   "meaning": "늘 웃고 지내면 좋은 일이 찾아옴",
+   "use": [
+    "daily"
+   ]
+  },
+  {
+   "id": "sy_12",
+   "kind": "classic",
+   "text": "벗이 먼 곳에서 찾아오니 이 또한 즐겁지 아니한가",
+   "original": "有朋自遠方來 不亦樂乎",
+   "source": "논어 학이편 (공자)",
+   "use": [
+    "long_time"
+   ]
+  },
+  {
+   "id": "sy_13",
+   "kind": "classic",
+   "text": "덕이 있는 사람은 외롭지 않으니 반드시 이웃이 있다",
+   "original": "德不孤 必有鄰",
+   "source": "논어 이인편 (공자)",
+   "use": [
+    "thanks",
+    "cheer"
+   ]
+  }
  ]
 }
