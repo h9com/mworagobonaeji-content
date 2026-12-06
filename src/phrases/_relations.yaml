@@ -8,7 +8,7 @@ relations:
   - { id: husband_parents, name: "시부모님",      honorific: high, order: 3, defaultTone: polite, theme: warm,  note: "며느리 입장. 정중한 해요체" }
   - { id: siblings,        name: "형제·자매",     honorific: mid,  order: 4, defaultTone: polite, theme: warm,  note: "해요체. 친척·사촌에게도" }
   - { id: friend,          name: "친구",          honorific: low,  order: 5, defaultTone: casual, theme: light,  note: "반말, 가볍고 담백하게" }
-  - { id: boss,            name: "직장 상사",     honorific: high, order: 6, defaultTone: formal, theme: formal,  note: "격식 존댓말(~습니다), 이모티콘 없이" }
+  - { id: boss,            name: "직장 상사",     honorific: high, order: 6, defaultTone: polite, theme: formal,  note: "기본은 공손한 해요체(~세요), 격식 탭에 ~습니다·~십시오. 이모티콘 없이" }
   - { id: coworker,        name: "동료·후배",     honorific: mid,  order: 7, defaultTone: polite, theme: light,  note: "해요체. 선배·동기·후배 모두 어색하지 않게" }
   - { id: client,          name: "거래처·고객",   honorific: high, order: 8, defaultTone: formal, theme: formal,  note: "업무 격식. 회사·관계 유지 톤" }
   - { id: kids_teacher,    name: "아이 선생님",   honorific: high, order: 9, defaultTone: polite, theme: formal,  note: "학부모 입장. 정중한 해요체, 짧게" }

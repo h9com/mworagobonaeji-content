@@ -153,7 +153,7 @@
    "id": "boss",
    "name": "직장 상사",
    "honorific": "high",
-   "defaultTone": "formal",
+   "defaultTone": "polite",
    "theme": "formal"
   },
   {
@@ -1227,6 +1227,18 @@
    ]
   },
   {
+   "id": "ph_birthday_boss_06",
+   "occasion": "birthday",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 생일 진심으로 축하드려요.\n늘 건강하세요.",
+   "imageSub": [
+    "cake",
+    "flower",
+    "smile"
+   ]
+  },
+  {
    "id": "ph_birthday_coworker_01",
    "occasion": "birthday",
    "relation": "coworker",
@@ -1905,6 +1917,19 @@
    ]
   },
   {
+   "id": "ph_chuseok_boss_06",
+   "occasion": "chuseok",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.",
+   "imageSub": [
+    "chuseok",
+    "full_moon",
+    "songpyeon",
+    "persimmon"
+   ]
+  },
+  {
    "id": "ph_chuseok_coworker_01",
    "occasion": "chuseok",
    "relation": "coworker",
@@ -2525,6 +2550,30 @@
    ]
   },
   {
+   "id": "ph_get_well_boss_04",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 일 걱정 마시고\n푹 쉬세요.",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ]
+  },
+  {
+   "id": "ph_get_well_boss_05",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 얼른 나으시길 바랄게요.\n건강하게 뵐게요.",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ]
+  },
+  {
    "id": "ph_get_well_coworker_01",
    "occasion": "get_well",
    "relation": "coworker",
@@ -2681,6 +2730,17 @@
    "relation": "boss",
    "tone": "formal",
    "text": "{name} 그간 잘 지내셨습니까?\n오랜만에 안부 인사드립니다.",
+   "imageSub": [
+    "tea",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_long_time_boss_02",
+   "occasion": "long_time",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 잘 지내셨어요?\n오랜만에 안부 전해요.",
    "imageSub": [
     "tea",
     "flower"
@@ -3481,6 +3541,28 @@
    ]
   },
   {
+   "id": "ph_promotion_boss_04",
+   "occasion": "promotion",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 승진 진심으로 축하드려요.\n앞으로도 많이 배울게요.",
+   "imageSub": [
+    "cheer",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_promotion_boss_05",
+   "occasion": "promotion",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 승진 축하드려요.\n제 일처럼 기뻐요.",
+   "imageSub": [
+    "cheer",
+    "flower"
+   ]
+  },
+  {
    "id": "ph_promotion_coworker_01",
    "occasion": "promotion",
    "relation": "coworker",
@@ -3927,6 +4009,18 @@
    ]
   },
   {
+   "id": "ph_seollal_boss_06",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 새해 복 많이 받으세요.\n올해도 잘 부탁드려요.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
    "id": "ph_seollal_coworker_01",
    "occasion": "seollal",
    "relation": "coworker",
@@ -4317,6 +4411,17 @@
    ]
   },
   {
+   "id": "ph_thanks_boss_04",
+   "occasion": "thanks",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 늘 챙겨 주셔서 감사해요.",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ]
+  },
+  {
    "id": "ph_thanks_coworker_01",
    "occasion": "thanks",
    "relation": "coworker",
@@ -4526,6 +4631,28 @@
    ]
   },
   {
+   "id": "ph_wedding_boss_04",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 자녀분 결혼 진심으로 축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_05",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 집안의 큰 경사 축하드려요.\n두 분 늘 행복하시길 바라요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
    "id": "ph_wedding_coworker_01",
    "occasion": "wedding",
    "relation": "coworker",
@@ -4726,6 +4853,18 @@
    "relation": "boss",
    "tone": "polite",
    "text": "{name} 올 한 해 많이 챙겨 주셔서 감사했어요.\n따뜻한 연말 보내세요.",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ]
+  },
+  {
+   "id": "ph_year_end_boss_04",
+   "occasion": "year_end",
+   "relation": "boss",
+   "tone": "polite",
+   "text": "{name} 올해 정말 고생 많으셨어요.\n새해에도 잘 부탁드려요.",
    "imageSub": [
     "year_end",
     "snow",
