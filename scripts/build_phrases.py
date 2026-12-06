@@ -10,11 +10,41 @@ SRC = ROOT / "src" / "phrases"
 OUT = ROOT / "public" / "v1" / "packs" / "phrases.json"
 
 # 카드 합성 규칙(디자인 가이드 v1): 글자 폭 1080-64*2=952px, 문구 최소 56px, 최대 3줄.
-CARD_WIDTH_PX, MIN_FONT_PX, MAX_LINES = 952, 56, 3
-CHARS_PER_LINE = CARD_WIDTH_PX // MIN_FONT_PX  # 한글 1자 ≈ 글자 크기 폭 → 17자
+MAX_LINES = 3
+# 디자인 가이드 v2 합성 규칙: 테마별 글자 폭(px)과 자동 축소 최소 글자 크기(px)
+THEME_FIT = {"warm": (952, 64), "formal": (888, 64), "light": (888, 96)}
+
+NARROW = set(" .,?!·'\"()")
+def text_em(s):
+    """글자 폭을 em으로 어림한다. 한글·영문 1em, 공백·문장부호 0.35em."""
+    return sum(0.35 if ch in NARROW else 1.0 for ch in s)
+
+def card_lines(body, width_px, font_px):
+    """단어 단위 줄바꿈으로 카드 줄 수를 센다. 문구 안의 줄바꿈(\\n)은 그대로 줄을 나눈다."""
+    cap = width_px / font_px
+    n = 0
+    for line in body.split("\n"):
+        cur, k = 0.0, 1
+        for w in line.split(" "):
+            wl = text_em(w)
+            if cur == 0: cur = wl
+            elif cur + 0.35 + wl <= cap: cur += 0.35 + wl
+            else: k += 1; cur = wl
+        n += k
+    return n
 TEXT_ONLY_MAX = 120
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 PLACEHOLDER = re.compile(r"\{[^}]*\}")
+
+TONES = ("formal", "polite", "casual")  # 격식 · 공손 · 편하게
+
+def guess_tone(body):
+    """문장 끝으로 말투를 정한다. 해요체가 하나라도 있으면 공손, 합쇼체만이면 격식, 나머지는 편하게.
+    애매하면 YAML에서 { tone: ..., text: ... } 로 직접 적는다."""
+    ends = [re.sub(r"[.!?,]+$", "", s.strip()) for s in re.split(r"(?<=[.!?])\s+|\n", body) if s.strip()]
+    if any(e.endswith("요") for e in ends): return "polite"
+    if any(re.search(r"(니다|십시오|시오)$", e) for e in ends): return "formal"
+    return "casual"
 
 def load(p):
     return yaml.safe_load(p.read_text(encoding="utf-8"))
@@ -24,6 +54,7 @@ def main(check_only=False):
     rel = load(SRC / "_relations.yaml")["relations"]
     occ = load(SRC / "_occasions.yaml")["occasions"]
     rel_ids = [r["id"] for r in rel]
+    rel_by = {r["id"]: r for r in rel}
     occ_by = {o["id"]: o for o in occ}
     phrases, seen = [], set()
 
@@ -36,7 +67,12 @@ def main(check_only=False):
         for rid, items in doc["phrases"].items():
             if rid not in rel_ids:
                 errors.append(f"{f.name}: 알 수 없는 relation '{rid}'"); continue
-            for num, text in items.items():
+            for num, item in items.items():
+                tone = None
+                if isinstance(item, dict):
+                    tone, text = item.get("tone"), item.get("text")
+                else:
+                    text = item
                 pid = f"ph_{oid}_{rid}_{num}"
                 where = f"{f.name} {rid}/{num}"
                 if pid in seen: errors.append(f"{where}: 중복 ID {pid}")
@@ -54,10 +90,13 @@ def main(check_only=False):
                     if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
                     if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")
                 else:
-                    lines = sum(max(1, math.ceil(len(l) / CHARS_PER_LINE)) for l in body.split("\n"))
+                    width, min_px = THEME_FIT[rel_by[rid]["theme"]]
+                    lines = card_lines(body, width, min_px)
                     if lines > MAX_LINES:
-                        warnings.append(f"{where}: 카드에서 {lines}줄 (최소 글자 크기 기준) → '{body.replace(chr(10),' / ')}'")
-                entry = {"id": pid, "occasion": oid, "relation": rid, "text": text}
+                        errors.append(f"{where}: {rel_by[rid]['theme']} 카드 최소 {min_px}px에서 {lines}줄 (한 줄 약 {width / min_px:.1f}em) → '{body.replace(chr(10),' / ')}'")
+                tone = tone or guess_tone(body)
+                if tone not in TONES: errors.append(f"{where}: tone은 {TONES} 중 하나")
+                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "text": text}
                 if not o["textOnly"]: entry["imageSub"] = o.get("imageSub", [])
                 phrases.append(entry)
 
@@ -75,10 +114,14 @@ def main(check_only=False):
 
     out = {
         "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
-        "relations": [{k: r[k] for k in ("id", "name", "honorific")} for r in sorted(rel, key=lambda r: r["order"])],
+        "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
         "tips": tips,
         "phrases": phrases,
     }
+    from collections import Counter
+    tc = Counter((p["relation"], p["tone"]) for p in phrases)
+    for r in rel_ids:
+        print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
     for w in warnings: print("경고:", w)
     for e in errors: print("오류:", e)
     print(f"문구 {len(phrases)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")

@@ -8,7 +8,7 @@ packs:
     activeFrom: 2026-12-10
     activeTo: 2026-12-31
     prepStart: 2026-12-01
-    images: 15
+    images: 10  # v2: 연말 10
     note: "출시 전이면 건너뜀. 문구는 이미 phrases에 있음"
   - id: season-newyear-2027
     occasions: [new_year]
@@ -16,7 +16,7 @@ packs:
     activeFrom: 2026-12-26
     activeTo: 2027-01-07
     prepStart: 2026-12-06
-    images: 20
+    images: 15  # v2: 새해 15
     note: "정미년(양띠). 띠 문구는 이 팩에만"
   - id: season-seollal-2027
     occasions: [seollal]
@@ -24,7 +24,7 @@ packs:
     activeFrom: 2027-01-17
     activeTo: 2027-02-10
     prepStart: 2027-01-10
-    images: 25
+    images: 20  # v2: 설 20
     note: "설날은 2/7(일). 기술 설계 예시의 2/6은 연휴 시작일"
   - id: season-family-2027
     occasions: [parents_day, teachers_day]
@@ -32,7 +32,7 @@ packs:
     activeFrom: 2027-04-24
     activeTo: 2027-05-16
     prepStart: 2027-04-10
-    images: 15
+    images: 10  # v2: 어버이날 10
     note: "가정의 달. 스승의 날은 아이 선생님 문구"
   - id: season-chuseok-2027
     occasions: [chuseok]
@@ -40,14 +40,14 @@ packs:
     activeFrom: 2027-08-25
     activeTo: 2027-09-18
     prepStart: 2027-08-18
-    images: 25
+    images: 20  # v2: 추석 20
   - id: season-yearend-2027
     occasions: [year_end, christmas]
     keyDates: { christmas: 2027-12-25, year_end: 2027-12-31 }
     activeFrom: 2027-12-10
     activeTo: 2027-12-31
     prepStart: 2027-11-26
-    images: 15
+    images: 10  # v2
 # 작은 절기·기념일 (이미지 5장 안팎, 2차 문구 후보)
 minor:
   - { name: "동지", date: 2026-12-22 }
