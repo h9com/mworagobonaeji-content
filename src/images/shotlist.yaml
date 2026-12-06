@@ -1,0 +1,1691 @@
+# 자동 생성: scripts/make_shotlist.py 를 고친 뒤 다시 실행하세요.
+shots:
+- file: daily-mon-sunrise-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - monday
+  defaultText: '월요일 아침이에요
+
+    한 주 힘차게 시작해요'
+  props: round hills, rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf waving one wing on a small round hill at sunrise, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-mon-tea-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - monday
+  defaultText: '새로운 한 주도
+
+    건강하게 웃으며 보내세요'
+  props: teacup, potted plant
+  prompt: a small round teacup with gentle steam on a saucer next to a tiny potted plant on a windowsill in morning light, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-mon-walk-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: both
+  sub:
+  - morning
+  - monday
+  defaultText: '월요일도 반가워요
+
+    좋은 일로 가득한 한 주 되세요'
+  props: path, sun
+  prompt: a cute chubby round magpie mascot with a persimmon-orange knitted scarf and a cute round cream-colored puppy mascot side by side walking together on a little path toward the morning sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-tue-watering-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - tuesday
+  defaultText: '화요일도 활기차게
+
+    좋은 하루 되세요'
+  props: flower pot, watering can
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf watering a small pot of round pastel flowers with a tiny watering can, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-tue-tray-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - tuesday
+  defaultText: '화요일 아침이에요
+
+    오늘도 반가워요'
+  props: tray, teacup, persimmon
+  prompt: a small wooden tray with a teacup and one ripe round persimmon, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-tue-stretch-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub:
+  - morning
+  - tuesday
+  defaultText: '차곡차곡 쌓이는 하루
+
+    화요일도 힘내세요'
+  props: cushion
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks stretching happily on a round cushion in a sunbeam, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-wed-fence-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - wednesday
+  defaultText: '한 주의 한가운데 수요일
+
+    조금만 더 힘내요'
+  props: fence post, clouds
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf sitting on a short wooden fence post under fluffy round clouds, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-wed-tree-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - wednesday
+  defaultText: '수요일 아침이에요
+
+    쉬엄쉬엄 가도 괜찮아요'
+  props: hill, tree, sun
+  prompt: a small round hill with a single round tree at sunrise, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-wed-card-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - wednesday
+  defaultText: '벌써 수요일이에요
+
+    오늘도 건강하세요'
+  props: blank card
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank greeting card with both wings, smiling, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-thu-letter-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - thursday
+  defaultText: '목요일 아침이에요
+
+    좋은 소식 가득하길 바라요'
+  props: envelope
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf flying gently while carrying a small blank envelope in its beak, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-thu-window-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - thursday
+  defaultText: '주말이 코앞이에요
+
+    목요일도 힘내세요'
+  props: window, plant
+  prompt: a round window with soft morning light and a small green plant on the sill, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-thu-ball-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub:
+  - morning
+  - thursday
+  defaultText: '목요일도 웃으면서
+
+    즐겁게 보내세요'
+  props: ball, grass
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks playing with a small persimmon-orange ball on soft grass, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-fri-dance-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: both
+  sub:
+  - morning
+  - friday
+  defaultText: '기분 좋은 금요일이에요
+
+    한 주 동안 수고 많으셨어요'
+  props: confetti dots
+  prompt: a cute chubby round magpie mascot with a persimmon-orange knitted scarf and a cute round cream-colored puppy mascot side by side dancing happily with small round confetti dots around them, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-fri-vase-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - friday
+  defaultText: '금요일 아침이에요
+
+    오늘만 지나면 주말이에요'
+  props: vase, flowers
+  prompt: a small round vase with a bouquet of pastel round flowers, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-fri-sun-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - friday
+  defaultText: '신나는 금요일
+
+    좋은 일만 생기세요'
+  props: sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf smiling with eyes closed in front of a big soft morning sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sat-picnic-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub:
+  - morning
+  - saturday
+  - weekend
+  defaultText: '여유로운 토요일 아침이에요
+
+    편안한 주말 보내세요'
+  props: picnic mat, basket
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks sitting on a checkered picnic mat with a small basket on a grassy hill, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sat-house-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - saturday
+  - weekend
+  defaultText: 즐거운 토요일 되세요
+  props: house, garden
+  prompt: a small round house with a chimney puffing a little smoke and a tiny garden, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sat-cushion-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - saturday
+  - weekend
+  defaultText: '반가운 주말이에요
+
+    푹 쉬시고 즐겁게 보내세요'
+  props: floor cushion, teacup
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf relaxing on a round floor cushion with a teacup beside it, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sun-nap-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: both
+  sub:
+  - morning
+  - sunday
+  - weekend
+  defaultText: '느긋한 일요일 아침이에요
+
+    푹 쉬는 하루 되세요'
+  props: blanket
+  prompt: a cute chubby round magpie mascot with a persimmon-orange knitted scarf and a cute round cream-colored puppy mascot side by side napping peacefully together on a soft blanket in a sunbeam, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sun-village-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - sunday
+  - weekend
+  defaultText: '가족과 함께
+
+    행복한 일요일 보내세요'
+  props: houses, hills
+  prompt: a tiny diorama village of round houses on gentle hills in morning light, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-sun-teapot-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - sunday
+  - weekend
+  defaultText: '편안한 일요일 보내시고
+
+    새 한 주도 힘내세요'
+  props: teapot, cups, low table
+  prompt: a round teapot and two small cups on a low wooden table, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-spring-plum-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - spring
+  defaultText: '봄바람처럼 살랑살랑
+
+    기분 좋은 하루 되세요'
+  props: plum blossom branch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf perched on a short plum blossom branch with pink round flowers, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-spring-hill-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub:
+  - morning
+  - spring
+  defaultText: '꽃 피는 봄날처럼
+
+    활짝 웃는 하루 보내세요'
+  props: flower hill
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks sitting on a hill of yellow and pink spring flowers, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-summer-parasol-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - summer
+  - hot
+  defaultText: '더운 날씨에 물 많이 드시고
+
+    건강한 하루 보내세요'
+  props: parasol, watermelon slice
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf sitting under a small parasol next to a slice of watermelon, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-summer-sea-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - summer
+  defaultText: '시원한 바람 같은
+
+    하루 되세요'
+  props: sea, boat
+  prompt: a small round diorama of a calm blue sea with a tiny boat and a soft sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-autumn-persimmon-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - autumn
+  defaultText: '높고 푸른 가을 하늘처럼
+
+    마음도 넉넉한 하루 되세요'
+  props: persimmon branch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf perched on a branch with two ripe round persimmons, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-autumn-leaves-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub:
+  - morning
+  - autumn
+  defaultText: '단풍처럼
+
+    고운 하루 보내세요'
+  props: maple leaves
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks playing in falling round maple leaves, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-winter-snowman-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - winter
+  - snow
+  - cold
+  defaultText: '추운 날씨에 따뜻하게 입으시고
+
+    포근한 하루 되세요'
+  props: snow, snowman
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf standing in soft snow next to a tiny round snowman, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-winter-tea-01
+  pack: daily
+  occasion: daily
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub:
+  - morning
+  - winter
+  - cold
+  defaultText: '따끈한 차 한 잔과 함께
+
+    따뜻한 하루 보내세요'
+  props: teacup, frosty window
+  prompt: a steaming teacup beside a frosty round window with snowflakes outside, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: daily-rain-umbrella-01
+  pack: daily
+  occasion: daily
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - morning
+  - rain
+  defaultText: '비 오는 날이에요
+
+    우산 챙기시고 미끄럼 조심하세요'
+  props: umbrella, raindrops
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small navy umbrella with soft raindrops and little puddles, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-sunrise-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id001
+  - new_year
+  - sunrise
+  defaultText: 새해 복 많이 받으세요
+  props: sunrise, hills
+  prompt: a big soft sunrise over layered round hills and calm sea, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-sunrise-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id001
+  defaultText: 희망찬 새해 맞으세요
+  props: sunrise, hills
+  prompt: a big soft sunrise over layered round hills and calm sea, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-sunrise-03
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id001
+  defaultText: 새해 복 많이 받으세요
+  props: sunrise, hills
+  prompt: a big soft sunrise over layered round hills and calm sea, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-sunrise-04
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id001
+  defaultText: 희망찬 새해 맞으세요
+  props: sunrise, hills
+  prompt: a big soft sunrise over layered round hills and calm sea, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-bow-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id002
+  - new_year
+  - bow
+  defaultText: 새해 복 많이 받으세요
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely with eyes closed in front of a rising sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-bow-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id002
+  defaultText: 새해에도 건강하고 행복하세요
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely with eyes closed in front of a rising sun, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-bow-03
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id002
+  defaultText: 새해 복 많이 받으세요
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely with eyes closed in front of a rising sun, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-bow-04
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id002
+  defaultText: 새해에도 건강하고 행복하세요
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely with eyes closed in front of a rising sun, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id003
+  - new_year
+  - lucky_pouch
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a round traditional Korean silk lucky pouch with a gold drawstring, persimmon orange with navy trim, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id003
+  defaultText: 올 한 해 좋은 일만 가득하세요
+  props: lucky pouch
+  prompt: a round traditional Korean silk lucky pouch with a gold drawstring, persimmon orange with navy trim, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-03
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id003
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a round traditional Korean silk lucky pouch with a gold drawstring, persimmon orange with navy trim, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-04
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id003
+  defaultText: 올 한 해 좋은 일만 가득하세요
+  props: lucky pouch
+  prompt: a round traditional Korean silk lucky pouch with a gold drawstring, persimmon orange with navy trim, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-card-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id004
+  - new_year
+  - card
+  defaultText: 새해 복 많이 받으세요
+  props: blank card, plum blossom
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank greeting card with a plum blossom on it, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-card-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id004
+  defaultText: 새해 복 많이 받으세요
+  props: blank card, plum blossom
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank greeting card with a plum blossom on it, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-plum-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id005
+  - new_year
+  - sunrise
+  defaultText: 희망찬 새해 맞으세요
+  props: plum branch, sun
+  prompt: a short plum blossom branch in front of a soft rising sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-plum-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id005
+  defaultText: 희망찬 새해 맞으세요
+  props: plum branch, sun
+  prompt: a short plum blossom branch in front of a soft rising sun, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pine-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id006
+  - new_year
+  - sunrise
+  defaultText: 새해에도 건강하고 행복하세요
+  props: pine tree, rock
+  prompt: a small round pine tree on a rock with a soft morning sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pine-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id006
+  defaultText: 새해에도 건강하고 행복하세요
+  props: pine tree, rock
+  prompt: a small round pine tree on a rock with a soft morning sun, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-dog-01
+  pack: season
+  occasion: new_year
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: &id007
+  - new_year
+  - lucky_pouch
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks holding a round persimmon-orange lucky pouch, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: newyear-pouch-dog-02
+  pack: season
+  occasion: new_year
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub: *id007
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks holding a round persimmon-orange lucky pouch, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-tteokguk-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id008
+  - seollal
+  - tteokguk
+  defaultText: 즐거운 설 명절 보내세요
+  props: rice cake soup bowl, tray
+  prompt: a white ceramic bowl of Korean rice cake soup with sliced rice cakes and egg garnish on a small wooden tray, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-tteokguk-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id008
+  defaultText: 새해 복 많이 받으세요
+  props: rice cake soup bowl, tray
+  prompt: a white ceramic bowl of Korean rice cake soup with sliced rice cakes and egg garnish on a small wooden tray, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-tteokguk-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id008
+  defaultText: 따뜻하고 넉넉한 설 되세요
+  props: rice cake soup bowl, tray
+  prompt: a white ceramic bowl of Korean rice cake soup with sliced rice cakes and egg garnish on a small wooden tray, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-tteokguk-04
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id008
+  defaultText: 즐거운 설 명절 보내세요
+  props: rice cake soup bowl, tray
+  prompt: a white ceramic bowl of Korean rice cake soup with sliced rice cakes and egg garnish on a small wooden tray, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-tteokguk-05
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id008
+  defaultText: 새해 복 많이 받으세요
+  props: rice cake soup bowl, tray
+  prompt: a white ceramic bowl of Korean rice cake soup with sliced rice cakes and egg garnish on a small wooden tray, pale lavender dawn background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-bow-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id009
+  - seollal
+  - bow
+  defaultText: 새해 복 많이 받으세요
+  props: floor cushion
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf doing a deep New Year's bow on a small floor cushion, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-bow-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id009
+  defaultText: 즐거운 설 명절 보내세요
+  props: floor cushion
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf doing a deep New Year's bow on a small floor cushion, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-bow-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id009
+  defaultText: 새해 복 많이 받으세요
+  props: floor cushion
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf doing a deep New Year's bow on a small floor cushion, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-bow-04
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id009
+  defaultText: 즐거운 설 명절 보내세요
+  props: floor cushion
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf doing a deep New Year's bow on a small floor cushion, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-bow-05
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id009
+  defaultText: 새해 복 많이 받으세요
+  props: floor cushion
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf doing a deep New Year's bow on a small floor cushion, pale lavender dawn background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-saekdong-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id010
+  - seollal
+  - lucky_pouch
+  defaultText: 온 가족 웃음 가득한 설 보내세요
+  props: striped fabric, lucky pouch
+  prompt: a soft fabric pattern of colorful Korean rainbow stripes (saekdong) folded with a small lucky pouch, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-saekdong-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id010
+  defaultText: 온 가족 웃음 가득한 설 보내세요
+  props: striped fabric, lucky pouch
+  prompt: a soft fabric pattern of colorful Korean rainbow stripes (saekdong) folded with a small lucky pouch, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-saekdong-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id010
+  defaultText: 온 가족 웃음 가득한 설 보내세요
+  props: striped fabric, lucky pouch
+  prompt: a soft fabric pattern of colorful Korean rainbow stripes (saekdong) folded with a small lucky pouch, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-kite-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id011
+  - seollal
+  defaultText: 새해 복 많이 받으세요
+  props: kite
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf flying a small rectangular Korean kite with a round hole in the middle in a clear winter sky, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-kite-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id011
+  defaultText: 즐거운 설 명절 보내세요
+  props: kite
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf flying a small rectangular Korean kite with a round hole in the middle in a clear winter sky, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-kite-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id011
+  defaultText: 새해 복 많이 받으세요
+  props: kite
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf flying a small rectangular Korean kite with a round hole in the middle in a clear winter sky, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-kite-04
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id011
+  defaultText: 즐거운 설 명절 보내세요
+  props: kite
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf flying a small rectangular Korean kite with a round hole in the middle in a clear winter sky, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-pouch-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id012
+  - seollal
+  - lucky_pouch
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf hugging a round persimmon-orange lucky pouch, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-pouch-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id012
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf hugging a round persimmon-orange lucky pouch, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-pouch-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id012
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf hugging a round persimmon-orange lucky pouch, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-pouch-04
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id012
+  defaultText: 새해 복 많이 받으세요
+  props: lucky pouch
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf hugging a round persimmon-orange lucky pouch, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-yut-01
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: &id013
+  - seollal
+  defaultText: 온 가족 웃음 가득한 설 보내세요
+  props: yut sticks, mat
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks next to four round wooden yut sticks on a soft mat, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-yut-02
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub: *id013
+  defaultText: 즐거운 설 명절 보내세요
+  props: yut sticks, mat
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks next to four round wooden yut sticks on a soft mat, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-yut-03
+  pack: season
+  occasion: seollal
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: *id013
+  defaultText: 온 가족 웃음 가득한 설 보내세요
+  props: yut sticks, mat
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks next to four round wooden yut sticks on a soft mat, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: seol-yut-04
+  pack: season
+  occasion: seollal
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub: *id013
+  defaultText: 즐거운 설 명절 보내세요
+  props: yut sticks, mat
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks next to four round wooden yut sticks on a soft mat, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-carnation-01
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id014
+  - carnation
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation basket
+  prompt: a small woven basket of red and pink carnations, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-carnation-02
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id014
+  defaultText: 오래오래 건강하세요
+  props: carnation basket
+  prompt: a small woven basket of red and pink carnations, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-carnation-03
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id014
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation basket
+  prompt: a small woven basket of red and pink carnations, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-carnation-04
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id014
+  defaultText: 오래오래 건강하세요
+  props: carnation basket
+  prompt: a small woven basket of red and pink carnations, light mint background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-carnation-05
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id014
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation basket
+  prompt: a small woven basket of red and pink carnations, pale lavender dawn background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-banga-flower-01
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id015
+  - carnation
+  defaultText: 낳아 주시고 길러 주셔서 감사합니다
+  props: carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a single red carnation with both wings, eyes closed happily, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-banga-flower-02
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id015
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a single red carnation with both wings, eyes closed happily, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-banga-flower-03
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id015
+  defaultText: 낳아 주시고 길러 주셔서 감사합니다
+  props: carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a single red carnation with both wings, eyes closed happily, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-banga-flower-04
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id015
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a single red carnation with both wings, eyes closed happily, light mint background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-card-01
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id016
+  - carnation
+  - card
+  defaultText: 오래오래 건강하세요
+  props: blank card, carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank card with a carnation drawing, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-card-02
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id016
+  defaultText: 오래오래 건강하세요
+  props: blank card, carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank card with a carnation drawing, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-card-03
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id016
+  defaultText: 오래오래 건강하세요
+  props: blank card, carnation
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf holding a small blank card with a carnation drawing, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-dog-flower-01
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: &id017
+  - carnation
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks sitting with a red carnation in its mouth, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-dog-flower-02
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: *id017
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks sitting with a red carnation in its mouth, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: parents-dog-flower-03
+  pack: season
+  occasion: parents_day
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: *id017
+  defaultText: 늘 감사하고 사랑합니다
+  props: carnation
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks sitting with a red carnation in its mouth, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-01
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id018
+  - chuseok
+  - songpyeon
+  defaultText: 풍성한 한가위 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-02
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id018
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-03
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id018
+  defaultText: 풍성한 한가위 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-04
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id018
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-05
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id018
+  defaultText: 풍성한 한가위 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, pale lavender dawn background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-songpyeon-06
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id018
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: songpyeon plate
+  prompt: a plate of half-moon shaped Korean rice cakes in pastel colors with pine needles, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-01
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: light
+  character: none
+  sub: &id019
+  - chuseok
+  - full_moon
+  defaultText: 보름달처럼 환한 추석 되세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-02
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id019
+  defaultText: 풍성한 한가위 보내세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-03
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: light
+  character: none
+  sub: *id019
+  defaultText: 보름달처럼 환한 추석 되세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-04
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id019
+  defaultText: 풍성한 한가위 보내세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-05
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: light
+  character: none
+  sub: *id019
+  defaultText: 보름달처럼 환한 추석 되세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-moon-06
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id019
+  defaultText: 풍성한 한가위 보내세요
+  props: full moon, hills
+  prompt: a big glowing full moon over soft round hills at night, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-persimmon-01
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id020
+  - chuseok
+  - persimmon
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: persimmon branch
+  prompt: a branch with ripe round persimmons and leaves, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-persimmon-02
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id020
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: persimmon branch
+  prompt: a branch with ripe round persimmons and leaves, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-persimmon-03
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id020
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: persimmon branch
+  prompt: a branch with ripe round persimmons and leaves, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-persimmon-04
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id020
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: persimmon branch
+  prompt: a branch with ripe round persimmons and leaves, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-persimmon-05
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id020
+  defaultText: 넉넉하고 행복한 추석 보내세요
+  props: persimmon branch
+  prompt: a branch with ripe round persimmons and leaves, pale lavender dawn background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-banga-moon-01
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: light
+  character: banga
+  sub: &id021
+  - chuseok
+  - full_moon
+  - bow
+  defaultText: 즐거운 한가위 되세요
+  props: full moon
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing toward a big full moon, deep navy night background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-banga-moon-02
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: light
+  character: banga
+  sub: *id021
+  defaultText: 보름달처럼 환한 추석 되세요
+  props: full moon
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing toward a big full moon, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-banga-moon-03
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: light
+  character: banga
+  sub: *id021
+  defaultText: 즐거운 한가위 되세요
+  props: full moon
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing toward a big full moon, deep navy night background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-banga-moon-04
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: light
+  character: banga
+  sub: *id021
+  defaultText: 보름달처럼 환한 추석 되세요
+  props: full moon
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing toward a big full moon, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-harvest-01
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: &id022
+  - chuseok
+  defaultText: 풍성한 한가위 보내세요
+  props: harvest basket
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks beside a small basket of chestnuts, jujubes and round pears, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-harvest-02
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub: *id022
+  defaultText: 풍성한 한가위 보내세요
+  props: harvest basket
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks beside a small basket of chestnuts, jujubes and round pears, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-harvest-03
+  pack: season
+  occasion: chuseok
+  textArea: top
+  textTone: dark
+  character: bokshil
+  sub: *id022
+  defaultText: 풍성한 한가위 보내세요
+  props: harvest basket
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks beside a small basket of chestnuts, jujubes and round pears, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: chuseok-harvest-04
+  pack: season
+  occasion: chuseok
+  textArea: bottom
+  textTone: dark
+  character: bokshil
+  sub: *id022
+  defaultText: 풍성한 한가위 보내세요
+  props: harvest basket
+  prompt: a cute round cream-colored puppy mascot with short floppy light-brown ears and pink blush cheeks beside a small basket of chestnuts, jujubes and round pears, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-village-01
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: &id023
+  - year_end
+  - snow
+  defaultText: 따뜻한 연말 보내세요
+  props: snowy houses
+  prompt: a tiny snowy village of round houses with warm lit windows, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-village-02
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id023
+  defaultText: 한 해 동안 수고 많으셨어요
+  props: snowy houses
+  prompt: a tiny snowy village of round houses with warm lit windows, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-village-03
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id023
+  defaultText: 따뜻한 연말 보내세요
+  props: snowy houses
+  prompt: a tiny snowy village of round houses with warm lit windows, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-village-04
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id023
+  defaultText: 한 해 동안 수고 많으셨어요
+  props: snowy houses
+  prompt: a tiny snowy village of round houses with warm lit windows, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-tea-01
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: &id024
+  - year_end
+  - tea
+  defaultText: 따뜻한 연말 보내세요
+  props: teacup, coaster
+  prompt: a steaming teacup with a knitted persimmon-orange coaster and small snowflakes around, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-tea-02
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id024
+  defaultText: 좋은 일로 한 해 마무리하세요
+  props: teacup, coaster
+  prompt: a steaming teacup with a knitted persimmon-orange coaster and small snowflakes around, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-tea-03
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id024
+  defaultText: 따뜻한 연말 보내세요
+  props: teacup, coaster
+  prompt: a steaming teacup with a knitted persimmon-orange coaster and small snowflakes around, soft peach background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-tea-04
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: none
+  sub: *id024
+  defaultText: 좋은 일로 한 해 마무리하세요
+  props: teacup, coaster
+  prompt: a steaming teacup with a knitted persimmon-orange coaster and small snowflakes around, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-stars-01
+  pack: season
+  occasion: christmas
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: &id025
+  - christmas
+  - star
+  - snow
+  defaultText: 메리 크리스마스
+  props: stars, snowy hill
+  prompt: a navy night sky with soft round stars over a small snowy hill, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-stars-02
+  pack: season
+  occasion: christmas
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id025
+  defaultText: 따뜻하고 행복한 성탄 보내세요
+  props: stars, snowy hill
+  prompt: a navy night sky with soft round stars over a small snowy hill, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-stars-03
+  pack: season
+  occasion: christmas
+  textArea: bottom
+  textTone: light
+  character: none
+  sub: *id025
+  defaultText: 메리 크리스마스
+  props: stars, snowy hill
+  prompt: a navy night sky with soft round stars over a small snowy hill, deep navy night background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-banga-snow-01
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: &id026
+  - year_end
+  - snow
+  defaultText: 한 해 동안 수고 많으셨어요
+  props: snowflakes
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf catching falling snowflakes with a happy face, warm ivory background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-banga-snow-02
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id026
+  defaultText: 따뜻한 연말 보내세요
+  props: snowflakes
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf catching falling snowflakes with a happy face, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-banga-snow-03
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id026
+  defaultText: 한 해 동안 수고 많으셨어요
+  props: snowflakes
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf catching falling snowflakes with a happy face, soft peach background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: yearend-banga-snow-04
+  pack: season
+  occasion: year_end
+  textArea: bottom
+  textTone: dark
+  character: banga
+  sub: *id026
+  defaultText: 따뜻한 연말 보내세요
+  props: snowflakes
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf catching falling snowflakes with a happy face, light mint background. vertical 4:5 portrait image, 1080x1350. The bottom 30% of the image is a calm plain surface (soft ground or tabletop) with no objects. Main subject sits in the upper middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: bday-cake-01
+  pack: event
+  occasion: birthday
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id027
+  - cake
+  defaultText: 생신 축하드립니다
+  props: cake
+  prompt: a small round cake with cream and one candle on a plate, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: bday-cake-02
+  pack: event
+  occasion: birthday
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id027
+  defaultText: 생일 축하해요
+  props: cake
+  prompt: a small round cake with cream and one candle on a plate, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: bday-cake-03
+  pack: event
+  occasion: birthday
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id027
+  defaultText: 오래오래 건강하세요
+  props: cake
+  prompt: a small round cake with cream and one candle on a plate, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: bday-cake-04
+  pack: event
+  occasion: birthday
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id027
+  defaultText: 생신 축하드립니다
+  props: cake
+  prompt: a small round cake with cream and one candle on a plate, light mint background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: bday-banga-cake-01
+  pack: event
+  occasion: birthday
+  textArea: top
+  textTone: dark
+  character: banga
+  sub:
+  - cake
+  - smile
+  defaultText: 생일 축하해요
+  props: cake
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf smiling with eyes closed next to a small round cake, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: wedding-pair-01
+  pack: event
+  occasion: wedding
+  textArea: top
+  textTone: dark
+  character: pair
+  sub: &id028
+  - wedding
+  defaultText: 결혼을 진심으로 축하드립니다
+  props: flower arch
+  prompt: two cute chubby round magpie mascots side by side, one with a tiny navy bow tie and one with a tiny white veil under a small arch of white flowers, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: wedding-pair-02
+  pack: event
+  occasion: wedding
+  textArea: top
+  textTone: dark
+  character: pair
+  sub: *id028
+  defaultText: 두 분의 앞날을 응원합니다
+  props: flower arch
+  prompt: two cute chubby round magpie mascots side by side, one with a tiny navy bow tie and one with a tiny white veil under a small arch of white flowers, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: wedding-pair-03
+  pack: event
+  occasion: wedding
+  textArea: top
+  textTone: dark
+  character: pair
+  sub: *id028
+  defaultText: 결혼을 진심으로 축하드립니다
+  props: flower arch
+  prompt: two cute chubby round magpie mascots side by side, one with a tiny navy bow tie and one with a tiny white veil under a small arch of white flowers, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bouquet-01
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: none
+  sub: &id029
+  - thanks
+  - flower
+  defaultText: 진심으로 감사드립니다
+  props: bouquet
+  prompt: a small round bouquet of pastel flowers tied with a persimmon ribbon, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bouquet-02
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id029
+  defaultText: 늘 고맙습니다
+  props: bouquet
+  prompt: a small round bouquet of pastel flowers tied with a persimmon ribbon, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bouquet-03
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: none
+  sub: *id029
+  defaultText: 진심으로 감사드립니다
+  props: bouquet
+  prompt: a small round bouquet of pastel flowers tied with a persimmon ribbon, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: getwell-quiet-01
+  pack: event
+  occasion: get_well
+  textArea: top
+  textTone: dark
+  character: banga_quiet
+  sub: &id030
+  - get_well
+  - quiet
+  - tea
+  defaultText: 얼른 나으세요
+  props: teacup, plant
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, calm gentle expression, no scarf sitting calmly next to a steaming teacup and a small green plant, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: getwell-quiet-02
+  pack: event
+  occasion: get_well
+  textArea: top
+  textTone: dark
+  character: banga_quiet
+  sub: *id030
+  defaultText: 푹 쉬시고 빨리 회복하세요
+  props: teacup, plant
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, calm gentle expression, no scarf sitting calmly next to a steaming teacup and a small green plant, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: getwell-quiet-03
+  pack: event
+  occasion: get_well
+  textArea: top
+  textTone: dark
+  character: banga_quiet
+  sub: *id030
+  defaultText: 얼른 나으세요
+  props: teacup, plant
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, calm gentle expression, no scarf sitting calmly next to a steaming teacup and a small green plant, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bow-01
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id031
+  - thanks
+  - bow
+  defaultText: 진심으로 감사드립니다
+  props: flower
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely while holding a small flower, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bow-02
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id031
+  defaultText: 진심으로 감사드립니다
+  props: flower
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely while holding a small flower, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: thanks-bow-03
+  pack: event
+  occasion: thanks
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id031
+  defaultText: 진심으로 감사드립니다
+  props: flower
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf bowing politely while holding a small flower, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: cheer-sunrise-01
+  pack: event
+  occasion: cheer
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: &id032
+  - cheer
+  - sunrise
+  defaultText: 늘 응원합니다
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf raising both wings cheerfully toward a rising sun, warm ivory background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: cheer-sunrise-02
+  pack: event
+  occasion: cheer
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id032
+  defaultText: 힘내세요, 잘될 거예요
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf raising both wings cheerfully toward a rising sun, pale sky-blue background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark
+- file: cheer-sunrise-03
+  pack: event
+  occasion: cheer
+  textArea: top
+  textTone: dark
+  character: banga
+  sub: *id032
+  defaultText: 늘 응원합니다
+  props: rising sun
+  prompt: a cute chubby round magpie mascot with navy-black head and back, white round belly, small orange beak, pink blush cheeks, wearing a small persimmon-orange knitted scarf raising both wings cheerfully toward a rising sun, soft peach background. vertical 4:5 portrait image, 1080x1350. The top 30% of the image is calm empty background (plain sky or soft wall) with no objects. Main subject sits in the lower middle. Bottom-right corner kept plain. matte clay toy material, soft rounded shapes, soft pastel colors, warm ivory and persimmon orange and navy accents, soft top lighting, simple, no text, no letters, no numbers, no logo, no watermark

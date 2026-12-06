@@ -1,0 +1,21 @@
+# 어떤 날 (상황). group: daily | holiday | family_event | care
+# calendarKey: 천문연 특일 이름 (있으면 홈 상단 D-데이로 자동 노출)
+# textOnly: true면 카드(이미지) 없이 문구만. release: 1 = 1차 출시
+occasions:
+  - { id: new_year,      name: "새해",        group: holiday,      calendarKey: "1월1일",     textOnly: false, release: 1, imageSub: [new_year, sunrise, lucky_pouch] }
+  - { id: seollal,       name: "설",          group: holiday,      calendarKey: "설날",       textOnly: false, release: 1, imageSub: [seollal, tteokguk, bow] }
+  - { id: parents_day,   name: "어버이날",    group: holiday,      calendarKey: "어버이날",   textOnly: false, release: 1, imageSub: [carnation, card] }
+  - { id: teachers_day,  name: "스승의 날",   group: holiday,      calendarKey: "스승의날",   textOnly: false, release: 1, imageSub: [carnation, card] }
+  - { id: chuseok,       name: "추석",        group: holiday,      calendarKey: "추석",       textOnly: false, release: 1, imageSub: [chuseok, full_moon, songpyeon, persimmon] }
+  - { id: christmas,     name: "성탄절",      group: holiday,      calendarKey: "기독탄신일", textOnly: false, release: 1, imageSub: [christmas, snow, star] }
+  - { id: year_end,      name: "연말",        group: holiday,      calendarKey: null,         textOnly: false, release: 1, imageSub: [year_end, snow, tea] }
+  - { id: birthday,      name: "생일·생신",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [cake, flower, smile] }
+  - { id: wedding,       name: "결혼 축하",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [wedding, flower] }
+  - { id: promotion,     name: "승진·축하",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, flower] }
+  - { id: condolence,    name: "조문",        group: family_event, calendarKey: null, textOnly: true,  release: 1 }
+  - { id: condolence_reply, name: "부고 답례", group: family_event, calendarKey: null, textOnly: true, release: 1 }
+  - { id: get_well,      name: "병문안",      group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [get_well, tea, quiet] }
+  - { id: long_time,     name: "오랜만의 안부", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [tea, flower] }
+  - { id: thanks,        name: "감사",        group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [thanks, flower] }
+  - { id: cheer,         name: "응원·격려",   group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, sunrise] }
+  # 다음 묶음 후보(40대 수요): 출산·돌 축하, 입학·졸업 축하, 개업·이직 축하, 송별·퇴사 인사, 정월대보름·절기
