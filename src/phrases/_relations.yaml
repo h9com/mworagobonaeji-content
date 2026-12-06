@@ -1,14 +1,15 @@
 # 받는 사람 관계 (누구에게). 주 사용자 = 40대 (2026-12-06 변경).
-# honorific: high = 격식 존댓말 / mid = 해요체 / low = 반말
+# honorific: high/mid/low (스키마 호환). defaultTone: 문구 화면 첫 탭 formal=격식 polite=공손 casual=편하게
+# theme: 카드 테마 기본값 formal=격식 warm=따뜻함 light=가벼움 (디자인 가이드 v2)
 # id는 앱 즐겨찾기·내 사람들에 저장되므로 한 번 정하면 바꾸지 않습니다.
 relations:
-  - { id: parents,         name: "부모님",        honorific: high, order: 1,  note: "다정한 해요체" }
-  - { id: wife_parents,    name: "장인·장모님",   honorific: high, order: 2,  note: "사위 입장. 정중한 해요체, 이모티콘 없이" }
-  - { id: husband_parents, name: "시부모님",      honorific: high, order: 3,  note: "며느리 입장. 정중한 해요체" }
-  - { id: siblings,        name: "형제·자매",     honorific: mid,  order: 4,  note: "해요체. 친척·사촌에게도" }
-  - { id: friend,          name: "친구",          honorific: low,  order: 5,  note: "반말, 가볍고 담백하게" }
-  - { id: boss,            name: "직장 상사",     honorific: high, order: 6,  note: "격식 존댓말(~습니다), 이모티콘 없이" }
-  - { id: coworker,        name: "동료·후배",     honorific: mid,  order: 7,  note: "해요체. 선배·동기·후배 모두 어색하지 않게" }
-  - { id: client,          name: "거래처·고객",   honorific: high, order: 8,  note: "업무 격식. 회사·관계 유지 톤" }
-  - { id: kids_teacher,    name: "아이 선생님",   honorific: high, order: 9,  note: "학부모 입장. 정중한 해요체, 짧게" }
-  - { id: acquaintance,    name: "지인·모임",     honorific: mid,  order: 10, note: "해요체. 학부모·동호회 단톡방에 올려도 자연스럽게" }
+  - { id: parents,         name: "부모님",        honorific: high, order: 1, defaultTone: polite, theme: warm,  note: "다정한 해요체" }
+  - { id: wife_parents,    name: "장인·장모님",   honorific: high, order: 2, defaultTone: polite, theme: warm,  note: "사위 입장. 정중한 해요체, 이모티콘 없이" }
+  - { id: husband_parents, name: "시부모님",      honorific: high, order: 3, defaultTone: polite, theme: warm,  note: "며느리 입장. 정중한 해요체" }
+  - { id: siblings,        name: "형제·자매",     honorific: mid,  order: 4, defaultTone: polite, theme: warm,  note: "해요체. 친척·사촌에게도" }
+  - { id: friend,          name: "친구",          honorific: low,  order: 5, defaultTone: casual, theme: light,  note: "반말, 가볍고 담백하게" }
+  - { id: boss,            name: "직장 상사",     honorific: high, order: 6, defaultTone: formal, theme: formal,  note: "격식 존댓말(~습니다), 이모티콘 없이" }
+  - { id: coworker,        name: "동료·후배",     honorific: mid,  order: 7, defaultTone: polite, theme: light,  note: "해요체. 선배·동기·후배 모두 어색하지 않게" }
+  - { id: client,          name: "거래처·고객",   honorific: high, order: 8, defaultTone: formal, theme: formal,  note: "업무 격식. 회사·관계 유지 톤" }
+  - { id: kids_teacher,    name: "아이 선생님",   honorific: high, order: 9, defaultTone: polite, theme: formal,  note: "학부모 입장. 정중한 해요체, 짧게" }
+  - { id: acquaintance,    name: "지인·모임",     honorific: mid,  order: 10, defaultTone: polite, theme: warm, note: "해요체. 학부모·동호회 단톡방에 올려도 자연스럽게" }
