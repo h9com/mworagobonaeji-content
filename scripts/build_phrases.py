@@ -32,7 +32,14 @@ def card_lines(body, width_px, font_px):
             else: k += 1; cur = wl
         n += k
     return n
-TEXT_ONLY_MAX = 120
+TEXT_ONLY_MAX = 400  # 조문·답례도 장문까지
+# 길이 구분 (AI 설계서 기준, {name} 제외 글자 수): 단문 ≤80 · 중문 81~200 · 장문 201~400
+LENGTHS = (("short", 80), ("medium", 200), ("long", 400))
+def length_of(body):
+    n = len(body)
+    for name, mx in LENGTHS:
+        if n <= mx: return name
+    return None
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 PLACEHOLDER = re.compile(r"\{[^}]*\}")
 
@@ -86,18 +93,20 @@ def main(check_only=False):
                 if text.count("{name}") > 1: errors.append(f"{where}: {{name}} 두 번")
                 body = text.replace("{name} ", "", 1)
                 if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
+                length = length_of(body)
+                if length is None: errors.append(f"{where}: {len(body)}자, 장문 상한 400자 초과")
                 if o["textOnly"]:
                     if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
                     if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")
-                else:
+                elif length == "short":  # 카드는 단문만. 중문·장문은 복사·문자용
                     width, min_px = THEME_FIT[rel_by[rid]["theme"]]
                     lines = card_lines(body, width, min_px)
                     if lines > MAX_LINES:
                         errors.append(f"{where}: {rel_by[rid]['theme']} 카드 최소 {min_px}px에서 {lines}줄 (한 줄 약 {width / min_px:.1f}em) → '{body.replace(chr(10),' / ')}'")
                 tone = tone or guess_tone(body)
                 if tone not in TONES: errors.append(f"{where}: tone은 {TONES} 중 하나")
-                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "text": text}
-                if not o["textOnly"]: entry["imageSub"] = o.get("imageSub", [])
+                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "length": length, "text": text}
+                if not o["textOnly"] and length == "short": entry["imageSub"] = o.get("imageSub", [])
                 phrases.append(entry)
 
     tips = []
@@ -112,19 +121,51 @@ def main(check_only=False):
                 if any(p["occasion"] == oc and p["relation"] == r for p in phrases):
                     tips.append({"occasion": oc, "relation": r, "text": t["text"]})
 
+    # 2차 이후(release != 1) 날의 문구는 검사만 하고 내보내지 않는다
+    released = {o["id"] for o in occ if o["release"] == 1}
+    phrases = [p for p in phrases if p["occasion"] in released]
+    tips = [t for t in tips if t["occasion"] in released]
+
+    sayings, seen_sy = [], set()
+    for sy in load(SRC / "_sayings.yaml")["sayings"]:
+        where = f"sayings {sy.get('id')}"
+        if sy["id"] in seen_sy: errors.append(f"{where}: id 중복")
+        seen_sy.add(sy["id"])
+        if sy["kind"] not in ("idiom", "proverb", "classic"): errors.append(f"{where}: kind는 idiom|proverb|classic")
+        if sy["kind"] == "classic" and not (sy.get("source") and sy.get("original")):
+            errors.append(f"{where}: 고전 구절은 original(원문)과 source(출처) 필수")
+        if sy["kind"] == "idiom" and not sy.get("hanja"): errors.append(f"{where}: 사자성어는 hanja 필수")
+        if not sy.get("meaning") and sy["kind"] != "classic": errors.append(f"{where}: meaning(뜻풀이) 필수")
+        if EMOJI.search(sy["text"]): errors.append(f"{where}: 이모지 금지")
+        for u in sy["use"]:
+            if u != "daily" and u not in occ_by: errors.append(f"{where}: 알 수 없는 use {u}")
+        rels = sy.get("relations", ["*"])
+        for r in rels:
+            if r != "*" and r not in rel_ids: errors.append(f"{where}: 알 수 없는 relation {r}")
+        tones = sy.get("tones", list(TONES))
+        for t in tones:
+            if t not in TONES: errors.append(f"{where}: tones는 {TONES} 중")
+        use = [u for u in sy["use"] if u == "daily" or u in released]
+        if use:
+            sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)}
+                           | {"use": use, "relations": rel_ids if rels == ["*"] else rels, "tones": tones})
+
     out = {
         "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
         "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
         "tips": tips,
         "phrases": phrases,
+        "sayings": sayings,  # 선택 필드(PM 결정). 앱은 ignoreUnknownKeys
     }
     from collections import Counter
+    lc = Counter(p["length"] for p in phrases)
+    print("  길이:", " ".join(f"{n}={lc[n]}" for n, _ in LENGTHS))
     tc = Counter((p["relation"], p["tone"]) for p in phrases)
     for r in rel_ids:
         print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
     for w in warnings: print("경고:", w)
     for e in errors: print("오류:", e)
-    print(f"문구 {len(phrases)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
+    print(f"문구 {len(phrases)}개, 사자성어·구절 {len(sayings)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
     if errors: sys.exit(1)
     if not check_only:
         OUT.parent.mkdir(parents=True, exist_ok=True)

@@ -122,6 +122,9 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         }
         if m.get("holiday"):
             result[iid]["holiday"] = m["holiday"]
+        # 완성본이 아직 없는 자리의 임시 배경 (앱이 오늘의 카드 추천에서 뒤로 미룬다)
+        if m.get("placeholder"):
+            result[iid]["placeholder"] = True
         if m.get("defaultText"):
             result[iid]["defaultText"] = m["defaultText"]
     return result
