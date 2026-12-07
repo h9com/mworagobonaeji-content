@@ -4,7 +4,10 @@
 - 따뜻함 테마: Tripo 정물 실사풍 렌더 (소품은 Text-to-3D로 하나씩, 장면 배치 후 렌더)
 - 격식 테마: 한지·두성지를 직접 촬영 (Tripo 아님)
 - 가벼움 테마: 배경 파일 없음
-메타 필드 이름은 기술 설계 v1(textArea·textColor·shadow·sub) + theme.
+메타 필드 이름은 기술 설계 v1(textArea·textColor·shadow·sub) + theme + style(배경 계열) + holiday(명절 묶음).
+style: jeongmul(담백 정물) · hanji(한지·전통) · flower(꽃·자연) · landscape(풍경) · ink(수묵담채) · color(모던 컬러) · paper(격식 종이, 계열 칩에는 안 나옴)
+holiday: seol · chuseok (설·추석 배경 전부. 담백 정물 40장 + 명절 고급판 20장. 나머지는 필드 없음)
+계열 70장의 원본은 디자인방 design/style-families-holiday.csv 를 src/images/ 에 복사한 것.
 """
 import csv, pathlib, yaml
 
@@ -93,6 +96,27 @@ PLAN = [
 ]
 PAPER = [("ivory hanji with visible fibers", 4), ("smooth white Doosung paper", 3), ("warm grey textured paper", 3)]
 
+USE_TAGS = {"봄": "spring", "초여름": "summer", "여름": "summer", "가을": "autumn", "겨울": "winter", "장마": "rain",
+    "비 오는 날": "rain", "아침": "morning", "차": "tea", "감사": "thanks", "선물": "gift", "새해": "new_year", "밤": "evening",
+    "저녁": "evening", "안부": "long_time", "응원": "cheer", "위로": "cheer", "생신": "birthday", "장수": "birthday",
+    "어버이날": "carnation", "주말": "weekend", "축하": "flower", "풍요": "harvest", "아무 날": "any", "설날": "seollal", "추석": "chuseok"}
+METHOD = {"jeongmul": "tripo", "hanji": "tripo", "color": "tripo", "flower": "image2d", "landscape": "image2d", "ink": "image2d"}
+
+def family_rows():
+    rows = []
+    with open(OUT / "style-families-holiday.csv", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            pack, style, use = r["묶음"], r["계열"], r["쓰임"]
+            assert style in METHOD, style
+            tags = [USE_TAGS[u] for u in use.split("·")]
+            row = {"file": r["파일명"].removesuffix(".png"), "pack": "season" if pack in ("seol", "chuseok") else "today",
+                   "occasion": {"seol": "seollal", "chuseok": "chuseok"}.get(pack, "daily"), "theme": "warm",
+                   "style": style, "method": METHOD[style], "textArea": r["글자자리"], "textColor": r["글자색"],
+                   "shadow": r["글자색"].upper() == "#FFFFFF", "sub": tags, "defaultText": "", "props3d": [], "scene": r["프롬프트"]}
+            if pack in ("seol", "chuseok"): row["holiday"] = pack
+            rows.append(row)
+    return rows
+
 def daily_text(ref, texts):
     k, n = ref.split("."); return texts[k][n]
 
@@ -104,7 +128,7 @@ def main():
             area = areas[i % len(areas)]
             ref = dts[i % len(dts)]
             rows.append({
-                "file": f"{prefix}-{subj}-{i+1:02d}", "pack": pack, "occasion": occ, "theme": "warm", "method": "tripo",
+                "file": f"{prefix}-{subj}-{i+1:02d}", "pack": pack, "occasion": occ, "theme": "warm", "style": "jeongmul", "method": "tripo",
                 "textArea": area, "textColor": "#1C1C1E" if tone == "dark" else "#FFFFFF", "shadow": tone == "light",
                 "sub": sub, "defaultText": daily_text(ref, texts) if pack == "today" else ref,
                 "props3d": [f"{p}, {TAIL}" for p in props],
@@ -115,23 +139,27 @@ def main():
             n = sum(1 for r in rows if r["pack"] == "paper") + 1
             rows.append({
                 "file": f"paper-{desc.split()[1] if desc.startswith('smooth') else desc.split()[0]}-{n:02d}".replace("ivory","hanji"),
-                "pack": "paper", "occasion": "any", "theme": "formal", "method": "photo",
+                "pack": "paper", "occasion": "any", "theme": "formal", "style": "paper", "method": "photo",
                 "textArea": "top", "textColor": "#1C1C1E", "shadow": False, "sub": ["paper"], "defaultText": "",
                 "props3d": [], "scene": f"실물 촬영: {desc}. 자연광, 정면, 그림자 없이, 종이가 화면 전체를 채우게. 1080×1350으로 자르기",
             })
     assert len(rows) == 130, len(rows)
-    assert len({r["file"] for r in rows}) == 130
+    for r in rows:
+        if r["occasion"] in ("seollal", "chuseok"): r["holiday"] = "seol" if r["occasion"] == "seollal" else "chuseok"
+    rows += family_rows()
+    assert len(rows) == 200, len(rows)
+    assert len({r["file"] for r in rows}) == 200
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT/"shotlist.yaml").write_text("# 자동 생성: scripts/make_shotlist.py 를 고친 뒤 다시 실행하세요.\n" +
         yaml.safe_dump({"shots": rows}, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
     with open(OUT/"shotlist.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["순번","파일명","묶음","날","테마","제작","글자자리","글자색","태그","기본문구","Tripo 소품(Text-to-3D, 하나씩)","장면 배치·렌더 지시 (2D 생성 시 프롬프트로도 사용)"])
+        w.writerow(["순번","파일명","묶음","날","테마","계열","명절","제작","글자자리","글자색","태그","기본문구","Tripo 소품(Text-to-3D, 하나씩)","장면 배치·렌더 지시 (2D 생성 시 프롬프트로도 사용)"])
         for n, r in enumerate(rows, 1):
-            w.writerow([n, r["file"]+".png", r["pack"], r["occasion"], r["theme"], r["method"], r["textArea"], r["textColor"],
+            w.writerow([n, r["file"]+".png", r["pack"], r["occasion"], r["theme"], r["style"], r.get("holiday",""), r["method"], r["textArea"], r["textColor"],
                         " ".join(r["sub"]), r["defaultText"].replace("\n"," / "), " | ".join(r["props3d"]), r["scene"]])
     from collections import Counter
-    print(len(rows), Counter(r["pack"] for r in rows), Counter(r["occasion"] for r in rows))
+    print(len(rows), Counter(r["style"] for r in rows), Counter(r.get("holiday") for r in rows), Counter(r["method"] for r in rows))
 
 if __name__ == "__main__":
     main()

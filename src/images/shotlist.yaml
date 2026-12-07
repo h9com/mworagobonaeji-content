@@ -4,6 +4,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -21,6 +22,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -38,6 +40,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -57,6 +60,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -75,6 +79,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -92,6 +97,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -109,6 +115,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -127,6 +134,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -144,6 +152,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -161,6 +170,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -179,6 +189,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -197,6 +208,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -214,6 +226,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -231,6 +244,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -249,6 +263,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -266,6 +281,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -285,6 +301,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -301,6 +318,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -319,6 +337,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -338,6 +357,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -356,6 +376,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -375,6 +396,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -392,6 +414,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -409,6 +432,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -428,6 +452,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -446,6 +471,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -463,6 +489,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -480,6 +507,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -498,6 +526,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -516,6 +545,7 @@ shots:
   pack: today
   occasion: daily
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -533,6 +563,7 @@ shots:
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -545,10 +576,12 @@ shots:
   - a brass bowl of Korean rice cake soup with sliced rice cakes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a brass spoon and chopsticks, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of Korean rice cake soup with sliced rice cakes, with brass spoon and chopsticks, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-tteokguk-02
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -559,10 +592,12 @@ shots:
   - a brass bowl of Korean rice cake soup with sliced rice cakes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a brass spoon and chopsticks, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of Korean rice cake soup with sliced rice cakes, with brass spoon and chopsticks, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-tteokguk-03
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -573,10 +608,12 @@ shots:
   - a brass bowl of Korean rice cake soup with sliced rice cakes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a brass spoon and chopsticks, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of Korean rice cake soup with sliced rice cakes, with brass spoon and chopsticks, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-tteokguk-04
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -587,10 +624,12 @@ shots:
   - a brass bowl of Korean rice cake soup with sliced rice cakes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a brass spoon and chopsticks, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of Korean rice cake soup with sliced rice cakes, with brass spoon and chopsticks, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-tteokguk-05
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -601,10 +640,12 @@ shots:
   - a brass bowl of Korean rice cake soup with sliced rice cakes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a brass spoon and chopsticks, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of Korean rice cake soup with sliced rice cakes, with brass spoon and chopsticks, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-bojagi-01
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -616,10 +657,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted indigo, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a folded Korean wrapping cloth in muted indigo, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-bojagi-02
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -629,10 +672,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted indigo, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a folded Korean wrapping cloth in muted indigo, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-bojagi-03
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -642,10 +687,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted indigo, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a folded Korean wrapping cloth in muted indigo, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-bojagi-04
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -655,10 +702,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted indigo, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a folded Korean wrapping cloth in muted indigo, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-bojagi-05
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -668,10 +717,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted indigo, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a folded Korean wrapping cloth in muted indigo, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-plum-01
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -684,10 +735,12 @@ shots:
   - a thin plum blossom branch with a few white flowers, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a Korean white porcelain moon jar, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a thin plum blossom branch in a white moon jar, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-plum-02
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -698,10 +751,12 @@ shots:
   - a thin plum blossom branch with a few white flowers, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a Korean white porcelain moon jar, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a thin plum blossom branch in a white moon jar, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-plum-03
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -712,10 +767,12 @@ shots:
   - a thin plum blossom branch with a few white flowers, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a Korean white porcelain moon jar, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a thin plum blossom branch in a white moon jar, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-plum-04
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -726,10 +783,12 @@ shots:
   - a thin plum blossom branch with a few white flowers, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a Korean white porcelain moon jar, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a thin plum blossom branch in a white moon jar, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-soban-01
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -741,10 +800,12 @@ shots:
   - a small round Korean wooden soban table, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a celadon teacup, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a small round Korean wooden tray table with a teacup, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-soban-02
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -755,10 +816,12 @@ shots:
   - a small round Korean wooden soban table, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a celadon teacup, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a small round Korean wooden tray table with a teacup, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-soban-03
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -769,10 +832,12 @@ shots:
   - a small round Korean wooden soban table, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a celadon teacup, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a small round Korean wooden tray table with a teacup, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-yut-01
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -784,10 +849,12 @@ shots:
   - a wooden yut stick, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a small straw mat, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: four wooden yut sticks laid on a straw mat, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-yut-02
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -798,10 +865,12 @@ shots:
   - a wooden yut stick, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a small straw mat, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: four wooden yut sticks laid on a straw mat, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: seol-yut-03
   pack: season
   occasion: seollal
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -812,10 +881,12 @@ shots:
   - a wooden yut stick, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a small straw mat, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: four wooden yut sticks laid on a straw mat, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: seol
 - file: chuseok-songpyeon-01
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -827,10 +898,12 @@ shots:
   props3d:
   - a wooden plate of half-moon shaped Korean rice cakes with pine needles, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a wooden plate of half-moon shaped Korean rice cakes with pine needles, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-songpyeon-02
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -840,10 +913,12 @@ shots:
   props3d:
   - a wooden plate of half-moon shaped Korean rice cakes with pine needles, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a wooden plate of half-moon shaped Korean rice cakes with pine needles, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-songpyeon-03
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -853,10 +928,12 @@ shots:
   props3d:
   - a wooden plate of half-moon shaped Korean rice cakes with pine needles, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a wooden plate of half-moon shaped Korean rice cakes with pine needles, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-songpyeon-04
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -866,10 +943,12 @@ shots:
   props3d:
   - a wooden plate of half-moon shaped Korean rice cakes with pine needles, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a wooden plate of half-moon shaped Korean rice cakes with pine needles, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-songpyeon-05
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -879,10 +958,12 @@ shots:
   props3d:
   - a wooden plate of half-moon shaped Korean rice cakes with pine needles, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a wooden plate of half-moon shaped Korean rice cakes with pine needles, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-persimmon-01
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -895,10 +976,12 @@ shots:
   - a persimmon tree branch with three ripe persimmons and dry leaves, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a tall matte ceramic vase, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a persimmon branch with ripe persimmons in a ceramic vase, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-persimmon-02
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -909,10 +992,12 @@ shots:
   - a persimmon tree branch with three ripe persimmons and dry leaves, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a tall matte ceramic vase, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a persimmon branch with ripe persimmons in a ceramic vase, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-persimmon-03
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -923,10 +1008,12 @@ shots:
   - a persimmon tree branch with three ripe persimmons and dry leaves, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a tall matte ceramic vase, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a persimmon branch with ripe persimmons in a ceramic vase, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-persimmon-04
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -937,10 +1024,12 @@ shots:
   - a persimmon tree branch with three ripe persimmons and dry leaves, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a tall matte ceramic vase, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a persimmon branch with ripe persimmons in a ceramic vase, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the lower 60% of the frame. The top 30% shows only the plain wall with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-persimmon-05
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -951,10 +1040,12 @@ shots:
   - a persimmon tree branch with three ripe persimmons and dry leaves, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a tall matte ceramic vase, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a persimmon branch with ripe persimmons in a ceramic vase, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-moonjar-01
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -966,10 +1057,12 @@ shots:
   props3d:
   - a Korean white porcelain moon jar, slightly uneven glaze, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a white moon jar lit by soft moonlight from the window, on a dark walnut table by a window at night. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-moonjar-02
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -979,10 +1072,12 @@ shots:
   props3d:
   - a Korean white porcelain moon jar, slightly uneven glaze, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a white moon jar lit by soft moonlight from the window, on a dark walnut table by a window at night. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-moonjar-03
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -992,10 +1087,12 @@ shots:
   props3d:
   - a Korean white porcelain moon jar, slightly uneven glaze, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a white moon jar lit by soft moonlight from the window, on a dark walnut table by a window at night. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-moonjar-04
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -1005,10 +1102,12 @@ shots:
   props3d:
   - a Korean white porcelain moon jar, slightly uneven glaze, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a white moon jar lit by soft moonlight from the window, on a dark walnut table by a window at night. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-harvest-01
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1023,10 +1122,12 @@ shots:
   - a few dried jujubes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a few chestnuts, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of chestnuts, jujubes and Korean pears, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-harvest-02
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1039,10 +1140,12 @@ shots:
   - a few dried jujubes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a few chestnuts, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of chestnuts, jujubes and Korean pears, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-harvest-03
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1055,10 +1158,12 @@ shots:
   - a few dried jujubes, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   - a few chestnuts, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a brass bowl of chestnuts, jujubes and Korean pears, on a plain oatmeal linen tablecloth against a plain warm-white hanji paper wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-bojagi-01
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1070,10 +1175,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted ochre, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a muted ochre Korean wrapping cloth, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-bojagi-02
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1083,10 +1190,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted ochre, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a muted ochre Korean wrapping cloth, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: chuseok-bojagi-03
   pack: season
   occasion: chuseok
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1096,10 +1205,12 @@ shots:
   props3d:
   - a box wrapped in a Korean bojagi cloth in muted ochre, tied knot on top, realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
   scene: a gift wrapped in a muted ochre Korean wrapping cloth, on a light oak wooden tabletop against a plain warm-white plaster wall. soft natural window light from the left, gentle soft shadows, camera 20 degrees above eye level, vertical 4:5 framing. Subject placed in the upper 60% of the frame. The bottom 30% shows only the plain surface with nothing on it. Bottom-right corner empty. realistic proportions, physically based materials, natural surface detail, muted natural colors, no text, no letters, no numbers, no logo, no stamp, no characters, no people, no animals
+  holiday: chuseok
 - file: newyear-plum-01
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1115,6 +1226,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1128,6 +1240,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1141,6 +1254,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1154,6 +1268,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1169,6 +1284,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1182,6 +1298,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1195,6 +1312,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1208,6 +1326,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1224,6 +1343,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1238,6 +1358,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1252,6 +1373,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1266,6 +1388,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1281,6 +1404,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1295,6 +1419,7 @@ shots:
   pack: season
   occasion: new_year
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1309,6 +1434,7 @@ shots:
   pack: event
   occasion: birthday
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1323,6 +1449,7 @@ shots:
   pack: event
   occasion: birthday
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1336,6 +1463,7 @@ shots:
   pack: event
   occasion: birthday
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1349,6 +1477,7 @@ shots:
   pack: event
   occasion: birthday
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1363,6 +1492,7 @@ shots:
   pack: event
   occasion: birthday
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1376,6 +1506,7 @@ shots:
   pack: event
   occasion: wedding
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1391,6 +1522,7 @@ shots:
   pack: event
   occasion: wedding
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1404,6 +1536,7 @@ shots:
   pack: event
   occasion: wedding
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1417,6 +1550,7 @@ shots:
   pack: event
   occasion: promotion
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1432,6 +1566,7 @@ shots:
   pack: event
   occasion: promotion
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1445,6 +1580,7 @@ shots:
   pack: event
   occasion: get_well
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1461,6 +1597,7 @@ shots:
   pack: event
   occasion: get_well
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1475,6 +1612,7 @@ shots:
   pack: event
   occasion: get_well
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1489,6 +1627,7 @@ shots:
   pack: event
   occasion: thanks
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1504,6 +1643,7 @@ shots:
   pack: event
   occasion: thanks
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1517,6 +1657,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1531,6 +1672,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1544,6 +1686,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1557,6 +1700,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: top
   textColor: '#1C1C1E'
@@ -1570,6 +1714,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1583,6 +1728,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1597,6 +1743,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1610,6 +1757,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1623,6 +1771,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1639,6 +1788,7 @@ shots:
   pack: season
   occasion: parents_day
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1653,6 +1803,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -1668,6 +1819,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -1681,6 +1833,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -1694,6 +1847,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#FFFFFF'
@@ -1707,6 +1861,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1723,6 +1878,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1737,6 +1893,7 @@ shots:
   pack: season
   occasion: year_end
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1751,6 +1908,7 @@ shots:
   pack: season
   occasion: christmas
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1767,6 +1925,7 @@ shots:
   pack: season
   occasion: christmas
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1781,6 +1940,7 @@ shots:
   pack: season
   occasion: christmas
   theme: warm
+  style: jeongmul
   method: tripo
   textArea: bottom
   textColor: '#1C1C1E'
@@ -1795,6 +1955,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1808,6 +1969,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1821,6 +1983,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1834,6 +1997,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1847,6 +2011,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1860,6 +2025,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1873,6 +2039,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1886,6 +2053,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1899,6 +2067,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1912,6 +2081,7 @@ shots:
   pack: paper
   occasion: any
   theme: formal
+  style: paper
   method: photo
   textArea: top
   textColor: '#1C1C1E'
@@ -1921,3 +2091,1018 @@ shots:
   defaultText: ''
   props3d: []
   scene: '실물 촬영: warm grey textured paper. 자연광, 정면, 그림자 없이, 종이가 화면 전체를 채우게. 1080×1350으로 자르기'
+- file: seol-hanji-tteokguk-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a bowl of Korean rice-cake soup (tteokguk) in a brass yugi bowl with brass spoon and chopsticks on a dark lacquered soban table, top-down view, steam rising. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-hanji-bokjumeoni-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a pair of silk lucky pouches (bokjumeoni) in deep red and indigo with gold-thread trim and no embroidery of letters, lying on ivory hanji. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-hanji-kkotsin-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a pair of embroidered silk flower shoes (kkotsin) beside a white envelope on a polished wooden maru floor, soft morning light. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-hanji-yakgwa-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: traditional Korean sweets yakgwa and jeonggwa arranged on a small white porcelain plate on a lacquered tray, close-up. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-hanji-plumgift-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a gift box wrapped in a deep red silk bojagi, a small plum blossom branch laid on top, against a hanji sliding door. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-ink-plum-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: an old plum tree branch in bloom with a few red blossoms, light snow. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-ink-sunrise-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a red sun rising over layered mountains, light ink mist. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-land-sunrise-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: New Year's first sunrise over the East Sea with a single rocky islet, clear sky above. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-land-snowhanok-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a hanok village covered in fresh snow at dawn, smoke-free calm, pale pink sky. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: seol-flower-plum-01
+  pack: season
+  occasion: seollal
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - seollal
+  defaultText: ''
+  props3d: []
+  scene: a branch of red plum blossoms with a little snow. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: seol
+- file: chuseok-hanji-songpyeon-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: colorful songpyeon rice cakes on fresh pine needles in a brass yugi plate on a lacquered soban table, close-up. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-hanji-fruits-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: ripe persimmons, chestnuts and jujubes arranged on a low wooden soban table, ivory hanji wall behind. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-hanji-gift-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a gift box wrapped in a navy silk bojagi beside a basket of Korean pears, on a wooden maru floor. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-hanji-moonwindow-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#FFFFFF'
+  shadow: true
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a round full moon seen through an open hanok lattice window at dusk, a small dish of songpyeon on the sill. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-hanji-courtyard-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#FFFFFF'
+  shadow: true
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a hanok courtyard at dusk under a full moon, persimmon tree with orange fruit, paper lanterns glowing softly. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-ink-moon-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a large pale full moon above a pine branch and autumn grass. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-ink-persimmon-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a persimmon branch heavy with ripe fruit. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-land-silvergrass-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#FFFFFF'
+  shadow: true
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: silver grass (eulalia) field glowing under a rising full moon, deep blue evening sky. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-land-rice-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: golden rice paddies and a small country house at sunset, calm sky. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: chuseok-flower-mum-01
+  pack: season
+  occasion: chuseok
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - chuseok
+  defaultText: ''
+  props3d: []
+  scene: a cluster of yellow and white autumn chrysanthemums. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. ultra-detailed, high-end editorial quality, refined color grading, no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+  holiday: chuseok
+- file: today-hanji-baekja-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: a single white porcelain jar on a low wooden soban table against a hanji-paper sliding door. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-yugi-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: a brass yugi bowl with a matching lid on a folded undyed ramie cloth, top-down view. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-bojagi-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - thanks
+  - gift
+  defaultText: ''
+  props3d: []
+  scene: a small gift box wrapped in an indigo silk bojagi cloth with a simple knot, on light wood floor. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-teaset-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - morning
+  - tea
+  defaultText: ''
+  props3d: []
+  scene: a celadon tea set on a round wooden soban, steam rising, paper window light. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-window-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - morning
+  defaultText: ''
+  props3d: []
+  scene: a traditional latticed paper window glowing with morning light, a small pot of orchid on the wooden sill. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-maru-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - weekend
+  defaultText: ''
+  props3d: []
+  scene: the empty wooden floor of a hanok maru looking out to a small garden, soft morning light. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-norigae-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - flower
+  defaultText: ''
+  props3d: []
+  scene: a single silk norigae tassel in deep red lying on hanji paper, close-up. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-onggi-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  - winter
+  defaultText: ''
+  props3d: []
+  scene: three onggi earthenware jars of different sizes in a sunny courtyard against a stone wall. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-brush-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - long_time
+  defaultText: ''
+  props3d: []
+  scene: an ink stone, a brush resting on a ceramic brush rest and a blank sheet of hanji, top-down. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-hanji-dried-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: hanji
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  - winter
+  defaultText: ''
+  props3d: []
+  scene: dried persimmons hanging on a string under the wooden eaves, blue sky. Korean traditional still life, photorealistic, hanji paper and natural wood textures, muted earthy ivory and clay tones, soft daylight from a paper window, quiet and elegant. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-magnolia-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - spring
+  defaultText: ''
+  props3d: []
+  scene: one white magnolia blossom on a bare branch. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-cherry-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - spring
+  defaultText: ''
+  props3d: []
+  scene: a spray of pale cherry blossoms against soft blue sky. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-peony-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - flower
+  - birthday
+  defaultText: ''
+  props3d: []
+  scene: a single soft pink peony in full bloom. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-hydrangea-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - summer
+  - rain
+  defaultText: ''
+  props3d: []
+  scene: a head of pale blue hydrangea with a few water droplets. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-lotus-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - summer
+  defaultText: ''
+  props3d: []
+  scene: a white lotus flower above calm green pond water. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-cosmos-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: a few pink and white cosmos flowers swaying, soft sky behind. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-mum-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: a cluster of small yellow chrysanthemums. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-camellia-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - winter
+  defaultText: ''
+  props3d: []
+  scene: a red camellia flower with glossy leaves and a little snow. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-freesia-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: a few yellow freesias in a clear glass. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-flower-carnation-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: flower
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - carnation
+  - thanks
+  defaultText: ''
+  props3d: []
+  scene: a small bunch of red carnations tied with a plain ribbon. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, delicate and calm. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-seaside-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: a calm early-morning sea with a gentle horizon, small waves on a sandy beach. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-mountain-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - long_time
+  - cheer
+  defaultText: ''
+  props3d: []
+  scene: layered blue mountain ridges in morning mist. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-barley-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - spring
+  - summer
+  defaultText: ''
+  props3d: []
+  scene: a green barley field rippling in the wind under a pale sky. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-canola-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - spring
+  defaultText: ''
+  props3d: []
+  scene: a yellow canola flower field by the sea on Jeju island. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-rice-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: golden ripe rice paddies in autumn, low sun. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-maple-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: a quiet mountain path covered with red and orange maple leaves. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-snowhanok-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - winter
+  defaultText: ''
+  props3d: []
+  scene: snow-covered hanok rooftops in soft winter morning light. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-sunrise-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - new_year
+  - cheer
+  defaultText: ''
+  props3d: []
+  scene: a sunrise over the East Sea, warm sky fading to pale blue. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-rainroad-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - rain
+  defaultText: ''
+  props3d: []
+  scene: a rainy tree-lined country road, soft mist, wet asphalt reflections. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-land-lake-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: landscape
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - weekend
+  defaultText: ''
+  props3d: []
+  scene: a still lake reflecting mountains on a clear morning. serene Korean landscape photography, photorealistic, wide calm composition, soft natural light, gentle colors, uncluttered, no buildings with signs. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-plum-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - winter
+  - new_year
+  defaultText: ''
+  props3d: []
+  scene: a branch of plum blossoms (maehwa). traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-orchid-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - long_time
+  defaultText: ''
+  props3d: []
+  scene: a few long orchid leaves and one flower. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-bamboo-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - cheer
+  defaultText: ''
+  props3d: []
+  scene: three bamboo stalks with leaves. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-pine-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - birthday
+  - birthday
+  defaultText: ''
+  props3d: []
+  scene: an old pine tree on a rock. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-lotus-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - summer
+  defaultText: ''
+  props3d: []
+  scene: a lotus flower and one large leaf. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-mountain-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: distant misty mountains and a small boat on still water. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-persimmon-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: two persimmons on a short branch. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-chrysanthemum-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: a few chrysanthemum blossoms. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-grapes-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - summer
+  - harvest
+  defaultText: ''
+  props3d: []
+  scene: a hanging bunch of grapes with vine leaves. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-ink-moon-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: ink
+  method: image2d
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - evening
+  - long_time
+  defaultText: ''
+  props3d: []
+  scene: a pale full moon over a single pine branch. traditional Korean ink wash painting with light watercolor tint (sumuk damchae) on textured warm-white hanji paper, delicate confident brushwork, visible paper grain, more than half the paper left empty. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-lemon-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  defaultText: ''
+  props3d: []
+  scene: one lemon with a leaf on butter-yellow. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-cup-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - morning
+  defaultText: ''
+  props3d: []
+  scene: a ceramic mug on dusty sage green. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-tulip-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - spring
+  defaultText: ''
+  props3d: []
+  scene: a single pink tulip in a glass on soft blush pink. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-orange-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - cheer
+  defaultText: ''
+  props3d: []
+  scene: a halved orange on muted terracotta. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-vase-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - long_time
+  defaultText: ''
+  props3d: []
+  scene: a matte blue vase with one stem on dusty blue. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the lower 60% of the frame. The top 30% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-peach-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - summer
+  defaultText: ''
+  props3d: []
+  scene: two peaches on pale peach. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-pear-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - autumn
+  defaultText: ''
+  props3d: []
+  scene: a Korean pear on warm sand beige. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-book-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - weekend
+  defaultText: ''
+  props3d: []
+  scene: a closed linen-bound book and reading glasses on oatmeal. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-plum-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#FFFFFF'
+  shadow: true
+  sub:
+  - summer
+  defaultText: ''
+  props3d: []
+  scene: a few dark plums on deep plum purple. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
+- file: today-color-mug-night-01
+  pack: today
+  occasion: daily
+  theme: warm
+  style: color
+  method: tripo
+  textArea: bottom
+  textColor: '#FFFFFF'
+  shadow: true
+  sub:
+  - evening
+  - cheer
+  defaultText: ''
+  props3d: []
+  scene: a cup of warm tea on deep navy. minimal modern still life, photorealistic, seamless matte paper backdrop, tonal color palette where object and background share one muted hue, soft studio light, clean soft shadow. vertical 4:5 framing. Subject in the upper 60% of the frame. The bottom 30% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no characters, no people, no animals
