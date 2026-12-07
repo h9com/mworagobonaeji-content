@@ -24,6 +24,11 @@ MAX_WEBP_BYTES = 150 * 1024
 TEXT_AREAS = {"top", "bottom"}
 THEMES = {"warm", "formal"}
 TEXT_TONES = {"dark", "light"}
+TEXT_COLORS = {"#1C1C1E": "dark", "#FFFFFF": "light"}
+# 배경 계열 (앱 칩: 담백 jeongmul, 전통 hanji, 꽃 flower, 풍경 landscape, 수묵 ink, 컬러 color).
+# paper는 격식 테마 종이 배경: 칩에 띄우지 않고 격식에서 자동으로만 쓴다.
+STYLES = {"jeongmul", "hanji", "flower", "landscape", "ink", "color", "paper"}
+HOLIDAYS = {"seol", "chuseok"}
 PLACEHOLDER = re.compile(r"\{([^}]*)\}")
 
 
@@ -58,8 +63,15 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
             continue
         if m.get("textArea") not in TEXT_AREAS:
             errors.append(f"{where}: textArea는 top|bottom")
-        if m.get("textTone") not in TEXT_TONES:
-            errors.append(f"{where}: textTone은 dark|light")
+        # 글자색: textColor(#1C1C1E|#FFFFFF, 콘텐츠방 형식) 또는 textTone(dark|light)
+        tone = TEXT_COLORS.get(str(m.get("textColor", "")).upper()) or m.get("textTone")
+        if tone not in TEXT_TONES:
+            errors.append(f"{where}: textColor는 #1C1C1E|#FFFFFF (또는 textTone dark|light)")
+        style = m.get("style", "jeongmul")
+        if style not in STYLES:
+            errors.append(f"{where}: style은 {'|'.join(sorted(STYLES))}")
+        if m.get("holiday") is not None and m.get("holiday") not in HOLIDAYS:
+            errors.append(f"{where}: holiday는 seol|chuseok (없으면 필드 생략)")
         if m.get("theme") not in THEMES:
             errors.append(f"{where}: theme은 warm|formal (light는 배경 파일 없음)")
         if "character" in m or "hasCharacter" in m:
@@ -88,9 +100,13 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
             "h": CARD_H,
             "theme": m.get("theme"),
             "textArea": m.get("textArea"),
-            "textTone": m.get("textTone"),
+            "textTone": tone,
+            "shadow": bool(m.get("shadow", False)),
+            "style": style,
             "sub": m.get("sub") or [],
         }
+        if m.get("holiday"):
+            result[iid]["holiday"] = m["holiday"]
         if m.get("defaultText"):
             result[iid]["defaultText"] = m["defaultText"]
     return result

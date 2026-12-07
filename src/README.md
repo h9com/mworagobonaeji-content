@@ -33,7 +33,7 @@ python3 scripts/build_phrases.py --check  # 검증만
 | 파일 | 내용 |
 |---|---|
 | `images/*.png·jpg·webp` | 배경 원본 1080×1350. 빌드가 WebP로 바꾸고 내용 해시 파일명으로 게시 |
-| `images.yaml` | 배경 메타: `id, file, theme(warm\|formal), textArea(top\|bottom), textTone(dark\|light), sub[], defaultText?` |
+| `images.yaml` | 배경 메타: `id, file, theme(warm\|formal), textArea(top\|bottom), textColor(#1C1C1E\|#FFFFFF) 또는 textTone(dark\|light), shadow?, style(jeongmul\|hanji\|flower\|landscape\|ink\|color\|paper), holiday?(seol\|chuseok), sub[], defaultText?` |
 | `daily/YYYY-MM.yaml` | 날짜별 오늘의 카드 (이미지 id 목록) |
 | `seasons/<팩 id>.yaml` | 시즌팩: `activeFrom, activeTo, images[]` |
 | `calendar/<연도>.json` | 천문연 특일 정보. Actions "달력 데이터 받기"가 PR로 갱신 (손으로 고치지 않음) |
