@@ -25,9 +25,9 @@ TEXT_AREAS = {"top", "bottom"}
 THEMES = {"warm", "formal"}
 TEXT_TONES = {"dark", "light"}
 TEXT_COLORS = {"#1C1C1E": "dark", "#FFFFFF": "light"}
-# 배경 계열 (앱 칩: 담백 jeongmul, 전통 hanji, 꽃 flower, 풍경 landscape, 수묵 ink, 컬러 color).
-# paper는 격식 테마 종이 배경: 칩에 띄우지 않고 격식에서 자동으로만 쓴다.
-STYLES = {"jeongmul", "hanji", "flower", "landscape", "ink", "color", "paper"}
+# 배경 계열 (디자인 최종): 담백 jeongmul, 손그림 drawn, 꽃 flower, hanji(명절 전용).
+# 큰 글씨 카드(plain)는 이미지 없이 앱이 단색으로 그리므로 images.yaml에 넣지 않는다.
+STYLES = {"jeongmul", "drawn", "flower", "hanji"}
 HOLIDAYS = {"seol", "chuseok"}
 PLACEHOLDER = re.compile(r"\{([^}]*)\}")
 
@@ -50,6 +50,19 @@ def write_json(path: Path, obj) -> str:
     data = json.dumps(obj, ensure_ascii=False, separators=(",", ":"), sort_keys=False).encode("utf-8")
     path.write_bytes(data)
     return hashlib.sha256(data).hexdigest()
+
+
+def fit_card(im: Image.Image) -> Image.Image | None:
+    """4:5는 1080×1350으로 줄이고, 3:4(Nano Banana 생성 비율)는 너비 1080에 맞춘 뒤 가운데 1350만 남긴다."""
+    w, h = im.size
+    ratio = h / w
+    if abs(ratio - 1.25) < 0.01:
+        return im.resize((CARD_W, CARD_H), Image.LANCZOS) if (w, h) != (CARD_W, CARD_H) else im
+    if abs(ratio - 4 / 3) < 0.01:
+        scaled = im.resize((CARD_W, round(CARD_W * ratio)), Image.LANCZOS)
+        top = (scaled.height - CARD_H) // 2
+        return scaled.crop((0, top, CARD_W, top + CARD_H))
+    return None
 
 
 def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
@@ -81,8 +94,9 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
             errors.append(f"{where}: 파일 없음 {path}")
             continue
         with Image.open(path) as im:
-            if im.size != (CARD_W, CARD_H):
-                errors.append(f"{where}: 크기 {im.size}, {CARD_W}x{CARD_H}여야 함")
+            im = fit_card(im)
+            if im is None:
+                errors.append(f"{where}: 비율이 4:5나 3:4가 아님")
                 continue
             from io import BytesIO
             buf = BytesIO()
