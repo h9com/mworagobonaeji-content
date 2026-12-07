@@ -13,6 +13,8 @@ OUT = ROOT / "public" / "v1" / "packs" / "phrases.json"
 MAX_LINES = 3
 # 디자인 가이드 v2 합성 규칙: 테마별 글자 폭(px)과 자동 축소 최소 글자 크기(px)
 THEME_FIT = {"warm": (952, 64), "formal": (888, 64), "light": (888, 96)}
+# 단문 최소 글자 수({name} 빼고). 너무 짧은 기본 문장을 막는다 (2026-12-07 현식 요청). 가벼움은 글씨가 커서 낮게.
+SHORT_MIN = {"warm": 22, "formal": 22, "light": 14}
 
 NARROW = set(" .,?!·'\"()")
 def text_em(s):
@@ -95,6 +97,9 @@ def main(check_only=False):
                 if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
                 length = length_of(body)
                 if length is None: errors.append(f"{where}: {len(body)}자, 장문 상한 400자 초과")
+                if length == "short":
+                    mn = SHORT_MIN[rel_by[rid]["theme"]]
+                    if len(body) < mn: errors.append(f"{where}: 단문 {len(body)}자, 최소 {mn}자 → '{body.replace(chr(10),' / ')}'")
                 if o["textOnly"]:
                     if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
                     if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")

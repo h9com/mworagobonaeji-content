@@ -4978,7 +4978,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊은 애도를 표합니다."
+   "text": "{name} 깊은 애도를 표합니다.\n업무는 염려 마시고\n고인을 잘 모시길 바랍니다."
   },
   {
    "id": "ph_condolence_boss_05",
@@ -5010,7 +5010,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 깊은 위로를 드립니다.\n몸 잘 챙기세요."
+   "text": "{name} 깊은 위로를 드립니다.\n경황없으시겠지만\n몸 잘 챙기세요."
   },
   {
    "id": "ph_condolence_boss_09",
@@ -5098,7 +5098,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 깊은 위로를 전해요."
+   "text": "{name} 깊은 위로를 전해요.\n일은 걱정 말고\n잘 모시고 와요."
   },
   {
    "id": "ph_condolence_coworker_05",
@@ -5114,7 +5114,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 일 걱정은 말고\n잘 모셔요."
+   "text": "{name} 일 걱정은 말고\n잘 모셔요.\n깊은 위로를 전해요."
   },
   {
    "id": "ph_condolence_coworker_07",
@@ -5122,7 +5122,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 소식 들었어.\n곧 갈게."
+   "text": "{name} 소식 들었어.\n곧 갈게.\n끼니는 꼭 챙겨."
   },
   {
    "id": "ph_condolence_coworker_08",
@@ -5234,7 +5234,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 삼가 조의를 표합니다."
+   "text": "{name} 삼가 조의를 표합니다.\n유가족분들께\n깊은 위로를 드립니다."
   },
   {
    "id": "ph_condolence_client_05",
@@ -5242,7 +5242,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊은 애도의 뜻을\n전합니다."
+   "text": "{name} 깊은 애도의 뜻을\n전합니다. 부디 마음\n잘 추스르시길 바랍니다."
   },
   {
    "id": "ph_condolence_client_06",
@@ -5258,7 +5258,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 유가족분들께\n깊은 위로를 드립니다."
+   "text": "{name} 유가족분들께\n깊은 위로를 드립니다.\n삼가 조의를 표합니다."
   },
   {
    "id": "ph_condolence_client_08",
@@ -5266,7 +5266,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 황망한 소식에\n위로의 말씀을 드립니다."
+   "text": "{name} 황망한 소식에\n위로의 말씀을 드립니다.\n삼가 고인의 명복을 빕니다."
   },
   {
    "id": "ph_condolence_client_09",
@@ -5354,7 +5354,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 곁에 있을게."
+   "text": "{name} 곁에 있을게.\n무슨 말을 해야 할지\n모르겠다. 곧 갈게."
   },
   {
    "id": "ph_condolence_friend_05",
@@ -5362,7 +5362,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 소식 들었다.\n지금 갈게."
+   "text": "{name} 소식 들었다.\n지금 갈게.\n조금만 버텨."
   },
   {
    "id": "ph_condolence_friend_06",
@@ -5490,7 +5490,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 깊은 위로를 전해요."
+   "text": "{name} 깊은 위로를 전해요.\n아이들은 걱정 말고\n잘 모시고 와요."
   },
   {
    "id": "ph_condolence_siblings_05",
@@ -5498,7 +5498,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 얼마나 마음 아파요.\n곧 갈게요."
+   "text": "{name} 얼마나 마음 아파요.\n곧 갈게요.\n끼니 거르지 말아요."
   },
   {
    "id": "ph_condolence_siblings_06",
@@ -5506,7 +5506,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 많이 힘들지.\n지금 갈게."
+   "text": "{name} 많이 힘들지.\n지금 갈게.\n혼자 다 하려고 하지 마."
   },
   {
    "id": "ph_condolence_siblings_07",
@@ -5514,7 +5514,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 사돈어른의 명복을\n빕니다."
+   "text": "{name} 사돈어른의 명복을 빕니다.\n얼마나 상심이 클지\n마음이 아파요."
   },
   {
    "id": "ph_condolence_siblings_08",
@@ -5522,7 +5522,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 애들은 내가 볼게요.\n아무 걱정 말아요."
+   "text": "{name} 애들은 내가 볼게요.\n아무 걱정 말고\n잘 모시고 와요."
   },
   {
    "id": "ph_condolence_siblings_09",
@@ -5618,7 +5618,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 깊은 위로를 드립니다."
+   "text": "{name} 깊은 위로를 드립니다.\n경황없으실 텐데\n몸 상하지 않게 챙기세요."
   },
   {
    "id": "ph_condolence_acquaintance_05",
@@ -5634,7 +5634,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 소식 듣고\n마음이 무거워요."
+   "text": "{name} 소식 듣고\n마음이 무거워요.\n깊은 위로를 드립니다."
   },
   {
    "id": "ph_condolence_acquaintance_07",
@@ -5642,7 +5642,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 필요한 일 있으면\n언제든 말씀하세요."
+   "text": "{name} 필요한 일 있으면\n언제든 말씀하세요.\n깊은 위로를 드립니다."
   },
   {
    "id": "ph_condolence_acquaintance_08",
@@ -5650,7 +5650,7 @@
    "relation": "acquaintance",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 삼가 고인의\n명복을 빕니다."
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 위로를 드립니다."
   },
   {
    "id": "ph_condolence_acquaintance_09",
@@ -5730,7 +5730,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊이 감사드립니다."
+   "text": "{name} 깊이 감사드립니다.\n보내 주신 위로 덕분에\n장례를 잘 마쳤습니다."
   },
   {
    "id": "ph_condolence_reply_boss_04",
@@ -5738,7 +5738,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 보내 주신 위로에\n큰 힘을 얻었습니다."
+   "text": "{name} 보내 주신 위로에\n큰 힘을 얻었습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_boss_05",
@@ -5746,7 +5746,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 덕분에 장례를\n잘 마쳤습니다."
+   "text": "{name} 덕분에 장례를\n잘 마쳤습니다.\n복귀해서 인사드리겠습니다."
   },
   {
    "id": "ph_condolence_reply_boss_06",
@@ -5754,7 +5754,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 와 주셔서\n정말 감사했어요."
+   "text": "{name} 와 주셔서\n정말 감사했어요.\n덕분에 잘 모셨어요."
   },
   {
    "id": "ph_condolence_reply_boss_07",
@@ -5762,7 +5762,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 곧 복귀해서\n인사드리겠습니다."
+   "text": "{name} 곧 복귀해서\n인사드리겠습니다.\n배려에 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_boss_08",
@@ -5770,7 +5770,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 배려해 주신 덕분에\n잘 모셨습니다."
+   "text": "{name} 배려해 주신 덕분에\n잘 모셨습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_boss_09",
@@ -5778,7 +5778,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 보내 주신 조화\n감사히 받았어요."
+   "text": "{name} 보내 주신 조화\n감사히 받았어요.\n마음 깊이 감사드려요."
   },
   {
    "id": "ph_condolence_reply_boss_10",
@@ -5786,7 +5786,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 마음\n잊지 않겠습니다."
+   "text": "{name} 따뜻한 마음\n잊지 않겠습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_boss_11",
@@ -5882,7 +5882,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 정말 고마웠어요."
+   "text": "{name} 정말 고마웠어요.\n덕분에 잘 모셨어요.\n복귀해서 인사할게요."
   },
   {
    "id": "ph_condolence_reply_coworker_04",
@@ -5890,7 +5890,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 와 줘서 큰 힘이\n됐어요."
+   "text": "{name} 와 줘서 큰 힘이\n됐어요. 정말 고마워요.\n곧 회사에서 봐요."
   },
   {
    "id": "ph_condolence_reply_coworker_05",
@@ -5898,7 +5898,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 와 줘서\n고마웠어."
+   "text": "{name} 와 줘서 고마웠어.\n덕분에 잘 보내 드렸어.\n이 고마움 안 잊을게."
   },
   {
    "id": "ph_condolence_reply_coworker_06",
@@ -5906,7 +5906,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 일 챙겨 줘서\n고마워요."
+   "text": "{name} 일 챙겨 줘서 고마워요.\n덕분에 걱정 없이\n잘 모셨어요."
   },
   {
    "id": "ph_condolence_reply_coworker_07",
@@ -5914,7 +5914,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에 잘\n모셨어요."
+   "text": "{name} 덕분에 잘 모셨어요.\n와 주고 챙겨 줘서\n정말 고마워요."
   },
   {
    "id": "ph_condolence_reply_coworker_08",
@@ -5922,7 +5922,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 네 위로 덕분에\n버텼다."
+   "text": "{name} 네 위로 덕분에\n버텼다. 정말 고마워.\n밥 한번 살게."
   },
   {
    "id": "ph_condolence_reply_coworker_09",
@@ -5930,7 +5930,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 곧 복귀해서\n인사할게요."
+   "text": "{name} 곧 복귀해서 인사할게요.\n그동안 일 맡아 줘서\n정말 고마워요."
   },
   {
    "id": "ph_condolence_reply_coworker_10",
@@ -6034,7 +6034,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊이 감사드립니다."
+   "text": "{name} 깊이 감사드립니다.\n보내 주신 위로 덕분에\n잘 모셨습니다."
   },
   {
    "id": "ph_condolence_reply_client_04",
@@ -6042,7 +6042,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 보내 주신 조의에\n감사드립니다."
+   "text": "{name} 보내 주신 조의에\n감사드립니다.\n덕분에 장례를 잘 마쳤습니다."
   },
   {
    "id": "ph_condolence_reply_client_05",
@@ -6050,7 +6050,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 덕분에 장례를\n잘 마쳤습니다."
+   "text": "{name} 덕분에 장례를\n잘 마쳤습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_client_06",
@@ -6058,7 +6058,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 위로에\n큰 힘을 얻었습니다."
+   "text": "{name} 따뜻한 위로에\n큰 힘을 얻었습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_client_07",
@@ -6066,7 +6066,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 곧 찾아뵙고\n인사드리겠습니다."
+   "text": "{name} 곧 찾아뵙고\n인사드리겠습니다.\n보내 주신 마음 감사합니다."
   },
   {
    "id": "ph_condolence_reply_client_08",
@@ -6074,7 +6074,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 마음 써 주셔서\n감사해요."
+   "text": "{name} 마음 써 주셔서\n감사해요. 덕분에\n잘 모셨습니다."
   },
   {
    "id": "ph_condolence_reply_client_09",
@@ -6082,7 +6082,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 보내 주신 조화\n감사히 받았습니다."
+   "text": "{name} 보내 주신 조화\n감사히 받았습니다.\n깊이 감사드립니다."
   },
   {
    "id": "ph_condolence_reply_client_10",
@@ -6090,7 +6090,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 배려해 주신 마음\n잊지 않겠습니다."
+   "text": "{name} 배려해 주신 마음\n잊지 않겠습니다.\n덕분에 잘 모셨습니다."
   },
   {
    "id": "ph_condolence_reply_client_11",
@@ -6186,7 +6186,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 정말 고마웠다."
+   "text": "{name} 정말 고마웠다.\n네 덕분에\n잘 보내 드렸다."
   },
   {
    "id": "ph_condolence_reply_friend_04",
@@ -6194,7 +6194,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 와 줘서\n고맙다."
+   "text": "{name} 와 줘서 고맙다.\n네 얼굴 보니까\n그나마 버틸 수 있었다."
   },
   {
    "id": "ph_condolence_reply_friend_05",
@@ -6202,7 +6202,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 네가 있어서\n버텼다."
+   "text": "{name} 네가 있어서 버텼다.\n정말 고맙다.\n조만간 보자."
   },
   {
    "id": "ph_condolence_reply_friend_06",
@@ -6210,7 +6210,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 덕분에 잘\n보내 드렸다."
+   "text": "{name} 덕분에 잘\n보내 드렸다.\n와 줘서 정말 고맙다."
   },
   {
    "id": "ph_condolence_reply_friend_07",
@@ -6218,7 +6218,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 이 고마움\n평생 안 잊는다."
+   "text": "{name} 이 고마움\n평생 안 잊는다.\n와 줘서 고맙다."
   },
   {
    "id": "ph_condolence_reply_friend_08",
@@ -6234,7 +6234,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 조만간 밥\n한번 살게."
+   "text": "{name} 조만간 밥 한번 살게.\n와 줘서 정말 고마웠다.\n덕분에 버텼다."
   },
   {
    "id": "ph_condolence_reply_friend_10",
@@ -6338,7 +6338,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 깊이 감사드려요."
+   "text": "{name} 깊이 감사드려요.\n보내 주신 위로 덕분에\n잘 모셨어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_04",
@@ -6346,7 +6346,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 와 주셔서 큰 힘이\n됐어요."
+   "text": "{name} 와 주셔서 큰 힘이\n됐어요. 덕분에\n장례 잘 마쳤어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_05",
@@ -6354,7 +6354,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에 잘\n모셨어요."
+   "text": "{name} 덕분에 잘 모셨어요.\n와 주시고 위로해 주셔서\n정말 감사했어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_06",
@@ -6362,7 +6362,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 보내 주신 마음\n감사히 받았어요."
+   "text": "{name} 보내 주신 마음\n감사히 받았어요.\n큰 위로가 됐어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_07",
@@ -6370,7 +6370,7 @@
    "relation": "acquaintance",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 위로에\n감사드립니다."
+   "text": "{name} 따뜻한 위로에\n감사드립니다.\n덕분에 잘 모셨습니다."
   },
   {
    "id": "ph_condolence_reply_acquaintance_08",
@@ -6378,7 +6378,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 모임 분들께\n감사 인사 전해 주세요."
+   "text": "{name} 모임 분들께\n감사 인사 전해 주세요.\n덕분에 잘 모셨어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_09",
@@ -6386,7 +6386,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 곧 모임에서\n인사드릴게요."
+   "text": "{name} 곧 모임에서\n인사드릴게요.\n위로해 주셔서 감사했어요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_10",
@@ -6394,7 +6394,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 챙겨 주신 반찬\n잘 먹었어요."
+   "text": "{name} 챙겨 주신 반찬\n잘 먹었어요.\n마음 깊이 감사드려요."
   },
   {
    "id": "ph_condolence_reply_acquaintance_11",
@@ -12454,9 +12454,9 @@
    "id": "ph_teachers_day_kids_teacher_01",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
+   "tone": "polite",
    "length": "short",
-   "text": "{name} 아이를 늘 따뜻하게\n살펴 주셔서\n감사합니다.",
+   "text": "{name} 아이를 늘 따뜻하게\n살펴 주셔서 감사합니다.\n늘 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12504,7 +12504,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 감사드려요.",
+   "text": "{name} 늘 감사드려요.\n덕분에 아이가 매일\n즐겁게 학교에 가요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12516,7 +12516,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 스승의 날을 맞아\n감사 인사드립니다.",
+   "text": "{name} 스승의 날을 맞아\n감사 인사드립니다.\n늘 건강하시길 바랍니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -12528,7 +12528,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이가 매일 학교 가는 걸\n즐거워해요.",
+   "text": "{name} 아이가 매일 학교 가는 걸\n즐거워해요.\n정말 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12540,7 +12540,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이 마음을 먼저 봐 주셔서\n감사해요.",
+   "text": "{name} 아이 마음을 먼저\n봐 주셔서 감사해요.\n늘 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12552,7 +12552,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 건강하시고\n평안하시길 바랍니다.",
+   "text": "{name} 늘 건강하시고\n평안하시길 바랍니다.\n스승의 날 감사드립니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -12564,7 +12564,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에 아이가\n많이 밝아졌어요.",
+   "text": "{name} 덕분에 아이가\n많이 밝아졌어요.\n진심으로 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12576,7 +12576,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이가 학교에서 제일\n좋아하는 분이세요.",
+   "text": "{name} 아이가 학교에서 제일\n좋아하는 분이세요.\n늘 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12588,7 +12588,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 한결같은 가르침에\n감사드립니다.",
+   "text": "{name} 한결같은 가르침에\n감사드립니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -12600,7 +12600,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 아이 편이 되어 주셔서\n고맙습니다.",
+   "text": "{name} 늘 아이 편이 되어 주셔서\n고맙습니다.\n스승의 날 축하드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12612,7 +12612,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 스승의 날\n축하드려요.",
+   "text": "{name} 스승의 날 축하드려요.\n늘 아이들 곁을\n지켜 주셔서 감사해요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12624,7 +12624,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 아이를 믿어 주셔서\n감사합니다.",
+   "text": "{name} 아이를 믿어 주셔서\n감사합니다.\n덕분에 자신감이 생겼어요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12648,7 +12648,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 작은 변화도 알아봐 주셔서\n감사해요.",
+   "text": "{name} 작은 변화도 알아봐\n주셔서 감사해요.\n아이가 많이 자랐어요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12660,7 +12660,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 애써 주시는 마음\n잊지 않겠습니다.",
+   "text": "{name} 늘 애써 주시는 마음\n잊지 않겠습니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -12672,7 +12672,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 웃는 얼굴로 맞아 주셔서\n감사해요.",
+   "text": "{name} 늘 웃는 얼굴로\n맞아 주셔서 감사해요.\n아이가 참 좋아해요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12684,7 +12684,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이와 함께\n감사 인사 전해요.",
+   "text": "{name} 아이와 함께\n감사 인사 전해요.\n늘 건강하고 행복하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12696,7 +12696,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊은 감사의 마음을\n전합니다.",
+   "text": "{name} 깊은 감사의 마음을\n전합니다. 늘 평안하시고\n건강하시길 바랍니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -12708,7 +12708,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 남은 한 해도\n잘 부탁드려요.",
+   "text": "{name} 남은 한 해도\n잘 부탁드려요.\n늘 감사드립니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -12720,7 +12720,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이가 쓴 편지에\n마음을 함께 담아요.",
+   "text": "{name} 아이가 쓴 편지에\n마음을 함께 담아요.\n늘 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -12732,7 +12732,7 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 아이들을 향한 정성에\n고개 숙여 감사드립니다.",
+   "text": "{name} 아이들을 향한 정성에\n고개 숙여 감사드립니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -12744,7 +12744,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 언제나\n응원할게요.",
+   "text": "{name} 언제나 응원할게요.\n아이들 곁에 계셔 주셔서\n감사해요.",
    "imageSub": [
     "carnation",
     "card"
