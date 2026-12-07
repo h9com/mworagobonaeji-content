@@ -67,7 +67,9 @@ def main():
     extra = sorted(set(have) - {r["file"] for r in rows} - {"sample-daily-01"})
     if extra: print("목록에 없는 PNG (메타에서 빠짐):", ", ".join(extra))
     missing = [r["file"] for r in rows if r["file"] not in have]
-    (ROOT / "src" / "images.yaml").write_text(
+    if not meta:
+        print("images.yaml: 올라온 PNG가 없어 쓰지 않음"); 
+    else: (ROOT / "src" / "images.yaml").write_text(
         "# 자동 생성: scripts/make_shotlist.py. 손으로 고치지 말고 final-image-list.csv·OVERRIDES를 고친 뒤 다시 실행.\n"
         "# 필드: 기술 설계 v1 + theme·style·holiday (개발방 build.py 기준)\n" +
         yaml.safe_dump({"images": meta}, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
