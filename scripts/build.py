@@ -28,7 +28,8 @@ TEXT_COLORS = {"#1C1C1E": "dark", "#FFFFFF": "light"}
 # 배경 계열 (디자인 최종): 담백 jeongmul, 손그림 drawn, 꽃 flower, hanji(명절 전용).
 # 큰 글씨 카드(plain)는 이미지 없이 앱이 단색으로 그리므로 images.yaml에 넣지 않는다.
 STYLES = {"jeongmul", "drawn", "flower", "hanji"}
-HOLIDAYS = {"seol", "chuseok"}
+# 시즌 묶음: 설·추석 + 성탄(xmas)·연말(yearend)·신정(newyear)·동지(dongji). 앱이 시기에 맞춰 칩으로 띄운다.
+HOLIDAYS = {"seol", "chuseok", "xmas", "yearend", "newyear", "dongji"}
 PLACEHOLDER = re.compile(r"\{([^}]*)\}")
 
 
@@ -84,7 +85,7 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         if style not in STYLES:
             errors.append(f"{where}: style은 {'|'.join(sorted(STYLES))}")
         if m.get("holiday") is not None and m.get("holiday") not in HOLIDAYS:
-            errors.append(f"{where}: holiday는 seol|chuseok (없으면 필드 생략)")
+            errors.append(f"{where}: holiday는 {'|'.join(sorted(HOLIDAYS))} (없으면 필드 생략)")
         if m.get("theme") not in THEMES:
             errors.append(f"{where}: theme은 warm|formal (light는 배경 파일 없음)")
         if "character" in m or "hasCharacter" in m:

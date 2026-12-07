@@ -1,7 +1,7 @@
 # 배경 메타. 기술 설계 v1 필드 기준(콘텐츠방 확정). 캐릭터 없음.
 # theme: warm(정물 사진) | formal(종이 질감). light 테마는 앱이 그리므로 배경 파일이 없다.
 # textArea: top(0~405px) | bottom(945~1350px)   textTone: dark(#1C1C1E) | light(흰 글자 + 그림자)  (textColor: "#1C1C1E"|"#FFFFFF"도 됨)
-# style: jeongmul|drawn|flower|hanji(명절 전용)   holiday: seol|chuseok (명절 배경만)
+# style: jeongmul|drawn|flower|hanji(명절 전용)   holiday: seol|chuseok|xmas|yearend|newyear|dongji (시즌 배경만)
 # 원본은 4:5(1080×1350) 또는 3:4. 3:4는 빌드가 너비 1080에 맞춰 가운데 4:5만 남긴다.
 images:
   - id: sample-daily-01
