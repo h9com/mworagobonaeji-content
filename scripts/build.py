@@ -126,7 +126,7 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         if m.get("placeholder"):
             result[iid]["placeholder"] = True
         # 섞기용 태그 (값 검사는 콘텐츠방 make_shotlist.py): mood bright|calm|formal, season 날/계절 또는 null, comfort bool(병문안·응원용 차분한 배경)
-        for key in ("mood", "season"):
+        for key in ("mood", "season", "order"):
             if m.get(key) is not None:
                 result[iid][key] = m[key]
         result[iid]["comfort"] = bool(m.get("comfort", False))

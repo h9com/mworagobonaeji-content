@@ -109,6 +109,17 @@ def main():
             if holiday: row["holiday"] = holiday
             rows.append(row)
     if len({r["file"] for r in rows}) != len(rows): errors.append("파일명 중복")
+    # 추천 순서: 계열(style) 안에서 1부터. 기본은 완성본 먼저, 그다음 목록 순.
+    # 매달 사용 통계로 고칠 때는 src/images/_order.yaml의 boost 목록만 고친다.
+    od = yaml.safe_load((OUT / "_order.yaml").read_text(encoding="utf-8")) if (OUT / "_order.yaml").exists() else {}
+    boost = {f: i for i, f in enumerate((od or {}).get("boost") or [])}
+    for f in boost:
+        if f not in {r["file"] for r in rows}: errors.append(f"_order.yaml: 목록에 없는 {f}")
+    by_style = {}
+    for i, r in enumerate(rows): by_style.setdefault(r["style"], []).append((i, r))
+    for g in by_style.values():
+        g.sort(key=lambda ir: (boost.get(ir[1]["file"], len(boost)), not ir[1]["status"].startswith("완성"), ir[0]))
+        for rank, (_, r) in enumerate(g, 1): r["order"] = rank
     mood, cond = load_mix([r["file"] for r in rows], errors)
     for r in rows:
         r["mood"] = mood.get(r["file"]); r["season"] = season_for(r); r["comfort"] = r["file"] in cond
@@ -130,7 +141,7 @@ def main():
         (temp if is_temp else done).append(r["file"])
         m = {"id": r["file"], "file": png.name, "theme": r["theme"], "style": r["style"],
              "textArea": r["textArea"], "textColor": r["textColor"], "shadow": r["shadow"], "sub": r["sub"],
-             "mood": r["mood"], "season": r["season"], "comfort": r["comfort"]}
+             "mood": r["mood"], "season": r["season"], "comfort": r["comfort"], "order": r["order"]}
         if r.get("holiday"): m["holiday"] = r["holiday"]
         if is_temp: m["placeholder"] = True
         meta.append(m)

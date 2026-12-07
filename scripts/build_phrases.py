@@ -14,6 +14,11 @@ MAX_LINES = 3
 # 디자인 가이드 v2 합성 규칙: 테마별 글자 폭(px)과 자동 축소 최소 글자 크기(px)
 THEME_FIT = {"warm": (952, 64), "formal": (888, 64), "light": (888, 96)}
 # 단문 최소 글자 수({name} 빼고). 너무 짧은 기본 문장을 막는다 (2026-12-07 현식 요청). 가벼움은 글씨가 커서 낮게.
+# 문구 분위기 필터(기획방): respectful=정중 · warm=따뜻 · friendly=친근. 문구에 mood를 직접 적으면 그 값이 우선.
+MOODS = ("respectful", "warm", "friendly")
+def mood_of(tone, theme):
+    # 말투에서 바로: 격식(~습니다)=정중, 공손(~세요·~요)=따뜻, 편하게(반말)=친근
+    return {"formal": "respectful", "polite": "warm", "casual": "friendly"}[tone]
 SHORT_MIN = {"warm": 22, "formal": 22, "light": 14}
 
 NARROW = set(" .,?!·'\"()")
@@ -77,9 +82,9 @@ def main(check_only=False):
             if rid not in rel_ids:
                 errors.append(f"{f.name}: 알 수 없는 relation '{rid}'"); continue
             for num, item in items.items():
-                tone = None
+                tone = mood = None
                 if isinstance(item, dict):
-                    tone, text = item.get("tone"), item.get("text")
+                    tone, text, mood = item.get("tone"), item.get("text"), item.get("mood")
                 else:
                     text = item
                 pid = f"ph_{oid}_{rid}_{num}"
@@ -110,7 +115,9 @@ def main(check_only=False):
                         errors.append(f"{where}: {rel_by[rid]['theme']} 카드 최소 {min_px}px에서 {lines}줄 (한 줄 약 {width / min_px:.1f}em) → '{body.replace(chr(10),' / ')}'")
                 tone = tone or guess_tone(body)
                 if tone not in TONES: errors.append(f"{where}: tone은 {TONES} 중 하나")
-                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "length": length, "text": text}
+                mood = mood or mood_of(tone, rel_by[rid]["theme"])
+                if mood not in MOODS: errors.append(f"{where}: mood는 {MOODS} 중 하나")
+                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "mood": mood, "length": length, "text": text}
                 if not o["textOnly"] and length == "short": entry["imageSub"] = o.get("imageSub", [])
                 phrases.append(entry)
 
@@ -155,6 +162,21 @@ def main(check_only=False):
             sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)}
                            | {"use": use, "relations": rel_ids if rels == ["*"] else rels, "tones": tones})
 
+    # 추천 순서: 유형(날·관계·길이) 안에서 1부터. 기본은 관계의 기본 말투 문구 먼저, 그다음 원래 번호 순.
+    # 매달 사용 통계로 고칠 때는 _order.yaml의 boost 목록만 고친다(목록 순서대로 유형 맨 앞에 옴).
+    order_doc = load(SRC / "_order.yaml") if (SRC / "_order.yaml").exists() else {}
+    boost = {pid: i for i, pid in enumerate(order_doc.get("boost") or [])}
+    known = {p["id"] for p in phrases}
+    for pid in boost:
+        if pid not in known: warnings.append(f"_order.yaml: 없는 문구 {pid}")
+    groups = {}
+    for i, p in enumerate(phrases):
+        groups.setdefault((p["occasion"], p["relation"], p["length"]), []).append((i, p))
+    for g in groups.values():
+        g.sort(key=lambda ip: (boost.get(ip[1]["id"], len(boost)),
+                               ip[1]["tone"] != rel_by[ip[1]["relation"]]["defaultTone"], ip[0]))
+        for rank, (_, p) in enumerate(g, 1): p["order"] = rank
+
     out = {
         "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
         "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
@@ -165,6 +187,8 @@ def main(check_only=False):
     from collections import Counter
     lc = Counter(p["length"] for p in phrases)
     print("  길이:", " ".join(f"{n}={lc[n]}" for n, _ in LENGTHS))
+    mc = Counter(p["mood"] for p in phrases)
+    print("  분위기:", " ".join(f"{m}={mc[m]}" for m in MOODS))
     tc = Counter((p["relation"], p["tone"]) for p in phrases)
     for r in rel_ids:
         print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
