@@ -54,6 +54,30 @@ def placeholder_png(r):
     buf = BytesIO(); im.save(buf, "PNG", optimize=True)
     return buf.getvalue()
 
+SEASON_OF_HOLIDAY = {"seol": "seollal", "chuseok": "chuseok", "xmas": "christmas", "yearend": "year_end",
+                     "newyear": "new_year", "dongji": "winter"}
+SEASONS = ("spring", "summer", "autumn", "winter")
+
+def season_for(r):
+    if r.get("holiday"): return SEASON_OF_HOLIDAY[r["holiday"]]
+    hit = [t for t in SEASONS if t in r["sub"]]
+    return hit[0] if len(hit) == 1 else None
+
+def load_mix(files, errors):
+    """mix-tags.yaml → {id: (mood, condolence)}. 72장 모두 mood가 하나씩 있어야 한다."""
+    t = yaml.safe_load((OUT / "mix-tags.yaml").read_text(encoding="utf-8"))
+    mood = {}
+    for m in ("bright", "calm", "formal"):
+        for f in t[m]:
+            if f in mood: errors.append(f"mix-tags: {f} mood 중복")
+            mood[f] = m
+    for f in sorted(set(files) - set(mood)): errors.append(f"mix-tags: {f} mood 없음")
+    for f in sorted(set(mood) - set(files)): errors.append(f"mix-tags: 목록에 없는 {f}")
+    cond = set(t.get("condolence") or [])
+    for f in cond:
+        if mood.get(f) != "calm": errors.append(f"mix-tags: 조문용 {f}는 calm이어야 함")
+    return mood, cond
+
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -85,6 +109,10 @@ def main():
             if holiday: row["holiday"] = holiday
             rows.append(row)
     if len({r["file"] for r in rows}) != len(rows): errors.append("파일명 중복")
+    mood, cond = load_mix([r["file"] for r in rows], errors)
+    for r in rows:
+        r["mood"] = mood.get(r["file"]); r["season"] = season_for(r); r["condolence"] = r["file"] in cond
+        if r["condolence"] and r["season"]: errors.append(f"{r['file']}: 조문용은 계절·명절이 없어야 함")
     if errors:
         raise SystemExit("오류:\n" + "\n".join(errors))
     # 개발방 빌드(scripts/build.py)가 읽는 src/images.yaml: 목록의 모든 장. 파일이 없으면 임시 배경을 만들어 채운다.
@@ -101,7 +129,8 @@ def main():
         if not is_temp: ph.pop(r["file"], None)
         (temp if is_temp else done).append(r["file"])
         m = {"id": r["file"], "file": png.name, "theme": r["theme"], "style": r["style"],
-             "textArea": r["textArea"], "textColor": r["textColor"], "shadow": r["shadow"], "sub": r["sub"]}
+             "textArea": r["textArea"], "textColor": r["textColor"], "shadow": r["shadow"], "sub": r["sub"],
+             "mood": r["mood"], "season": r["season"], "condolence": r["condolence"]}
         if r.get("holiday"): m["holiday"] = r["holiday"]
         if is_temp: m["placeholder"] = True
         meta.append(m)
@@ -120,10 +149,11 @@ def main():
         yaml.safe_dump({"shots": rows}, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
     with open(OUT / "shotlist.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["순서", "파일명", "상태", "계열(style)", "명절(holiday)", "글자자리", "글자색", "태그(sub)", "쓰임", "프롬프트"])
+        w.writerow(["순서", "파일명", "상태", "계열(style)", "명절(holiday)", "글자자리", "글자색", "태그(sub)", "분위기(mood)", "계절(season)", "조문 가능", "쓰임", "프롬프트"])
         for r in rows:
             w.writerow([r["group"], r["file"] + ".png", r["status"], r["style"], r.get("holiday", ""), r["textArea"],
-                        r["textColor"], " ".join(r["sub"]), r["use"], r["prompt"]])
+                        r["textColor"], " ".join(r["sub"]), r["mood"], r["season"] or "", "O" if r["condolence"] else "", r["use"], r["prompt"]])
+    print("mood", Counter(r["mood"] for r in rows), "season", Counter(r["season"] for r in rows), "조문", sum(r["condolence"] for r in rows))
     print(len(rows), Counter(r["style"] for r in rows), Counter(r.get("holiday") for r in rows), Counter(r["status"] for r in rows))
 
 if __name__ == "__main__":

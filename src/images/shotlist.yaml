@@ -13,6 +13,9 @@ shots:
   use: 설날 · 떡국 탑뷰
   prompt: (이미 만든 이미지)
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-hanji-bokjumeoni-01
   group: 1
   status: 완성
@@ -26,6 +29,9 @@ shots:
   use: 설날 · 복주머니
   prompt: (이미 만든 이미지)
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-hanji-kkotsin-01
   group: 1
   status: 완성
@@ -39,6 +45,9 @@ shots:
   use: 설날 · 꽃신
   prompt: (이미 만든 이미지)
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-hanji-yakgwa-01
   group: 1
   status: 만들기
@@ -52,6 +61,9 @@ shots:
   use: 설날 · 약과
   prompt: traditional Korean sweets yakgwa and jeonggwa on a small white porcelain plate on a dark lacquered tray, close-up. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-hanji-plumgift-01
   group: 1
   status: 만들기
@@ -65,6 +77,9 @@ shots:
   use: 설날 · 선물 보자기
   prompt: a gift box wrapped in a deep red silk bojagi with a simple knot, a small plum blossom branch laid on top, in front of a latticed hanji window. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-hanji-snowmaru-01
   group: 1
   status: 만들기
@@ -78,6 +93,9 @@ shots:
   use: 설날 · 눈 온 마루
   prompt: a brass yugi bowl of tangerines on a dark polished hanok maru floor, fresh snow in the small courtyard beyond the open door, soft winter morning light. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, soft diffused daylight, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. Camera at a low angle looking slightly down at the floor; the top 32% shows only a plain softly lit ivory hanji wall or pale snowy sky, with no rafters, beams, eaves or window lattice in it. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: seol-flower-plum-01
   group: 1
   status: 만들기
@@ -91,6 +109,9 @@ shots:
   use: 설날 · 홍매화
   prompt: a branch of red plum blossoms with a little fresh snow. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: seol
+  mood: formal
+  season: seollal
+  condolence: false
 - file: today-mon-coffee-01
   group: 2
   status: 완성
@@ -104,6 +125,9 @@ shots:
   - monday
   use: 월요일 아침이에요 / 한 주 힘차게 시작해요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: false
 - file: today-mon-plant-01
   group: 2
   status: 완성
@@ -117,6 +141,9 @@ shots:
   - monday
   use: 새로운 한 주도 / 건강하게 웃으며 보내세요
   prompt: (이미 만든 이미지)
+  mood: bright
+  season: null
+  condolence: false
 - file: today-mon-teapot-01
   group: 2
   status: 완성
@@ -130,6 +157,9 @@ shots:
   - monday
   use: 월요일도 반가워요 / 좋은 일로 가득한 한 주 되세요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: false
 - file: today-tue-mandarins-01
   group: 2
   status: 완성
@@ -143,6 +173,9 @@ shots:
   - tuesday
   use: 화요일도 활기차게 / 좋은 하루 되세요
   prompt: (이미 만든 이미지)
+  mood: bright
+  season: null
+  condolence: false
 - file: today-tue-tulip-01
   group: 2
   status: 완성
@@ -156,6 +189,9 @@ shots:
   - tuesday
   use: 화요일 아침이에요 / 오늘도 반가워요
   prompt: (이미 만든 이미지)
+  mood: bright
+  season: null
+  condolence: false
 - file: today-tue-greentea-01
   group: 2
   status: 완성
@@ -169,6 +205,9 @@ shots:
   - tuesday
   use: 차곡차곡 쌓이는 하루 / 화요일도 힘내세요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: false
 - file: today-wed-apples-01
   group: 2
   status: 완성
@@ -182,6 +221,9 @@ shots:
   - wednesday
   use: 한 주의 한가운데 수요일 / 조금만 더 힘내요
   prompt: (이미 만든 이미지)
+  mood: bright
+  season: null
+  condolence: false
 - file: today-wed-curtain-01
   group: 2
   status: 완성
@@ -195,6 +237,9 @@ shots:
   - wednesday
   use: 수요일 아침이에요 / 쉬엄쉬엄 가도 괜찮아요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: true
 - file: today-wed-moonjar-01
   group: 2
   status: 완성
@@ -208,6 +253,9 @@ shots:
   - wednesday
   use: 벌써 수요일이에요 / 오늘도 건강하세요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: true
 - file: today-thu-pitcher-01
   group: 2
   status: 완성
@@ -221,6 +269,9 @@ shots:
   - thursday
   use: 목요일 아침이에요 / 좋은 소식 가득하길 바라요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: false
 - file: today-thu-coffee-cookie-01
   group: 2
   status: 완성
@@ -234,6 +285,9 @@ shots:
   - thursday
   use: 주말이 코앞이에요 / 목요일도 힘내세요
   prompt: (이미 만든 이미지)
+  mood: calm
+  season: null
+  condolence: false
 - file: today-thu-grapes-01
   group: 2
   status: 만들기
@@ -247,6 +301,9 @@ shots:
   - thursday
   use: 목요일도 웃으면서 / 즐겁게 보내세요 · 회색 돌 (클로즈업) · 흐린 날 차분한 빛 · 가까이(클로즈업)
   prompt: a bunch of green grapes with fine water droplets on a white plate, on a pale grey honed stone surface. soft diffused overcast daylight, almost shadowless, cool calm tones. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-fri-sunflower-01
   group: 2
   status: 만들기
@@ -260,6 +317,9 @@ shots:
   - friday
   use: 기분 좋은 금요일이에요 / 한 주 동안 수고 많으셨어요 · 바깥, 맑은 하늘 아래 낮은 담 · 바깥 자연광 · 눈높이 옆에서
   prompt: a single sunflower in a clear glass bottle, on a low whitewashed outdoor wall, clear pale blue sky behind. open outdoor daylight with a clear pale sky, natural shadows. camera at eye level, straight-on side view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-fri-twocups-01
   group: 2
   status: 만들기
@@ -273,6 +333,9 @@ shots:
   - friday
   use: 금요일 아침이에요 / 오늘만 지나면 주말이에요 · 귀리색 린넨 + 긴 그림자 · 늦은 오후 금빛 · 비스듬히 위에서
   prompt: two teacups side by side on a small wooden tray, on an oatmeal linen tablecloth against a warm off-white wall. low warm golden sunlight raking from the right, long soft shadows of a window frame across the surface. camera about 35 degrees above, three-quarter view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-fri-daisies-01
   group: 2
   status: 만들기
@@ -286,6 +349,9 @@ shots:
   - friday
   use: 신나는 금요일 / 좋은 일만 생기세요 · 옅은 세이지 종이 (탑뷰) · 한낮 밝은 빛 · 탑뷰(위에서)
   prompt: a small bouquet of white daisies wrapped in plain kraft paper, lying on a plain pale sage-green paper surface filling the whole frame. bright clear late-morning daylight from above, crisp short shadows, fresh and clean. camera directly overhead, flat-lay top-down view, the subject is small in the frame, generous empty space around it. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-sat-picnic-01
   group: 2
   status: 만들기
@@ -300,6 +366,9 @@ shots:
   - weekend
   use: 여유로운 토요일 아침이에요 / 편안한 주말 보내세요 · 바깥 잔디 + 하늘 · 바깥 자연광 · 비스듬히 위에서
   prompt: a woven picnic basket on a folded linen cloth on short grass, on a lawn in a quiet garden, clear pale sky above. open outdoor daylight with a clear pale sky, natural shadows. camera about 35 degrees above, three-quarter view, the subject is small in the frame, generous empty space around it. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-sat-strawberries-01
   group: 2
   status: 만들기
@@ -314,6 +383,9 @@ shots:
   - weekend
   use: 즐거운 토요일 되세요 · 옅은 버터색 벽 + 흰 테이블 · 한낮 밝은 빛 · 눈높이 옆에서
   prompt: a white bowl of fresh strawberries, on a white table against a pale butter-yellow painted wall. bright clear late-morning daylight from above, crisp short shadows, fresh and clean. camera at eye level, straight-on side view, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-sat-lemontree-01
   group: 2
   status: 만들기
@@ -328,6 +400,9 @@ shots:
   - weekend
   use: 반가운 주말이에요 / 푹 쉬시고 즐겁게 보내세요 · 테라코타빛 벽 + 바닥 · 이른 아침 창가빛 · 눈높이 옆에서
   prompt: a small potted lemon tree with a few lemons, on a light concrete floor against a muted terracotta-pink plaster wall. soft cool early-morning window light from the left, pale and airy, gentle soft shadows. camera at eye level, straight-on side view, the subject is small in the frame, generous empty space around it. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-sun-blanket-01
   group: 2
   status: 만들기
@@ -342,6 +417,9 @@ shots:
   - weekend
   use: 느긋한 일요일 아침이에요 / 푹 쉬는 하루 되세요 · 창가 벤치, 역광 · 역광 · 눈높이 옆에서
   prompt: a ceramic teapot beside a folded knitted blanket on a wooden bench, on a pale wooden bench in front of a bright window. bright backlight from a window behind the subject, glowing translucent highlights, airy. camera at eye level, straight-on side view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-sun-sweetpotato-01
   group: 2
   status: 만들기
@@ -356,6 +434,9 @@ shots:
   - weekend
   use: 가족과 함께 / 행복한 일요일 보내세요 · 테라코타 타일 (탑뷰) · 늦은 오후 금빛 · 탑뷰(위에서)
   prompt: a plate of steamed Korean sweet potatoes, on plain matte terracotta floor tiles filling the whole frame. low warm golden sunlight raking from the right, long soft shadows of a window frame across the surface, warm sunlight. camera directly overhead, flat-lay top-down view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-sun-courtyard-01
   group: 2
   status: 만들기
@@ -370,6 +451,9 @@ shots:
   - weekend
   use: 편안한 일요일 보내시고 / 새 한 주도 힘내세요 · 한옥 마당 (바깥, 넓게) · 바깥 자연광 · 눈높이 옆에서
   prompt: a small persimmon tree beside a low stone wall, in a quiet Korean courtyard with a low stone wall, pale sky above. open outdoor daylight with a clear pale sky, natural shadows. camera at eye level, straight-on side view, the subject is small in the frame, generous empty space around it. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-spring-cherry-01
   group: 2
   status: 만들기
@@ -383,6 +467,9 @@ shots:
   - spring
   use: 봄바람처럼 살랑살랑 / 기분 좋은 하루 되세요 · 옅은 하늘색 벽 · 이른 아침 창가빛 · 눈높이 옆에서
   prompt: a branch of cherry blossoms in a white ceramic vase, on a white shelf against a pale sky-blue painted wall. soft cool early-morning window light from the left, pale and airy, gentle soft shadows. camera at eye level, straight-on side view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: spring
+  condolence: false
 - file: today-spring-forsythia-01
   group: 2
   status: 만들기
@@ -396,6 +483,9 @@ shots:
   - spring
   use: 꽃 피는 봄날처럼 / 활짝 웃는 하루 보내세요 · 흰 종이 (가까이) · 역광 · 가까이(클로즈업)
   prompt: a few forsythia branches in a glass jar, on plain white paper against a white wall. bright backlight from a window behind the subject, glowing translucent highlights, airy. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. The glass jar and all branches stay entirely inside the upper 60% of the frame; nothing, not even the base of the jar, reaches into the bottom 32%, which is only plain white surface. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: spring
+  condolence: false
 - file: today-summer-watermelon-01
   group: 2
   status: 만들기
@@ -410,6 +500,9 @@ shots:
   - hot
   use: 더운 날씨에 물 많이 드시고 / 건강한 하루 보내세요 · 나무 마루 (바깥, 한낮) · 한낮 밝은 빛 · 비스듬히 위에서
   prompt: half a watermelon on a wooden cutting board, on the worn wooden floor of a Korean veranda (maru), bright summer noon. bright clear late-morning daylight from above, crisp short shadows, fresh and clean. camera about 35 degrees above, three-quarter view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: summer
+  condolence: false
 - file: today-summer-icedtea-01
   group: 2
   status: 만들기
@@ -424,6 +517,9 @@ shots:
   - hot
   use: 시원한 바람 같은 / 하루 되세요 · 옅은 청회색 돌, 역광 · 역광 · 가까이(클로즈업)
   prompt: a glass of iced tea with ice cubes, mint and condensation, on a pale blue-grey stone surface. bright backlight from a window behind the subject, glowing translucent highlights, airy. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: summer
+  condolence: false
 - file: today-autumn-persimmon-01
   group: 2
   status: 만들기
@@ -437,6 +533,9 @@ shots:
   - autumn
   use: 높고 푸른 가을 하늘처럼 / 마음도 넉넉한 하루 되세요 · 따뜻한 리넨 + 금빛 · 늦은 오후 금빛 · 비스듬히 위에서
   prompt: a short persimmon branch with two ripe persimmons and dry leaves, lying on a warm natural linen cloth. low warm golden sunlight raking from the right, long soft shadows of a window frame across the surface. camera about 35 degrees above, three-quarter view, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: autumn
+  condolence: false
 - file: today-autumn-chestnuts-01
   group: 2
   status: 만들기
@@ -450,6 +549,9 @@ shots:
   - autumn
   use: 단풍처럼 / 고운 하루 보내세요 · 짙은 고목 (탑뷰) · 어두운 바탕 한 줄기 빛 · 탑뷰(위에서)
   prompt: a white bowl of roasted chestnuts, on an old dark wooden table filling the whole frame. a single narrow beam of morning light falling on the subject, the rest of the scene in deep soft shadow, low-key. camera directly overhead, flat-lay top-down view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: autumn
+  condolence: false
 - file: today-winter-yujacha-01
   group: 2
   status: 만들기
@@ -464,6 +566,9 @@ shots:
   - cold
   use: 따끈한 차 한 잔과 함께 / 따뜻한 하루 보내세요 · 어두운 바탕, 김이 빛나게 · 어두운 바탕 한 줄기 빛 · 가까이(클로즈업)
   prompt: a glass cup of steaming Korean citron tea, on a dark wooden table against a deep shadowed wall, steam glowing in the light. a single narrow beam of morning light falling on the subject, the rest of the scene in deep soft shadow, low-key. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: winter
+  condolence: false
 - file: today-winter-frost-01
   group: 2
   status: 만들기
@@ -479,6 +584,9 @@ shots:
   - snow
   use: 추운 날씨에 따뜻하게 입으시고 / 포근한 하루 되세요 · 성에 낀 창, 푸른 새벽 · 흐린 날 차분한 빛 · 눈높이 옆에서
   prompt: a small lit white pillar candle on a frosted window sill, on a white windowsill in front of a frosted window glass. soft diffused overcast daylight, almost shadowless, cool calm tones, cool blue early-dawn tones, the candle's small warm glow. camera at eye level, straight-on side view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: winter
+  condolence: false
 - file: today-rain-raindrops-01
   group: 2
   status: 만들기
@@ -492,6 +600,9 @@ shots:
   - rain
   use: 비 오는 날이에요 / 우산 챙기시고 미끄럼 조심하세요 · 비 오는 창, 회청색 · 흐린 날 차분한 빛 · 비스듬히 위에서
   prompt: a celadon cup on the sill, raindrops on the window glass, on a grey windowsill in front of a rain-streaked window, blurred green outside. soft diffused overcast daylight, almost shadowless, cool calm tones, cool grey-blue rainy day tones. camera about 35 degrees above, three-quarter view, the subject fills about a third of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: true
 - file: today-drawn-mandarin-01
   group: 3
   status: 만들기 (시험)
@@ -504,6 +615,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: two mandarin oranges with one green leaf. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, one continuous sheet with no fold, seam or joint line, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-drawn-teacup-01
   group: 3
   status: 만들기 (시험)
@@ -516,6 +630,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a simple ceramic teacup with steam. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-drawn-tulip-01
   group: 3
   status: 만들기 (시험)
@@ -528,6 +645,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a single tulip in a small glass bottle. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-drawn-apple-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -540,6 +660,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: one red apple. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-drawn-persimmon-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -552,6 +675,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: two ripe persimmons on a short branch. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-drawn-camellia-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -564,6 +690,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a red camellia flower with two leaves. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-drawn-coffee-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -576,6 +705,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a cup of coffee on a saucer. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-drawn-plant-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -588,6 +720,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a small plant in a clay pot. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-drawn-umbrella-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -600,6 +735,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a closed yellow umbrella leaning, a few raindrops. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: today-drawn-kettle-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -612,6 +750,9 @@ shots:
   - any
   use: 평소 · 손그림
   prompt: a small enamel kettle. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: null
+  condolence: false
 - file: chuseok-hanji-songpyeon-01
   group: 4
   status: 만들기
@@ -625,6 +766,9 @@ shots:
   use: 추석
   prompt: colorful songpyeon rice cakes on fresh pine needles on a brass yugi plate on a dark lacquered soban table, close-up. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-fruits-01
   group: 4
   status: 만들기
@@ -638,6 +782,9 @@ shots:
   use: 추석
   prompt: ripe persimmons, chestnuts and jujubes arranged on a low wooden soban table, ivory hanji wall behind. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-gift-01
   group: 4
   status: 만들기
@@ -651,6 +798,9 @@ shots:
   use: 추석
   prompt: a gift box wrapped in a navy silk bojagi beside two Korean pears, on a dark polished maru floor. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-moonwindow-01
   group: 4
   status: 만들기
@@ -664,6 +814,9 @@ shots:
   use: 추석
   prompt: a round full moon seen through an open hanok lattice window at dusk, a small dish of songpyeon on the sill. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-pears-01
   group: 4
   status: 만들기
@@ -677,6 +830,9 @@ shots:
   use: 추석
   prompt: three large Korean pears in a brass yugi bowl, latticed hanji window light. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-persimmonbranch-01
   group: 4
   status: 만들기
@@ -690,6 +846,9 @@ shots:
   use: 추석
   prompt: a persimmon branch with ripe fruit laid on ivory hanji. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-hanji-lantern-01
   group: 4
   status: 만들기
@@ -703,6 +862,9 @@ shots:
   use: 추석
   prompt: a softly glowing hanji paper lantern on a wooden maru floor at dusk. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: chuseok-flower-mum-01
   group: 4
   status: 만들기
@@ -716,6 +878,9 @@ shots:
   use: 추석 · 국화
   prompt: a cluster of small yellow and white autumn chrysanthemums. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: chuseok
+  mood: formal
+  season: chuseok
+  condolence: false
 - file: today-flower-magnolia-01
   group: 5
   status: 만들기
@@ -728,6 +893,9 @@ shots:
   - spring
   use: 봄
   prompt: one white magnolia blossom on a bare branch. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: spring
+  condolence: false
 - file: today-flower-peony-01
   group: 5
   status: 만들기
@@ -741,6 +909,9 @@ shots:
   - celebrate
   use: 축하·생신
   prompt: a single soft pink peony in full bloom. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: null
+  condolence: false
 - file: today-flower-hydrangea-01
   group: 5
   status: 만들기
@@ -754,6 +925,9 @@ shots:
   - summer
   use: 여름·장마
   prompt: a head of pale blue hydrangea with water droplets. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: summer
+  condolence: false
 - file: today-flower-cosmos-01
   group: 5
   status: 만들기
@@ -766,6 +940,9 @@ shots:
   - autumn
   use: 가을
   prompt: a few pink and white cosmos flowers. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: bright
+  season: autumn
+  condolence: false
 - file: today-flower-camellia-01
   group: 5
   status: 만들기
@@ -778,6 +955,9 @@ shots:
   - winter
   use: 겨울
   prompt: a red camellia flower with glossy leaves and a little snow. fine botanical photography, photorealistic, 100mm macro lens, shallow depth of field, soft natural light, background melts into a smooth single-tone blur, one flower only, delicate and calm. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  mood: calm
+  season: winter
+  condolence: false
 - file: xmas-jeongmul-wreath-01
   group: 1
   status: 만들기
@@ -791,6 +971,9 @@ shots:
   use: 성탄 · 리스 탑뷰
   prompt: a small fresh wreath of fir branches with a few red winterberries and a plain linen ribbon, lying flat on a pale oatmeal linen tablecloth, top-down view, soft window daylight. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: xmas
+  mood: bright
+  season: christmas
+  condolence: false
 - file: xmas-jeongmul-candle-01
   group: 1
   status: 만들기
@@ -804,6 +987,9 @@ shots:
   use: 성탄 · 촛불과 솔가지
   prompt: a single lit white pillar candle on a small brass plate beside a sprig of pine and two pine cones, on a light oak table against a warm ivory plaster wall, gentle warm evening light. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: xmas
+  mood: calm
+  season: christmas
+  condolence: false
 - file: xmas-jeongmul-cocoa-01
   group: 1
   status: 만들기
@@ -817,6 +1003,9 @@ shots:
   use: 성탄 · 코코아와 니트
   prompt: a ceramic mug of hot cocoa on a cream cable-knit wool blanket, a cinnamon stick and a few dried orange slices beside it, cozy soft daylight. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: xmas
+  mood: calm
+  season: christmas
+  condolence: false
 - file: xmas-jeongmul-tree-01
   group: 1
   status: 만들기
@@ -830,6 +1019,9 @@ shots:
   use: 성탄 · 작은 전나무 화분
   prompt: a small tabletop fir tree in a matte white ceramic pot with only five plain brushed-gold ornaments, no string lights, on a light wooden sideboard against a pale sage wall, calm daylight. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: xmas
+  mood: bright
+  season: christmas
+  condolence: false
 - file: yearend-jeongmul-teasnow-01
   group: 2
   status: 만들기
@@ -843,6 +1035,9 @@ shots:
   use: 연말 · 눈 오는 창가 차 한 잔
   prompt: a cup of hot barley tea with gentle steam on a wide wooden windowsill, soft snow falling outside the window, quiet grey-blue winter light. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: yearend
+  mood: calm
+  season: year_end
+  condolence: false
 - file: yearend-jeongmul-pinevase-01
   group: 2
   status: 만들기
@@ -856,6 +1051,9 @@ shots:
   use: 연말 · 눈 쌓인 솔가지
   prompt: a single pine branch with a little fresh snow on it in a slim white porcelain vase, on a plain wooden shelf against a soft white wall, cool morning light. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: yearend
+  mood: calm
+  season: year_end
+  condolence: false
 - file: yearend-jeongmul-lamp-01
   group: 2
   status: 만들기
@@ -869,6 +1067,9 @@ shots:
   use: 연말 · 스탠드 불빛과 책
   prompt: a small brass table lamp casting warm light on a short stack of linen-bound books with plain covers and a cup of tea, on a walnut desk, cozy early evening light, warm cream wall. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: yearend
+  mood: calm
+  season: year_end
+  condolence: false
 - file: newyear-jeongmul-dawn-01
   group: 3
   status: 만들기
@@ -882,6 +1083,9 @@ shots:
   use: 신정 · 창 너머 새해 첫 해
   prompt: a white porcelain teacup on a windowsill, through the window the first sun of the year rising softly over distant layered blue hills, pale pink and gold dawn light filling the room. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: newyear
+  mood: formal
+  season: new_year
+  condolence: false
 - file: newyear-hanji-pine-01
   group: 3
   status: 만들기
@@ -895,6 +1099,9 @@ shots:
   use: 신정 · 백자 소나무
   prompt: a single elegant pine branch in a white porcelain moon jar, a small red accent of one dried red berry sprig, in front of a latticed hanji window. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: newyear
+  mood: formal
+  season: new_year
+  condolence: false
 - file: newyear-jeongmul-redwool-01
   group: 3
   status: 만들기
@@ -908,6 +1115,9 @@ shots:
   use: 신정 · 붉은 울 담요 (정미년을 은근히, 해마다 재사용 가능)
   prompt: a neatly folded deep brick-red wool blanket with a soft ivory knit throw on top and a white ceramic cup of tea, on a light oak bench, soft winter daylight, warm and calm. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors, close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: newyear
+  mood: bright
+  season: new_year
+  condolence: false
 - file: newyear-hanji-sheepobject-01
   group: 4
   status: 만들기
@@ -921,6 +1131,9 @@ shots:
   use: 정미년 · 백자 양 오브제 (시험 1장, 1~2월 한정)
   prompt: a small handmade white porcelain object shaped like a resting sheep, very simple rounded minimalist sculpture with a matte glaze and no facial details, like a museum craft piece, placed on a small dark lacquered soban table. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no real or living animals, no cartoon, no cute face, no eyes drawn
   holiday: newyear
+  mood: formal
+  season: new_year
+  condolence: false
 - file: dongji-hanji-patjuk-01
   group: 5
   status: 만들기
@@ -934,3 +1147,6 @@ shots:
   use: 동지 · 팥죽 (선택)
   prompt: a bowl of Korean red bean porridge (patjuk) with a few small white rice cake balls in a white porcelain bowl with a wooden spoon, on a dark lacquered tray, gentle steam. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: dongji
+  mood: calm
+  season: winter
+  condolence: false
