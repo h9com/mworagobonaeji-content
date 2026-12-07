@@ -3,31 +3,31 @@
 occasion: teachers_day
 phrases:
   kids_teacher:
-    "01": "{name} 아이를 늘 따뜻하게\n살펴 주셔서\n감사합니다."
+    "01": "{name} 아이를 늘 따뜻하게\n살펴 주셔서 감사합니다.\n늘 건강하세요."
     "02": "{name} 아이가 학교 이야기를 할 때마다 즐거워해요.\n진심으로 감사드립니다."
     "03": "{name} 스승의 날 축하드립니다.\n늘 건강하시고 행복하세요."
     "04": "{name} 한 해 동안 아이를 잘 이끌어 주셔서 감사합니다.\n늘 응원하겠습니다."
-    "05": { tone: polite, text: "{name} 늘 감사드려요." }
-    "06": { tone: formal, text: "{name} 스승의 날을 맞아\n감사 인사드립니다." }
-    "07": { tone: polite, text: "{name} 아이가 매일 학교 가는 걸\n즐거워해요." }
-    "08": { tone: polite, text: "{name} 아이 마음을 먼저 봐 주셔서\n감사해요." }
-    "09": { tone: formal, text: "{name} 늘 건강하시고\n평안하시길 바랍니다." }
-    "10": { tone: polite, text: "{name} 덕분에 아이가\n많이 밝아졌어요." }
-    "11": { tone: polite, text: "{name} 아이가 학교에서 제일\n좋아하는 분이세요." }
-    "12": { tone: formal, text: "{name} 한결같은 가르침에\n감사드립니다." }
-    "13": { tone: polite, text: "{name} 늘 아이 편이 되어 주셔서\n고맙습니다." }
-    "14": { tone: polite, text: "{name} 스승의 날\n축하드려요." }
-    "15": { tone: formal, text: "{name} 아이를 믿어 주셔서\n감사합니다." }
+    "05": { tone: polite, text: "{name} 늘 감사드려요.\n덕분에 아이가 매일\n즐겁게 학교에 가요." }
+    "06": { tone: formal, text: "{name} 스승의 날을 맞아\n감사 인사드립니다.\n늘 건강하시길 바랍니다." }
+    "07": { tone: polite, text: "{name} 아이가 매일 학교 가는 걸\n즐거워해요.\n정말 감사드려요." }
+    "08": { tone: polite, text: "{name} 아이 마음을 먼저\n봐 주셔서 감사해요.\n늘 건강하세요." }
+    "09": { tone: formal, text: "{name} 늘 건강하시고\n평안하시길 바랍니다.\n스승의 날 감사드립니다." }
+    "10": { tone: polite, text: "{name} 덕분에 아이가\n많이 밝아졌어요.\n진심으로 감사드려요." }
+    "11": { tone: polite, text: "{name} 아이가 학교에서 제일\n좋아하는 분이세요.\n늘 감사드려요." }
+    "12": { tone: formal, text: "{name} 한결같은 가르침에\n감사드립니다.\n늘 건강하십시오." }
+    "13": { tone: polite, text: "{name} 늘 아이 편이 되어 주셔서\n고맙습니다.\n스승의 날 축하드려요." }
+    "14": { tone: polite, text: "{name} 스승의 날 축하드려요.\n늘 아이들 곁을\n지켜 주셔서 감사해요." }
+    "15": { tone: formal, text: "{name} 아이를 믿어 주셔서\n감사합니다.\n덕분에 자신감이 생겼어요." }
     "16": { tone: polite, text: "{name} 아이가 오늘도 학교 이야기로\n저녁 내내 신났어요." }
-    "17": { tone: polite, text: "{name} 작은 변화도 알아봐 주셔서\n감사해요." }
-    "18": { tone: formal, text: "{name} 늘 애써 주시는 마음\n잊지 않겠습니다." }
-    "19": { tone: polite, text: "{name} 늘 웃는 얼굴로 맞아 주셔서\n감사해요." }
-    "20": { tone: polite, text: "{name} 아이와 함께\n감사 인사 전해요." }
-    "21": { tone: formal, text: "{name} 깊은 감사의 마음을\n전합니다." }
-    "22": { tone: polite, text: "{name} 남은 한 해도\n잘 부탁드려요." }
-    "23": { tone: polite, text: "{name} 아이가 쓴 편지에\n마음을 함께 담아요." }
-    "24": { tone: formal, text: "{name} 아이들을 향한 정성에\n고개 숙여 감사드립니다." }
-    "25": { tone: polite, text: "{name} 언제나\n응원할게요." }
+    "17": { tone: polite, text: "{name} 작은 변화도 알아봐\n주셔서 감사해요.\n아이가 많이 자랐어요." }
+    "18": { tone: formal, text: "{name} 늘 애써 주시는 마음\n잊지 않겠습니다.\n늘 건강하십시오." }
+    "19": { tone: polite, text: "{name} 늘 웃는 얼굴로\n맞아 주셔서 감사해요.\n아이가 참 좋아해요." }
+    "20": { tone: polite, text: "{name} 아이와 함께\n감사 인사 전해요.\n늘 건강하고 행복하세요." }
+    "21": { tone: formal, text: "{name} 깊은 감사의 마음을\n전합니다. 늘 평안하시고\n건강하시길 바랍니다." }
+    "22": { tone: polite, text: "{name} 남은 한 해도\n잘 부탁드려요.\n늘 감사드립니다." }
+    "23": { tone: polite, text: "{name} 아이가 쓴 편지에\n마음을 함께 담아요.\n늘 감사드려요." }
+    "24": { tone: formal, text: "{name} 아이들을 향한 정성에\n고개 숙여 감사드립니다.\n늘 건강하십시오." }
+    "25": { tone: polite, text: "{name} 언제나 응원할게요.\n아이들 곁에 계셔 주셔서\n감사해요." }
     "26": { tone: polite, text: "{name} 스승의 날 축하드려요.\n아이가 요즘 집에 오면 가장 먼저 꺼내는 이야기가 학교에서 있었던 일이에요. 그만큼 학교 생활이 즐겁다는 뜻이겠지요. 늘 따뜻하게 살펴 주셔서 감사해요." }
     "27": { tone: formal, text: "{name} 스승의 날을 맞아 감사 인사드립니다.\n학기 초에 낯을 많이 가리던 아이가 요즘은 친구들과 어울려 노는 이야기를 자주 합니다. 아이의 속도에 맞춰 기다려 주신 덕분이라고 생각합니다." }
     "28": { tone: polite, text: "{name} 늘 감사드려요.\n얼마 전 상담 때 아이의 좋은 점을 하나하나 짚어 주셔서 정말 큰 힘이 됐어요. 집에서는 미처 보지 못했던 모습이라 저도 많이 배웠어요." }
