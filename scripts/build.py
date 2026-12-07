@@ -125,11 +125,11 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         # 완성본이 아직 없는 자리의 임시 배경 (앱이 오늘의 카드 추천에서 뒤로 미룬다)
         if m.get("placeholder"):
             result[iid]["placeholder"] = True
-        # 섞기용 태그 (값 검사는 콘텐츠방 make_shotlist.py): mood bright|calm|formal, season 날/계절 또는 null, condolence bool
+        # 섞기용 태그 (값 검사는 콘텐츠방 make_shotlist.py): mood bright|calm|formal, season 날/계절 또는 null, comfort bool(병문안·응원용 차분한 배경)
         for key in ("mood", "season"):
             if m.get(key) is not None:
                 result[iid][key] = m[key]
-        result[iid]["condolence"] = bool(m.get("condolence", False))
+        result[iid]["comfort"] = bool(m.get("comfort", False))
         if m.get("defaultText"):
             result[iid]["defaultText"] = m["defaultText"]
     return result
