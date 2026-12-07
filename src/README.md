@@ -33,6 +33,7 @@ python3 scripts/build_phrases.py --check  # 검증만
 | 파일 | 내용 |
 |---|---|
 | `images/*.png·jpg·webp` | 배경 원본 1080×1350. 빌드가 WebP로 바꾸고 내용 해시 파일명으로 게시 |
+| `fonts/` | 카드 글씨체(다운로드형) 원본 TTF + `OFL-<파일이름>.txt`. 수정하지 않은 OFL 글꼴만. 앱이 파일 이름·sha256으로 받는다. |
 | `images.yaml` | 배경 메타: `id, file, theme(warm\|formal), textArea(top\|bottom), textColor(#1C1C1E\|#FFFFFF) 또는 textTone(dark\|light), shadow?, style(jeongmul\|drawn\|flower\|hanji), holiday?(seol\|chuseok\|xmas\|yearend\|newyear\|dongji), sub[], defaultText?` |
 | `daily/YYYY-MM.yaml` | 날짜별 오늘의 카드 (이미지 id 목록) |
 | `seasons/<팩 id>.yaml` | 시즌팩: `activeFrom, activeTo, images[]` |

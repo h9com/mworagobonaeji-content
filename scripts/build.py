@@ -215,6 +215,19 @@ def main() -> int:
     if (src / "lunar.json").is_file():
         shutil.copyfile(src / "lunar.json", out / "lunar.json")
         lunar = {"url": "lunar.json", "sha256": hashlib.sha256((src / "lunar.json").read_bytes()).hexdigest()}
+    # 카드 글씨체(다운로드형): 앱 용량을 늘리지 않으려고 원본 그대로 Pages에 둔다. 파일 이름은 고정(앱이 sha256로 확인).
+    fonts = []
+    if (src / "fonts").is_dir():
+        (out / "fonts").mkdir(parents=True, exist_ok=True)
+        for f in sorted((src / "fonts").iterdir()):
+            if f.suffix in (".ttf", ".otf", ".txt"):
+                shutil.copyfile(f, out / "fonts" / f.name)
+            if f.suffix in (".ttf", ".otf"):
+                if not (src / "fonts" / f"OFL-{f.stem}.txt").is_file():
+                    raise BuildError(f"fonts/{f.name}: 라이선스 파일 OFL-{f.stem}.txt 없음")
+                data = f.read_bytes()
+                fonts.append({"file": f.name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                              "license": f"fonts/OFL-{f.stem}.txt"})
     site = Path(args.site)
     if site.is_dir():
         for f in site.iterdir():
@@ -229,6 +242,7 @@ def main() -> int:
         "packs": manifest_packs,
         "calendar": calendars,
         "lunar": lunar,
+        "fonts": fonts,
         "notice": None,
     }
     write_json(out / "manifest.json", manifest)
