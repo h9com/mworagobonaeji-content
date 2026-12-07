@@ -217,6 +217,16 @@
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
   },
   {
+   "occasion": "christmas",
+   "relation": "boss",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "christmas",
+   "relation": "client",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
    "occasion": "year_end",
    "relation": "boss",
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
@@ -633,6 +643,11 @@
   },
   {
    "occasion": "chuseok",
+   "relation": "kids_teacher",
+   "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
+  },
+  {
+   "occasion": "christmas",
    "relation": "kids_teacher",
    "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
   },
@@ -2006,6 +2021,132 @@
    ]
   },
   {
+   "id": "ph_christmas_friend_02",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_03",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 따뜻한\n성탄 보내.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_04",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 애들이랑\n즐겁게 보내.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_05",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 올해도\n고마웠다.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_06",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해는 애들 산타 노릇 하느라 고생 많겠다. 선물 숨겨 두는 거 들키지 말고. 연휴에 시간 되면 커피 한잔하자. 올해도 고생 많았다."
+  },
+  {
+   "id": "ph_christmas_friend_07",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 크리스마스다.\n해마다 이맘때면 대학 때 같이 거리 구경하러 나갔던 게 생각나. 그때는 별것 없어도 그냥 신났는데. 올해도 따뜻하게 보내라. 새해에도 잘 부탁한다."
+  },
+  {
+   "id": "ph_christmas_friend_08",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n연말이라 정신없지? 오늘만큼은 일 생각 하지 말고 가족이랑 맛있는 거 먹으면서 푹 쉬어. 새해 되기 전에 한번 보자. 메리 크리스마스."
+  },
+  {
+   "id": "ph_christmas_friend_09",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 메리 크리스마스, 친구야.\n어릴 때는 크리스마스가 선물 받는 날이었는데, 이제는 우리가 애들 선물 고르느라 머리 싸매는 날이 됐네. 그래도 애들 웃는 얼굴 보면 그게 또 행복하더라.\n올 한 해 힘든 일도 많았을 텐데 잘 버텼어. 오늘 하루만큼은 가족들이랑 따뜻하게 보내고, 연말 지나기 전에 꼭 얼굴 한번 보자. 케이크는 내가 사 갈게.\n올 한 해 고생 많았고, 새해에도 잘 부탁한다."
+  },
+  {
+   "id": "ph_christmas_friend_10",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스!",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_11",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 산타 노릇\n잘해라.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_friend_12",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올 한 해 서로 바빠서 몇 번 못 봤는데, 그래도 힘들 때마다 연락하면 바로 받아 줘서 고마웠다. 연말 가기 전에 꼭 한번 보자. 오늘은 가족들이랑 맛있는 거 먹으면서 푹 쉬어."
+  },
+  {
+   "id": "ph_christmas_friend_13",
+   "occasion": "christmas",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 메리 크리스마스, 친구야.\n벌써 같이 크리스마스를 보낸 지가 이십 년이 넘었더라. 대학 때는 둘이 영화 보고 붕어빵 사 먹는 게 전부였는데, 그래도 그때만큼 설렜던 크리스마스가 없는 것 같아. 이제는 각자 가족 챙기느라 바쁘지만, 이렇게 연락할 친구가 있다는 게 나이 들수록 더 고맙다.\n올해도 고생 많았어. 오늘은 애들이랑 즐겁게 보내고, 새해 되기 전에 꼭 한잔하자."
+  },
+  {
    "id": "ph_christmas_coworker_01",
    "occasion": "christmas",
    "relation": "coworker",
@@ -2017,6 +2158,132 @@
     "snow",
     "star"
    ]
+  },
+  {
+   "id": "ph_christmas_coworker_02",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_03",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한\n성탄 보내요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_04",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 즐거운\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_05",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 연휴 잘\n보내요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_06",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n연말 마감 때문에 정신없었는데 연휴 동안은 일 생각 하지 말고 푹 쉬어요. 가족들이랑 맛있는 거 많이 먹고, 연휴 끝나고 반갑게 봐요."
+  },
+  {
+   "id": "ph_christmas_coworker_07",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내요.\n올 한 해 같은 팀에서 함께해서 든든했어요. 남은 며칠 잘 마무리하고, 새해에도 잘 부탁해요. 따뜻한 연휴 보내요. 늘 고마워요."
+  },
+  {
+   "id": "ph_christmas_coworker_08",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n연휴에 회사 메신저는 꼭 꺼 둬. 급한 일 생기면 내가 볼게. 애들이랑 즐겁게 보내고 와. 올해도 고마웠어. 새해에도 잘 부탁해."
+  },
+  {
+   "id": "ph_christmas_coworker_09",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n올해는 유난히 바쁘고 힘든 일이 많았는데, 그때마다 옆에서 같이 버텨 줘서 정말 고마웠어요. 같은 팀에 좋은 동료가 있다는 게 얼마나 큰 힘인지 올해 많이 느꼈어요.\n연휴 동안은 일 생각 내려놓고 가족들이랑 따뜻한 시간 보내요. 연휴 끝나면 남은 며칠 같이 잘 마무리하고, 새해에도 지금처럼 잘 부탁해요.\n메리 크리스마스, 올 한 해 정말 고마웠어요."
+  },
+  {
+   "id": "ph_christmas_coworker_10",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스!",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_11",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 따뜻하게\n보내.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_coworker_12",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내요.\n연휴 앞두고 같이 마감하느라 고생 많았어요. 덕분에 마음 편하게 쉴 수 있겠어요. 가족들이랑 맛있는 거 많이 먹고 따뜻하게 보내요. 연휴 끝나고 봐요."
+  },
+  {
+   "id": "ph_christmas_coworker_13",
+   "occasion": "christmas",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n이 팀에 처음 왔을 때 아무것도 몰라서 헤매던 저에게 먼저 다가와서 하나하나 알려 준 거 아직도 고마워요. 그 덕분에 일 년 동안 잘 적응할 수 있었어요. 회사에서 마음 편하게 이야기 나눌 동료가 있다는 게 얼마나 큰 힘인지 몰라요.\n연휴에는 일 생각 내려놓고 가족들이랑 따뜻한 시간 보내요. 새해에도 잘 부탁해요.\n올 한 해 정말 고마웠어요. 메리 크리스마스."
   },
   {
    "id": "ph_christmas_acquaintance_01",
@@ -2045,12 +2312,705 @@
    ]
   },
   {
+   "id": "ph_christmas_acquaintance_03",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_04",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_05",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 가족과 함께\n행복한 성탄 되세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_06",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 즐거운\n크리스마스 보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_07",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올 한 해 모임에서 함께해 주셔서 감사했어요. 가족분들과 따뜻하고 행복한 성탄 보내시고, 연말 모임 때 반갑게 봬요. 새해에도 잘 부탁드려요."
+  },
+  {
+   "id": "ph_christmas_acquaintance_08",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내세요.\n아이들이 산타 할아버지 기다리느라 설레고 있겠네요. 가족 모두 즐겁고 따뜻한 연휴 보내시길 바라요. 연말 모임 때 반갑게 봬요."
+  },
+  {
+   "id": "ph_christmas_acquaintance_09",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해도 이것저것 챙겨 주셔서 정말 감사했어요. 추운 날씨에 감기 조심하시고 따뜻한 연말 보내세요. 새해에도 좋은 인연 이어 가요."
+  },
+  {
+   "id": "ph_christmas_acquaintance_10",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n올해 모임에서 함께한 시간들을 떠올리면 참 감사한 마음이 들어요. 서로 아이들 이야기, 사는 이야기 나누면서 웃기도 하고 위로도 받았던 순간들이 올 한 해를 버티는 데 큰 힘이 됐어요.\n성탄절에는 가족분들과 맛있는 음식 드시면서 따뜻하고 행복한 시간 보내세요. 연말 모임 때 반갑게 만나요. 새해에도 잘 부탁드려요.\n가족 모두 건강하시고 행복하세요."
+  },
+  {
+   "id": "ph_christmas_acquaintance_11",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스!",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_12",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 즐거운 성탄\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_acquaintance_13",
+   "occasion": "christmas",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n지난번 모임 때 아이들 크리스마스 선물 고민하던 이야기 생각나서 웃음이 나네요. 좋은 선물 고르셨길 바라요. 가족 모두 따뜻하고 즐거운 성탄 보내세요."
+  },
+  {
    "id": "ph_christmas_siblings_01",
    "occasion": "christmas",
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
    "text": "{name} 메리 크리스마스!\n애들이랑 즐거운 성탄 보내요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_siblings_02",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_siblings_03",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_siblings_04",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 조카들 선물\n보냈어.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_siblings_05",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n조카들 선물 따로 보냈어요. 산타 할아버지가 보낸 거라고 해 줘요. 가족 모두 따뜻하고 즐거운 성탄 보내요. 올해도 고마웠어요."
+  },
+  {
+   "id": "ph_christmas_siblings_06",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해는 연휴에 부모님 댁에서 다 같이 모일까? 케이크는 내가 사 갈게. 애들끼리 놀게 하고 우리는 오랜만에 이야기 좀 하자. 메리 크리스마스."
+  },
+  {
+   "id": "ph_christmas_siblings_07",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n어릴 때 크리스마스이브면 둘이 양말 걸어 놓고 산타 기다리다 잠들곤 했는데 기억나요? 아침에 일어나면 엄마가 몰래 넣어 둔 과자 한 봉지에 그렇게 신났었죠. 이제는 우리가 그 산타 노릇을 하고 있네요.\n올 한 해도 부모님 챙기느라 고생 많았어요. 성탄절에는 조카들이랑 즐겁게 보내고, 연말에 다 같이 모여 맛있는 거 먹어요.\n조카들한테도 메리 크리스마스 전해 줘요."
+  },
+  {
+   "id": "ph_christmas_siblings_08",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 즐거운\n성탄 보내요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_siblings_09",
+   "occasion": "christmas",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해는 조카들 선물로 뭐가 좋을지 몰라서 상품권으로 보냈어요. 갖고 싶은 거 직접 고르라고 해 줘요. 연말에 부모님 댁에서 다 같이 봐요. 따뜻한 연휴 보내요."
+  },
+  {
+   "id": "ph_christmas_parents_01",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한\n성탄 보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_parents_02",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리 크리스마스.\n감기 조심하세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_parents_03",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 엄마 아빠,\n메리 크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_parents_04",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄 보내세요.\n아이들이 할머니 할아버지께 드린다고 크리스마스카드를 만들었어요. 주말에 찾아가서 직접 드릴게요. 날이 많이 추우니 따뜻하게 지내세요."
+  },
+  {
+   "id": "ph_christmas_parents_05",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해는 연휴에 두 분 모시고 근처에 맛있는 거 먹으러 가요. 아이들도 할머니 할아버지랑 케이크 자르고 싶대요. 따뜻하게 입고 기다리세요."
+  },
+  {
+   "id": "ph_christmas_parents_06",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n어릴 때 크리스마스 아침마다 머리맡에 놓여 있던 선물이 사실은 엄마 아빠가 밤늦게까지 고민해서 고른 거였다는 걸 제가 부모가 되고 나서야 알았어요. 넉넉하지 않던 시절에도 저희가 서운하지 않게 해 주시려고 얼마나 마음 쓰셨을지 생각하면 감사하고 또 죄송해요.\n이제는 제가 두 분께 선물 드릴게요. 연휴에 찾아뵙겠습니다. 늘 건강하세요.\n두 분 사랑해요."
+  },
+  {
+   "id": "ph_christmas_parents_07",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_parents_08",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 메리 크리스마스.\n올해는 연휴가 짧아서 당일에는 못 가고 주말에 아이들이랑 찾아뵐게요. 아이들이 할머니 할아버지 드린다고 손수 목도리를 골랐어요. 날 추우니 꼭 두르고 다니세요."
+  },
+  {
+   "id": "ph_christmas_parents_09",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 메리 크리스마스.\n올해도 크리스마스라고 애들 선물 챙겨 보내 준 거 잘 받았어. 애들이 할머니 할아버지가 산타인 줄 안다니까. 다음엔 둘 거 먼저 챙겨. 주말에 갈게."
+  },
+  {
+   "id": "ph_christmas_parents_10",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 메리 크리스마스.\n어릴 적 크리스마스이브면 엄마가 밤늦게까지 뜨개질해서 만들어 주던 장갑이 아직도 기억나요. 그때는 가게에서 산 장갑이 부러웠는데, 지금 생각하면 그게 세상에서 제일 따뜻한 선물이었어요. 아빠가 퇴근길에 사 오시던 작은 케이크도요.\n이제는 제가 두 분께 따뜻한 걸 드리고 싶어요. 연휴에 아이들 데리고 찾아뵐게요. 날이 많이 추우니 두 분 감기 조심하시고, 늘 건강하세요. 사랑해요."
+  },
+  {
+   "id": "ph_christmas_parents_11",
+   "occasion": "christmas",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻하게\n지내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_boss_01",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_boss_02",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 즐거운 성탄절\n보내십시오.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_boss_03",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리 크리스마스.\n가족분들과\n행복한 시간 보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_boss_04",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내세요.\n연말 마감 때문에 바쁘셨을 텐데 연휴 동안은 업무 생각 내려놓으시고 가족분들과 편안하게 쉬셨으면 좋겠어요. 올 한 해 감사했어요."
+  },
+  {
+   "id": "ph_christmas_boss_05",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내십시오.\n한 해 동안 늘 믿고 이끌어 주셔서 감사했습니다. 연휴 동안 가족분들과 따뜻하고 평안한 시간 보내시길 바랍니다. 남은 며칠도 잘 마무리하겠습니다."
+  },
+  {
+   "id": "ph_christmas_boss_06",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 메리 크리스마스.\n올 한 해를 돌아보면 처음 맡은 일 앞에서 막막할 때마다 먼저 다가와 방향을 잡아 주시던 모습이 가장 먼저 떠올라요. 덕분에 많이 배우고 성장할 수 있었어요. 말로 다 표현하지 못했지만 늘 감사한 마음이었어요.\n성탄절에는 업무 걱정 내려놓으시고 가족분들과 따뜻한 시간 보내세요. 새해에도 잘 부탁드려요.\n올 한 해 정말 감사했어요. 늘 건강하세요."
+  },
+  {
+   "id": "ph_christmas_boss_07",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_boss_08",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n연휴 전에 맡은 일은 다 마무리해 두었어요. 혹시 연락 올 일 생기면 제가 먼저 챙길 테니 편히 쉬세요. 가족분들과 따뜻한 성탄 보내세요."
+  },
+  {
+   "id": "ph_christmas_boss_09",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 즐거운 성탄절을 맞아 감사 인사드립니다.\n올 한 해 부족한 점이 많았는데도 늘 믿고 맡겨 주시고, 어려운 순간마다 먼저 방향을 잡아 주셔서 진심으로 감사했습니다. 팀장님께 일하는 방법뿐 아니라 사람을 대하는 법도 많이 배웠습니다.\n새해에는 맡겨 주시는 일에 더 책임감 있게 임하겠습니다. 연휴 동안 가족분들과 따뜻하고 평안한 시간 보내십시오.\n올 한 해 진심으로 감사했습니다."
+  },
+  {
+   "id": "ph_christmas_boss_10",
+   "occasion": "christmas",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 즐거운 성탄\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_client_01",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 즐거운 성탄절\n보내십시오.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_client_02",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_client_03",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 따뜻하고 행복한\n성탄절 보내십시오.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_client_04",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내십시오.\n올 한 해 저희와 함께해 주셔서 진심으로 감사드립니다. 가족분들과 따뜻하고 평안한 연휴 보내시고, 새해에도 변함없이 잘 부탁드립니다."
+  },
+  {
+   "id": "ph_christmas_client_05",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n올해 여러모로 배려해 주셔서 감사했어요. 연휴에는 업무 걱정 내려놓으시고 가족분들과 즐거운 시간 보내세요. 새해에도 좋은 일 함께 만들어 가요."
+  },
+  {
+   "id": "ph_christmas_client_06",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 즐거운 성탄절을 맞아 감사의 인사를 드립니다.\n올 한 해 저희를 믿고 함께해 주신 덕분에 의미 있는 결과를 만들 수 있었습니다. 어려운 순간에도 먼저 배려해 주시고 함께 방법을 찾아 주셔서 늘 든든했습니다. 그 신뢰를 잊지 않고 새해에는 더 세심하게 준비하겠습니다.\n가족분들과 따뜻하고 평안한 성탄절 보내시길 바라며, 새해에도 귀사의 무궁한 발전을 기원합니다."
+  },
+  {
+   "id": "ph_christmas_client_07",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_client_08",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내세요.\n올 한 해 함께 일하면서 늘 먼저 배려해 주셔서 감사했어요. 연휴에는 업무 걱정 내려놓으시고 가족분들과 따뜻한 시간 보내세요. 새해에도 잘 부탁드려요."
+  },
+  {
+   "id": "ph_christmas_client_09",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 즐거운 성탄절 보내십시오.\n올 한 해 저희를 믿고 여러 일을 맡겨 주셔서 진심으로 감사드립니다. 일정이 빠듯하거나 예상치 못한 문제가 생겼을 때에도 늘 먼저 배려해 주시고 함께 해결 방법을 찾아 주셔서, 끝까지 좋은 결과를 낼 수 있었습니다. 그 믿음에 보답하기 위해 새해에는 더 먼저 살피고 더 꼼꼼하게 준비하겠습니다.\n연휴 동안 가족분들과 따뜻하고 평안한 시간 보내시기를 바랍니다. 새해에도 변함없이 잘 부탁드립니다."
+  },
+  {
+   "id": "ph_christmas_client_10",
+   "occasion": "christmas",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내십시오.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_kids_teacher_01",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 선생님,\n따뜻한 성탄 보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_kids_teacher_02",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 즐거운 성탄절\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_kids_teacher_03",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 선생님, 즐거운 성탄절 보내세요.\n아이가 학교에서 크리스마스 카드 만든 이야기를 신나게 들려줬어요. 늘 즐겁게 배울 수 있게 해 주셔서 감사해요. 따뜻한 연휴 보내세요."
+  },
+  {
+   "id": "ph_christmas_kids_teacher_04",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 즐거운 성탄절 보내십시오.\n한 해 동안 아이를 따뜻하게 살펴 주셔서 진심으로 감사드립니다. 가족분들과 평안하고 행복한 연휴 보내시길 바랍니다. 새해에도 잘 부탁드려요."
+  },
+  {
+   "id": "ph_christmas_kids_teacher_05",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_kids_teacher_06",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 선생님, 메리 크리스마스.\n올 한 해 아이가 학교에서 즐겁게 지낼 수 있었던 건 늘 따뜻하게 살펴 주신 선생님 덕분이에요. 처음에는 친구 사귀는 걸 어려워해서 걱정이 많았는데, 선생님께서 세심하게 마음 써 주셔서 이제는 학교 가는 날을 기다릴 만큼 밝아졌어요.\n바쁘신 가운데에도 아이들 하나하나 챙겨 주셔서 진심으로 감사드려요. 가족분들과 따뜻한 성탄 보내세요."
+  },
+  {
+   "id": "ph_christmas_kids_teacher_07",
+   "occasion": "christmas",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 연휴\n보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_wife_parents_01",
+   "occasion": "christmas",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한\n성탄 보내세요.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_wife_parents_02",
+   "occasion": "christmas",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 메리 크리스마스.\n아이들이 외할머니 외할아버지께 드린다고 카드를 직접 만들었어요. 삐뚤빼뚤한 글씨지만 마음은 진짜예요. 주말에 찾아뵐 때 가져갈게요. 따뜻하게 지내세요."
+  },
+  {
+   "id": "ph_christmas_wife_parents_03",
+   "occasion": "christmas",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 메리 크리스마스.\n해마다 이맘때면 아이들 선물까지 챙겨 주셔서 감사해요. 올해는 저희가 두 분께 작은 선물을 준비했어요. 연휴에 찾아뵐 때 드릴게요. 감기 조심하세요."
+  },
+  {
+   "id": "ph_christmas_wife_parents_04",
+   "occasion": "christmas",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 장인어른 장모님, 메리 크리스마스.\n결혼하고 처음 맞은 크리스마스에 처가에서 다 같이 케이크를 자르던 날이 생각나요. 그때는 모든 게 어색했는데 두 분이 아들처럼 편하게 대해 주셔서 금방 마음이 놓였어요. 그 뒤로 해마다 성탄절이면 처가에서 보내는 시간이 제일 따뜻하게 기억에 남아요.\n올해도 아이들 데리고 찾아뵐게요. 장모님 좋아하시는 케이크 사 갈게요. 늘 건강하세요."
+  },
+  {
+   "id": "ph_christmas_wife_parents_05",
+   "occasion": "christmas",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 메리\n크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_husband_parents_01",
+   "occasion": "christmas",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 어머님 아버님,\n메리 크리스마스.",
+   "imageSub": [
+    "christmas",
+    "snow",
+    "star"
+   ]
+  },
+  {
+   "id": "ph_christmas_husband_parents_02",
+   "occasion": "christmas",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 즐거운 성탄 보내세요.\n아이들이 할머니 할아버지께 노래 불러 드린다고 며칠째 연습 중이에요. 영상 찍어서 보내 드릴게요. 날이 많이 추우니 두 분 감기 조심하시고 따뜻하게 지내세요."
+  },
+  {
+   "id": "ph_christmas_husband_parents_03",
+   "occasion": "christmas",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 어머님 아버님, 메리 크리스마스.\n올해 크리스마스에는 아이들이 꼭 할머니 댁에서 트리를 꾸미고 싶대요. 작년에 어머님이랑 같이 장식 달던 게 제일 재밌었다고요. 아이들한테 늘 따뜻한 추억을 만들어 주셔서 정말 감사해요.\n연휴 첫날에 다 같이 찾아뵐게요. 케이크랑 장식은 저희가 준비해 갈게요. 두 분 늘 건강하시고 행복한 성탄 보내세요.\n어머님 아버님 덕분에 아이들이 크리스마스를 제일 좋아하게 됐어요."
+  },
+  {
+   "id": "ph_christmas_husband_parents_04",
+   "occasion": "christmas",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따뜻한 성탄\n보내세요.",
    "imageSub": [
     "christmas",
     "snow",
