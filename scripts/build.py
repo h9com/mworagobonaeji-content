@@ -125,6 +125,11 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
         # 완성본이 아직 없는 자리의 임시 배경 (앱이 오늘의 카드 추천에서 뒤로 미룬다)
         if m.get("placeholder"):
             result[iid]["placeholder"] = True
+        # 섞기용 태그 (값 검사는 콘텐츠방 make_shotlist.py): mood bright|calm|formal, season 날/계절 또는 null, condolence bool
+        for key in ("mood", "season"):
+            if m.get(key) is not None:
+                result[iid][key] = m[key]
+        result[iid]["condolence"] = bool(m.get("condolence", False))
         if m.get("defaultText"):
             result[iid]["defaultText"] = m["defaultText"]
     return result
@@ -208,6 +213,9 @@ def main() -> int:
         manifest_packs.append({k: p[k] for k in ("id", "type", "activeFrom", "activeTo")} | {"url": rel, "sha256": digest})
     digest = hashlib.sha256(phrases_path.read_bytes()).hexdigest()
     manifest_packs.append({"id": "phrases", "type": "phrases", "url": "packs/phrases.json", "sha256": digest})
+    # 배경 전체 목록 (앱의 배경 계열 칩·섞기·오늘의 카드가 읽는다). file은 img/ 아래 해시 이름.
+    digest = write_json(out / "packs" / "backgrounds.json", {"schema": SCHEMA, "images": list(images.values())})
+    manifest_packs.append({"id": "backgrounds", "type": "backgrounds", "url": "packs/backgrounds.json", "sha256": digest})
 
     calendars = []
     (out / "calendar").mkdir(parents=True, exist_ok=True)
