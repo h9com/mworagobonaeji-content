@@ -32,7 +32,14 @@ def card_lines(body, width_px, font_px):
             else: k += 1; cur = wl
         n += k
     return n
-TEXT_ONLY_MAX = 120
+TEXT_ONLY_MAX = 400  # 조문·답례도 장문까지
+# 길이 구분 (AI 설계서 기준, {name} 제외 글자 수): 단문 ≤80 · 중문 81~200 · 장문 201~400
+LENGTHS = (("short", 80), ("medium", 200), ("long", 400))
+def length_of(body):
+    n = len(body)
+    for name, mx in LENGTHS:
+        if n <= mx: return name
+    return None
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 PLACEHOLDER = re.compile(r"\{[^}]*\}")
 
@@ -86,18 +93,20 @@ def main(check_only=False):
                 if text.count("{name}") > 1: errors.append(f"{where}: {{name}} 두 번")
                 body = text.replace("{name} ", "", 1)
                 if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
+                length = length_of(body)
+                if length is None: errors.append(f"{where}: {len(body)}자, 장문 상한 400자 초과")
                 if o["textOnly"]:
                     if re.search(r"[!~]", body): errors.append(f"{where}: 조문·답례 문구에 ! ~ 금지")
                     if len(body) > TEXT_ONLY_MAX: errors.append(f"{where}: {len(body)}자 > {TEXT_ONLY_MAX}")
-                else:
+                elif length == "short":  # 카드는 단문만. 중문·장문은 복사·문자용
                     width, min_px = THEME_FIT[rel_by[rid]["theme"]]
                     lines = card_lines(body, width, min_px)
                     if lines > MAX_LINES:
                         errors.append(f"{where}: {rel_by[rid]['theme']} 카드 최소 {min_px}px에서 {lines}줄 (한 줄 약 {width / min_px:.1f}em) → '{body.replace(chr(10),' / ')}'")
                 tone = tone or guess_tone(body)
                 if tone not in TONES: errors.append(f"{where}: tone은 {TONES} 중 하나")
-                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "text": text}
-                if not o["textOnly"]: entry["imageSub"] = o.get("imageSub", [])
+                entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "length": length, "text": text}
+                if not o["textOnly"] and length == "short": entry["imageSub"] = o.get("imageSub", [])
                 phrases.append(entry)
 
     tips = []
@@ -149,6 +158,8 @@ def main(check_only=False):
         "sayings": sayings,  # 선택 필드(PM 결정). 앱은 ignoreUnknownKeys
     }
     from collections import Counter
+    lc = Counter(p["length"] for p in phrases)
+    print("  길이:", " ".join(f"{n}={lc[n]}" for n, _ in LENGTHS))
     tc = Counter((p["relation"], p["tone"]) for p in phrases)
     for r in rel_ids:
         print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
