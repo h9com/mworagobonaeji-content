@@ -6513,7 +6513,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고\n얼른 나으세요.",
+   "text": "{name} 푹 쉬시고 얼른 나으세요.\n집안일은 신경 쓰지 마시고\n약 꼭 챙겨 드세요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6526,7 +6526,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마, 아무것도\n하지 말고 쉬어.",
+   "text": "{name} 엄마, 아무것도\n하지 말고 쉬어.\n주말에 반찬 해서 갈게.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6539,7 +6539,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 식사 거르지 마시고\n약 꼭 챙겨 드세요.",
+   "text": "{name} 식사 거르지 마시고\n약 꼭 챙겨 드세요.\n곧 보러 갈게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6655,7 +6655,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고\n얼른 나으세요.",
+   "text": "{name} 푹 쉬시고 얼른 나으세요.\n필요한 것 있으시면\n언제든 말씀하세요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6668,7 +6668,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 하루빨리\n쾌차하십시오.",
+   "text": "{name} 하루빨리 쾌차하십시오.\n주말에 찾아뵙겠습니다.\n푹 쉬십시오.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6744,7 +6744,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님,\n얼른 나으세요.",
+   "text": "{name} 어머님, 얼른 나으세요.\n집안일은 저희가 할게요.\n푹 쉬세요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6757,7 +6757,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아무 걱정 마시고\n푹 쉬세요.",
+   "text": "{name} 아무 걱정 마시고\n푹 쉬세요.\n주말에 반찬 해서 갈게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6836,7 +6836,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 곧 보러 갈게요.\n그때까지 푹 쉬고 있어요.",
+   "text": "{name} 곧 보러 갈게요.\n그때까지 푹 쉬고 있어요.\n애들은 걱정 말고요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6849,7 +6849,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬고\n얼른 나아요.",
+   "text": "{name} 푹 쉬고 얼른 나아요.\n필요한 거 있으면\n바로 말해요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6862,7 +6862,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 아무 생각 말고\n쉬어.",
+   "text": "{name} 아무 생각 말고 쉬어.\n애들은 내가 볼게.\n얼른 나아.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6954,7 +6954,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 아프지 마라.\n걱정된다.",
+   "text": "{name} 아프지 마라.\n걱정된다.\n얼른 털고 일어나.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6967,7 +6967,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 푹 자고\n푹 쉬어.",
+   "text": "{name} 푹 자고\n푹 쉬어.\n일은 내가 볼게.",
    "imageSub": [
     "get_well",
     "tea",
@@ -6980,7 +6980,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 다 나으면\n밥 먹자.",
+   "text": "{name} 다 나으면\n밥 먹자.\n그때까지 푹 쉬어.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7046,7 +7046,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 업무 걱정은 내려놓으시고\n충분히 쉬십시오.",
+   "text": "{name} 업무 걱정은 내려놓으시고\n충분히 쉬십시오.\n쾌유를 빕니다.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7072,7 +7072,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 일 걱정 마시고\n푹 쉬세요.",
+   "text": "{name} 일 걱정 마시고\n푹 쉬세요.\n건강한 모습으로 뵐게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7085,7 +7085,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 얼른 나으시길 바랄게요.\n건강하게 뵐게요.",
+   "text": "{name} 얼른 나으시길 바랄게요.\n업무는 저희가 챙길게요.\n건강하게 뵐게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7098,7 +7098,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고\n얼른 나으세요.",
+   "text": "{name} 푹 쉬시고 얼른 나으세요.\n팀원들 모두\n걱정하고 있어요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7111,7 +7111,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 쾌유를\n기원합니다.",
+   "text": "{name} 쾌유를 기원합니다.\n업무는 염려 마시고\n충분히 쉬십시오.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7195,7 +7195,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 일 걱정 말고\n쉬어요.",
+   "text": "{name} 일 걱정 말고\n쉬어요.\n제가 챙길게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7208,7 +7208,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 얼른 나아라.\n기다릴게.",
+   "text": "{name} 얼른 나아라.\n기다릴게.\n일은 내가 볼게.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7287,7 +7287,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 하루빨리\n쾌차하십시오.",
+   "text": "{name} 하루빨리 쾌차하십시오.\n일정은 염려 마시고\n충분히 쉬시기 바랍니다.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7300,7 +7300,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고\n얼른 나으세요.",
+   "text": "{name} 푹 쉬시고 얼른 나으세요.\n일정은 천천히 맞춰도\n괜찮습니다.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7345,7 +7345,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 몸이 안 좋으시다고 들었어요.\n얼른 나으세요.",
+   "text": "{name} 몸이 안 좋으시다고\n들었어요. 얼른 나으시고\n필요한 건 말씀하세요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7358,7 +7358,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고 빨리 회복하시길 바랄게요.",
+   "text": "{name} 푹 쉬시고\n빨리 회복하시길 바랄게요.\n모임에서 기다릴게요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7384,7 +7384,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 얼른\n나으세요.",
+   "text": "{name} 얼른 나으세요.\n아무 걱정 마시고\n푹 쉬셨으면 좋겠어요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7397,7 +7397,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 푹 쉬시고\n건강하게 봬요.",
+   "text": "{name} 푹 쉬시고\n건강하게 봬요.\n필요한 것 있으면 연락 주세요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7450,7 +7450,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 얼른 나으셔서\n모임에서 봬요.",
+   "text": "{name} 얼른 나으셔서\n모임에서 봬요.\n다들 기다리고 있어요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -7463,7 +7463,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n얼른 나으세요.",
+   "text": "{name} 얼른 나으세요.\n아이들이 많이\n기다리고 있어요.",
    "imageSub": [
     "get_well",
     "tea",
@@ -13936,7 +13936,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 결혼\n축하한다.",
+   "text": "{name} 결혼\n축하한다.\n행복하게 살아라.",
    "imageSub": [
     "wedding",
     "flower"
@@ -13948,7 +13948,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 행복하게\n잘 살아라.",
+   "text": "{name} 행복하게\n잘 살아라.\n식장에서 보자.",
    "imageSub": [
     "wedding",
     "flower"
@@ -13960,7 +13960,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 드디어\n국수 먹는다.",
+   "text": "{name} 드디어\n국수 먹는다.\n진짜 축하한다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -13972,7 +13972,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 딸 결혼\n축하한다.",
+   "text": "{name} 딸 결혼\n축하한다.\n잘 키웠다, 친구야.",
    "imageSub": [
     "wedding",
     "flower"
@@ -13984,7 +13984,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 아들 장가\n축하해.",
+   "text": "{name} 아들 장가\n축하해.\n고생 많았다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -13996,7 +13996,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 둘이\n잘 어울린다.",
+   "text": "{name} 둘이\n잘 어울린다.\n오래 행복해라.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14116,7 +14116,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결혼\n진심으로 축하해요.",
+   "text": "{name} 결혼 진심으로 축하해요.\n서로 아끼면서\n예쁘게 살아요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14128,7 +14128,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 결혼 축하해.\n행복하게 살아.",
+   "text": "{name} 결혼 축하해.\n행복하게 살아.\n언제나 네 편이야.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14140,7 +14140,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 조카 결혼\n정말 축하해요.",
+   "text": "{name} 조카 결혼 정말 축하해요.\n그동안 키우느라\n고생 많았어요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14152,7 +14152,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 두 사람\n오래오래 행복해요.",
+   "text": "{name} 두 사람\n오래오래 행복해요.\n진심으로 축하해요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14164,7 +14164,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 우리 막내가\n장가를 가네.",
+   "text": "{name} 우리 막내가\n장가를 가네.\n행복하게 잘 살아라.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14240,7 +14240,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 자녀분의 결혼을 진심으로 축하드립니다.",
+   "text": "{name} 자녀분의 결혼을\n진심으로 축하드립니다.\n댁내 기쁨이 가득하시길.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14276,7 +14276,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 자녀분 결혼 진심으로 축하드려요.",
+   "text": "{name} 자녀분 결혼\n진심으로 축하드려요.\n그동안 고생 많으셨어요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14300,7 +14300,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 자녀분 결혼을\n축하드립니다.",
+   "text": "{name} 자녀분 결혼을\n축하드립니다.\n두 사람 앞날에 행복을 빕니다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14312,7 +14312,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 댁의 경사를\n축하드려요.",
+   "text": "{name} 댁의 경사를\n축하드려요.\n식장에서 인사드릴게요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14324,7 +14324,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 두 사람 앞날에\n행복을 빕니다.",
+   "text": "{name} 두 사람 앞날에\n행복을 빕니다.\n진심으로 축하드립니다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14336,7 +14336,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따님 결혼\n축하드려요.",
+   "text": "{name} 따님 결혼 축하드려요.\n보내시는 마음 서운하셔도\n기쁜 날이에요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14348,7 +14348,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아드님 결혼\n축하드려요.",
+   "text": "{name} 아드님 결혼 축하드려요.\n좋은 며느리 얻으셔서\n든든하시겠어요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14464,7 +14464,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결혼\n축하해요.",
+   "text": "{name} 결혼\n축하해요.\n행복하게 살아요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14476,7 +14476,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 행복하게\n잘 살아요.",
+   "text": "{name} 행복하게\n잘 살아요.\n진심으로 축하해요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14488,7 +14488,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 결혼\n축하해.",
+   "text": "{name} 결혼\n축하해.\n신혼여행 잘 다녀와.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14500,7 +14500,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 둘이 정말\n잘 어울려요.",
+   "text": "{name} 둘이 정말\n잘 어울려요.\n결혼 축하해요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14512,7 +14512,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 신혼여행\n잘 다녀와요.",
+   "text": "{name} 신혼여행\n잘 다녀와요.\n일은 걱정 말고요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14612,7 +14612,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 자녀분 결혼을\n축하드립니다.",
+   "text": "{name} 자녀분 결혼을\n축하드립니다.\n댁내 기쁨이 가득하시길.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14624,7 +14624,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 댁내 경사를\n축하드립니다.",
+   "text": "{name} 댁내 경사를\n축하드립니다.\n두 사람 앞날에 행복을 빕니다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14636,7 +14636,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결혼\n축하드려요.",
+   "text": "{name} 결혼 축하드려요.\n두 분 늘 웃음 가득한\n가정 꾸리세요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14648,7 +14648,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 두 분 앞날에\n행복을 빕니다.",
+   "text": "{name} 두 분 앞날에\n행복을 빕니다.\n결혼을 축하드립니다.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14708,7 +14708,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결혼 진심으로 축하드려요.",
+   "text": "{name} 결혼 진심으로 축하드려요.\n두 분 서로 아끼며\n오래오래 행복하세요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14744,7 +14744,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 자녀분 결혼\n축하드려요.",
+   "text": "{name} 자녀분 결혼 축하드려요.\n그동안 키우시느라\n정말 고생 많으셨어요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14756,7 +14756,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결혼\n축하드려요.",
+   "text": "{name} 결혼 축하드려요.\n두 분 앞날에\n좋은 일만 가득하길 바라요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14768,7 +14768,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 댁에 큰 경사\n축하드려요.",
+   "text": "{name} 댁에 큰 경사 축하드려요.\n식장에서 직접\n인사드릴게요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14780,7 +14780,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 두 사람\n행복하길 바라요.",
+   "text": "{name} 두 사람\n행복하길 바라요.\n진심으로 축하드려요.",
    "imageSub": [
     "wedding",
     "flower"
@@ -14792,7 +14792,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 식장에서\n축하드릴게요.",
+   "text": "{name} 식장에서 축하드릴게요.\n좋은 날 맑은 날씨처럼\n앞날도 환하시길.",
    "imageSub": [
     "wedding",
     "flower"
