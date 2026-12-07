@@ -9526,7 +9526,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어버이날 감사드려요.\n오래오래 건강하세요.",
+   "text": "{name} 어버이날 감사드려요.\n오래오래 건강하세요.\n늘 사랑해요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9574,7 +9574,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 어버이날 고마워.\n오래오래 건강하게 지내.",
+   "text": "{name} 어버이날 고마워.\n오래오래 건강하게 지내.\n주말에 갈게.",
    "imageSub": [
     "carnation",
     "card"
@@ -9586,7 +9586,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 낳아 주시고 길러 주셔서\n감사해요.",
+   "text": "{name} 낳아 주시고 길러 주셔서\n감사해요. 받은 사랑\n잊지 않을게요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9598,7 +9598,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마 아빠 딸이라\n행복해요.",
+   "text": "{name} 엄마 아빠 딸이라\n행복해요. 늘 건강하시고\n오래오래 곁에 계세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9610,7 +9610,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마 아빠 아들이라\n든든해요.",
+   "text": "{name} 엄마 아빠 아들이라\n든든해요. 표현은 서툴러도\n늘 감사해요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9622,7 +9622,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마, 사랑해.\n오래오래 내 옆에 있어.",
+   "text": "{name} 엄마, 사랑해.\n오래오래 내 옆에 있어.\n어버이날 고마워.",
    "imageSub": [
     "carnation",
     "card"
@@ -9634,7 +9634,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 아빠, 고마워.\n말은 못 해도 늘 그래.",
+   "text": "{name} 아빠, 고마워.\n말은 못 해도 늘 그래.\n건강하게 오래 있어.",
    "imageSub": [
     "carnation",
     "card"
@@ -9658,7 +9658,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 두 분이 계셔서\n제가 있어요.",
+   "text": "{name} 두 분이 계셔서\n제가 있어요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9670,7 +9670,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 건강하게\n곁에 있어 주세요.",
+   "text": "{name} 늘 건강하게\n곁에 있어 주세요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9682,7 +9682,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 이번 주말에\n꽃 들고 갈게요.",
+   "text": "{name} 이번 주말에\n꽃 들고 갈게요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9694,7 +9694,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 받은 사랑 다 갚을 때까지\n건강하셔야 해요.",
+   "text": "{name} 받은 사랑 다 갚을 때까지\n건강하셔야 해요.\n늘 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9706,7 +9706,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마 밥이\n제일 먹고 싶어.",
+   "text": "{name} 엄마 밥이\n제일 먹고 싶어.\n주말에 갈게, 고마워.",
    "imageSub": [
     "carnation",
     "card"
@@ -9718,7 +9718,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 멀리 있어 죄송해요.\n마음은 늘 곁에 있어요.",
+   "text": "{name} 멀리 있어 죄송해요.\n마음은 늘 곁에 있어요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9730,7 +9730,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마 아빠,\n존경하고 사랑해요.",
+   "text": "{name} 엄마 아빠,\n존경하고 사랑해요.\n늘 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9742,7 +9742,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘은 아무것도\n하지 말고 쉬어.",
+   "text": "{name} 오늘은 아무것도\n하지 말고 쉬어.\n저녁은 우리가 살게.",
    "imageSub": [
     "carnation",
     "card"
@@ -9898,7 +9898,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어버이날 감사드립니다.\n늘 건강하세요.",
+   "text": "{name} 어버이날 감사드립니다.\n늘 건강하시고\n오래오래 평안하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9946,7 +9946,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 어버이날을 맞아\n감사 인사드립니다.",
+   "text": "{name} 어버이날을 맞아\n감사 인사드립니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -9958,7 +9958,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 귀한 딸 보내 주셔서\n늘 감사해요.",
+   "text": "{name} 귀한 딸 보내 주셔서\n늘 감사해요.\n더 아끼며 살게요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9970,7 +9970,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오래오래\n건강하세요.",
+   "text": "{name} 오래오래 건강하세요.\n늘 챙겨 주셔서\n감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -9982,7 +9982,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 감사하는 마음으로\n살겠습니다.",
+   "text": "{name} 늘 감사하는 마음으로\n살겠습니다.\n어버이날 감사드립니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -9994,7 +9994,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 주말에 아이들이랑\n찾아뵐게요.",
+   "text": "{name} 주말에 아이들이랑\n찾아뵐게요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10006,7 +10006,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 두 분 늘\n평안하시길 바랍니다.",
+   "text": "{name} 두 분 늘\n평안하시길 바랍니다.\n어버이날 감사드립니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -10018,7 +10018,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 장모님 음식이\n늘 그리워요.",
+   "text": "{name} 장모님 음식이\n늘 그리워요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10030,7 +10030,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 앞으로 더 잘하는\n사위가 되겠습니다.",
+   "text": "{name} 앞으로 더 잘하는\n사위가 되겠습니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -10042,7 +10042,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 저희 편이 되어 주셔서\n감사해요.",
+   "text": "{name} 늘 저희 편이 되어 주셔서\n감사해요.\n오래오래 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10054,7 +10054,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 카네이션 들고\n곧 갈게요.",
+   "text": "{name} 카네이션 들고\n곧 갈게요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10066,7 +10066,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻하게 맞아 주셔서\n늘 감사드립니다.",
+   "text": "{name} 따뜻하게 맞아 주셔서\n늘 감사드립니다.\n건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -10190,7 +10190,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어버이날 감사드려요.\n늘 건강하세요.",
+   "text": "{name} 어버이날 감사드려요.\n늘 건강하시고\n오래오래 행복하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10250,7 +10250,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님 아버님,\n늘 감사해요.",
+   "text": "{name} 어머님 아버님,\n늘 감사해요.\n오래오래 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10262,7 +10262,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오래오래\n건강하세요.",
+   "text": "{name} 오래오래 건강하세요.\n늘 딸처럼 아껴 주셔서\n감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10274,7 +10274,7 @@
    "relation": "husband_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 어버이날을 맞아\n감사 인사드립니다.",
+   "text": "{name} 어버이날을 맞아\n감사 인사드립니다.\n늘 건강하십시오.",
    "imageSub": [
     "carnation",
     "card"
@@ -10286,7 +10286,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 주말에 꽃 들고\n찾아뵐게요.",
+   "text": "{name} 주말에 꽃 들고\n찾아뵐게요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10298,7 +10298,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 딸처럼 챙겨 주셔서\n감사해요.",
+   "text": "{name} 늘 딸처럼 챙겨 주셔서\n감사해요.\n오래오래 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10310,7 +10310,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님 손맛이\n늘 그리워요.",
+   "text": "{name} 어머님 손맛이\n늘 그리워요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10322,7 +10322,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이들이 할머니\n보고 싶대요.",
+   "text": "{name} 아이들이 할머니\n보고 싶대요.\n주말에 꽃 들고 갈게요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10334,7 +10334,7 @@
    "relation": "husband_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 평안하시길\n바랍니다.",
+   "text": "{name} 늘 평안하시길\n바랍니다.\n어버이날 감사드립니다.",
    "imageSub": [
     "carnation",
     "card"
@@ -10346,7 +10346,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 더 자주 연락\n드릴게요.",
+   "text": "{name} 더 자주 연락\n드릴게요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10358,7 +10358,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 든든한 울타리가 되어\n주셔서 감사해요.",
+   "text": "{name} 든든한 울타리가 되어\n주셔서 감사해요.\n늘 건강하세요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10370,7 +10370,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아버님 건강이\n제일이에요.",
+   "text": "{name} 아버님 건강이\n제일이에요.\n어버이날 감사드려요.",
    "imageSub": [
     "carnation",
     "card"
@@ -10534,7 +10534,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 승진 축하드려요.\n제 일처럼 기뻐요.",
+   "text": "{name} 승진 축하드려요.\n제 일처럼 기뻐요.\n앞으로도 많이 배울게요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10546,7 +10546,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 승진을\n축하드립니다.",
+   "text": "{name} 승진을 축하드립니다.\n그동안의 노력이\n결실을 맺어 기쁩니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10558,7 +10558,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 영전을\n축하드립니다.",
+   "text": "{name} 영전을 축하드립니다.\n새 자리에서도\n늘 좋은 일만 있으시길.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10570,7 +10570,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새 자리에서도\n늘 응원할게요.",
+   "text": "{name} 새 자리에서도\n늘 응원할게요.\n승진 진심으로 축하드려요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10582,7 +10582,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 앞으로도 잘\n모시겠습니다.",
+   "text": "{name} 승진 축하드립니다.\n앞으로도 잘\n모시겠습니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10594,7 +10594,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 임원 승진\n축하드려요.",
+   "text": "{name} 임원 승진 축하드려요.\n그동안 애쓰신 만큼\n정말 기쁘네요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10606,7 +10606,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 더 큰 자리에서\n빛나시길 바랍니다.",
+   "text": "{name} 더 큰 자리에서\n빛나시길 바랍니다.\n승진을 축하드립니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10746,7 +10746,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 승진\n축하해요.",
+   "text": "{name} 승진\n축하해요.\n고생한 보람 있네요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10758,7 +10758,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 승진\n축하해.",
+   "text": "{name} 승진\n축하해.\n오늘은 네가 쏴라.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10770,7 +10770,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 고생한\n보람 있네요.",
+   "text": "{name} 고생한\n보람 있네요.\n승진 축하해요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10782,7 +10782,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 역시\n될 줄 알았어.",
+   "text": "{name} 역시\n될 줄 알았어.\n진심으로 축하해.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10794,7 +10794,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 제 일처럼\n기뻐요.",
+   "text": "{name} 제 일처럼\n기뻐요.\n승진 축하해요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10806,7 +10806,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘은\n네가 쏴라.",
+   "text": "{name} 오늘은\n네가 쏴라.\n승진 축하한다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10818,7 +10818,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 팀장 발령\n축하해요.",
+   "text": "{name} 팀장 발령\n축하해요.\n옆에서 도울게요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10830,7 +10830,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 앞으로도\n잘 부탁해요.",
+   "text": "{name} 앞으로도\n잘 부탁해요.\n승진 축하해요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10954,7 +10954,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 승진을 진심으로\n축하드립니다.",
+   "text": "{name} 승진을 진심으로\n축하드립니다.\n앞으로도 잘 부탁드립니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10966,7 +10966,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 영전을\n축하드립니다.",
+   "text": "{name} 영전을 축하드립니다.\n새 자리에서도\n건승하시길 바랍니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10978,7 +10978,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 승진\n축하드려요.",
+   "text": "{name} 승진 축하드려요.\n그동안 애쓰신 노력이\n빛을 보셨네요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -10990,7 +10990,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 새 자리에서도\n건승하십시오.",
+   "text": "{name} 새 자리에서도\n건승하십시오.\n승진을 축하드립니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11002,7 +11002,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 좋은 일만\n있으시길 바랍니다.",
+   "text": "{name} 승진을 축하드리며\n늘 좋은 일만\n있으시길 바랍니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11014,7 +11014,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 앞으로도\n잘 부탁드려요.",
+   "text": "{name} 승진 축하드려요.\n앞으로도\n잘 부탁드려요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11026,7 +11026,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 앞으로도 좋은\n인연 이어 가겠습니다.",
+   "text": "{name} 승진을 축하드립니다.\n앞으로도 좋은\n인연 이어 가겠습니다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11126,7 +11126,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 승진\n축하한다.",
+   "text": "{name} 승진\n축하한다.\n고생한 보람 있네.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11138,7 +11138,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 역시\n너다.",
+   "text": "{name} 역시\n너다.\n진짜 축하한다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11150,7 +11150,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘은\n네가 쏴라.",
+   "text": "{name} 오늘은\n네가 쏴라.\n승진 축하해.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11162,7 +11162,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 고생한 보람\n있네.",
+   "text": "{name} 고생한 보람\n있네.\n축하한다, 친구야.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11174,7 +11174,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 부장님,\n축하합니다.",
+   "text": "{name} 부장님,\n축하합니다.\n한턱 기대할게.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11186,7 +11186,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 진짜\n자랑스럽다.",
+   "text": "{name} 진짜\n자랑스럽다.\n승진 축하한다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11198,7 +11198,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 앞으로 더\n잘될 거다.",
+   "text": "{name} 앞으로 더\n잘될 거다.\n승진 축하해.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11282,7 +11282,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 승진 축하해요.\n그동안 정말 애썼어요.",
+   "text": "{name} 승진 축하해요.\n그동안 정말 애썼어요.\n우리 집 자랑이에요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11294,7 +11294,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 좋은 소식 들었어요.\n진심으로 축하해요.",
+   "text": "{name} 좋은 소식 들었어요.\n진심으로 축하해요.\n주말에 축하 파티해요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11306,7 +11306,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 승진\n축하해요.",
+   "text": "{name} 승진 축하해요.\n엄마 아빠가 동네방네\n자랑하실 것 같아요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11318,7 +11318,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 승진\n축하해.",
+   "text": "{name} 승진 축하해.\n고생한 보람 있네.\n오늘은 맛있는 거 먹어.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11330,7 +11330,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 그동안 정말\n애썼어요.",
+   "text": "{name} 그동안 정말 애썼어요.\n승진 진심으로 축하해요.\n건강도 챙겨요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11342,7 +11342,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 우리 집\n자랑이다.",
+   "text": "{name} 우리 집 자랑이다.\n승진 축하해.\n진짜 대단하다.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11354,7 +11354,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마 아빠도\n정말 기뻐하세요.",
+   "text": "{name} 엄마 아빠도\n정말 기뻐하세요.\n승진 진심으로 축하해요.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11366,7 +11366,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 역시\n우리 형이다.",
+   "text": "{name} 역시 우리 형이다.\n승진 축하해.\n형이 늘 자랑스러워.",
    "imageSub": [
     "cheer",
     "flower"
@@ -11378,7 +11378,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오늘은 맛있는 거\n먹어요.",
+   "text": "{name} 오늘은 맛있는 거\n먹어요. 승진 축하해요.\n그동안 고생 많았어요.",
    "imageSub": [
     "cheer",
     "flower"
