@@ -2897,7 +2897,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리\n크리스마스.\n올해도 고마웠다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -2910,7 +2910,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 따뜻한\n성탄 보내.",
+   "text": "{name} 따뜻한\n성탄 보내.\n연말에 한번 보자.",
    "imageSub": [
     "christmas",
     "snow",
@@ -2923,7 +2923,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 애들이랑\n즐겁게 보내.",
+   "text": "{name} 애들이랑\n즐겁게 보내.\n산타는 네가 해라.",
    "imageSub": [
     "christmas",
     "snow",
@@ -2936,7 +2936,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 올해도\n고마웠다.",
+   "text": "{name} 올해도\n고마웠다.\n메리 크리스마스.",
    "imageSub": [
     "christmas",
     "snow",
@@ -2981,7 +2981,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 메리\n크리스마스!",
+   "text": "{name} 메리\n크리스마스!\n좋은 일만 가득해라.",
    "imageSub": [
     "christmas",
     "snow",
@@ -2994,7 +2994,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 산타 노릇\n잘해라.",
+   "text": "{name} 산타 노릇\n잘해라.\n즐거운 성탄 보내.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3036,7 +3036,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리\n크리스마스.\n연휴 푹 쉬어요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3049,7 +3049,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한\n성탄 보내요.",
+   "text": "{name} 따뜻한\n성탄 보내요.\n올해 고마웠어요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3062,7 +3062,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 즐거운\n크리스마스.",
+   "text": "{name} 즐거운\n크리스마스.\n연휴 잘 쉬고 와.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3075,7 +3075,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 연휴 잘\n보내요.",
+   "text": "{name} 연휴 잘\n보내요.\n메리 크리스마스.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3120,7 +3120,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스!",
+   "text": "{name} 메리\n크리스마스!\n좋은 일만 가득해요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3133,7 +3133,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 따뜻하게\n보내.",
+   "text": "{name} 따뜻하게\n보내.\n즐거운 성탄 되고.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3188,7 +3188,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n가족분들과 함께\n따뜻한 성탄 보내세요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3201,7 +3201,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n올 한 해 함께해서\n정말 즐거웠어요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3214,7 +3214,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 가족과 함께\n행복한 성탄 되세요.",
+   "text": "{name} 가족과 함께\n행복한 성탄 되세요.\n새해에도 자주 봬요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3227,7 +3227,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 즐거운\n크리스마스 보내세요.",
+   "text": "{name} 즐거운 크리스마스\n보내세요. 아이들에게도\n좋은 선물 같은 날 되길.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3272,7 +3272,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스!",
+   "text": "{name} 메리 크리스마스!\n웃음 가득한 성탄\n보내시고 건강하세요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3285,7 +3285,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 즐거운 성탄\n보내세요.",
+   "text": "{name} 즐거운 성탄 보내세요.\n추운 날씨에\n감기 조심하시고요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3319,7 +3319,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n조카들이랑 즐겁게 보내고\n연말에 얼굴 봐요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3332,7 +3332,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내요.",
+   "text": "{name} 따뜻한 성탄 보내요.\n올해도 고마웠어요.\n새해에 반갑게 봐요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3345,7 +3345,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 조카들 선물\n보냈어.",
+   "text": "{name} 조카들 선물 보냈어.\n산타 할아버지가\n줬다고 해 줘.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3382,7 +3382,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 즐거운\n성탄 보내요.",
+   "text": "{name} 즐거운 성탄 보내요.\n바쁘더라도 오늘은\n가족이랑 푹 쉬어요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3403,7 +3403,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한\n성탄 보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n추운 날씨에\n감기 조심하시고요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3416,7 +3416,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리 크리스마스.\n감기 조심하세요.",
+   "text": "{name} 메리 크리스마스.\n감기 조심하세요.\n연말에 찾아뵐게요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3429,7 +3429,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마 아빠,\n메리 크리스마스.",
+   "text": "{name} 엄마 아빠,\n메리 크리스마스.\n오늘은 둘이 맛있는 거 먹어.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3466,7 +3466,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n아이들이 할머니께\n성탄 인사 전해 달래요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3503,7 +3503,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻하게\n지내세요.",
+   "text": "{name} 따뜻하게 지내세요.\n성탄절에도 늘\n건강하시길 바라요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3516,7 +3516,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n연말 바쁘신 중에도\n푹 쉬시길 바랍니다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3529,7 +3529,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 즐거운 성탄절\n보내십시오.",
+   "text": "{name} 즐거운 성탄절\n보내십시오.\n한 해 동안 감사했습니다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3579,7 +3579,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n가족분들과 함께\n따뜻한 성탄 보내세요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3608,7 +3608,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 즐거운 성탄\n보내세요.",
+   "text": "{name} 즐거운 성탄 보내세요.\n올 한 해 이끌어 주셔서\n감사드려요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3621,7 +3621,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 즐거운 성탄절\n보내십시오.",
+   "text": "{name} 즐거운 성탄절\n보내십시오.\n한 해 동안 감사했습니다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3634,7 +3634,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n올 한 해 함께해 주셔서\n감사드려요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3647,7 +3647,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻하고 행복한\n성탄절 보내십시오.",
+   "text": "{name} 따뜻하고 행복한\n성탄절 보내십시오.\n새해에도 잘 부탁드립니다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3684,7 +3684,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n가족분들과 함께\n행복한 성탄 되십시오.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3713,7 +3713,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내십시오.",
+   "text": "{name} 따뜻한 성탄 보내십시오.\n한 해 동안 보내 주신\n신뢰에 감사드립니다.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3726,7 +3726,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n따뜻한 성탄 보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n한 해 동안 아이를\n살펴 주셔서 감사해요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3739,7 +3739,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 즐거운 성탄절\n보내세요.",
+   "text": "{name} 즐거운 성탄절\n보내세요. 방학 동안\n푹 쉬시길 바라요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3768,7 +3768,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n아이가 성탄 카드를\n직접 꾸몄어요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3789,7 +3789,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 연휴\n보내세요.",
+   "text": "{name} 따뜻한 연휴 보내세요.\n늘 아이들 곁을\n지켜 주셔서 감사해요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3802,7 +3802,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한\n성탄 보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n추운 날씨에\n건강 꼭 챙기세요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3839,7 +3839,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 메리\n크리스마스.",
+   "text": "{name} 메리 크리스마스.\n아이들이 할머니 할아버지께\n인사 전해 달래요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3852,7 +3852,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님 아버님,\n메리 크리스마스.",
+   "text": "{name} 어머님 아버님,\n메리 크리스마스.\n늘 건강하세요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -3881,7 +3881,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 성탄\n보내세요.",
+   "text": "{name} 따뜻한 성탄 보내세요.\n연말에 아이들이랑\n찾아뵐게요.",
    "imageSub": [
     "christmas",
     "snow",
@@ -12964,7 +12964,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 보내 준 거 잘 받았어.\n고마워, 잘 먹을게.",
+   "text": "{name} 보내 준 거 잘 받았어.\n고마워, 잘 먹을게.\n엄마도 밥 잘 챙겨 먹어.",
    "imageSub": [
     "thanks",
     "flower"
@@ -12976,7 +12976,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘\n감사해요.",
+   "text": "{name} 늘 감사해요.\n말로 다 못 해도\n마음은 늘 그래요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -12988,7 +12988,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 보내 주신 김치\n잘 먹을게요.",
+   "text": "{name} 보내 주신 김치\n잘 먹을게요.\n덕분에 한 달은 든든해요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13000,7 +13000,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마 덕분에\n살았어. 고마워.",
+   "text": "{name} 엄마 덕분에 살았어.\n고마워. 다음엔\n내가 맛있는 거 살게.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13060,7 +13060,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마 아빠,\n늘 고마워요.",
+   "text": "{name} 엄마 아빠, 늘 고마워요.\n주말에 전화할게요.\n밥 잘 챙겨 드세요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13096,7 +13096,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 챙겨 주셔서\n감사해요.",
+   "text": "{name} 늘 챙겨 주셔서 감사해요.\n덕분에 저희 가족이\n든든하게 지내요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13108,7 +13108,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊이\n감사드립니다.",
+   "text": "{name} 깊이 감사드립니다.\n베풀어 주신 마음\n잊지 않겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13176,7 +13176,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님,\n늘 감사해요.",
+   "text": "{name} 어머님, 늘 감사해요.\n보내 주신 반찬 덕분에\n아이들이 잘 먹어요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13188,7 +13188,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 보내 주신 것\n잘 받았어요.",
+   "text": "{name} 보내 주신 것\n잘 받았어요.\n늘 챙겨 주셔서 감사해요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13244,7 +13244,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 먼저 챙겨 줘서 고마워요.",
+   "text": "{name} 늘 먼저 챙겨 줘서\n고마워요.\n다음엔 내가 챙길게요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13256,7 +13256,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 이번에\n정말 고마웠어요.",
+   "text": "{name} 이번에 정말 고마웠어요.\n덕분에 한숨 돌렸어요.\n밥 한번 살게요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13268,7 +13268,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 덕분에\n살았다. 고마워.",
+   "text": "{name} 덕분에 살았다.\n고마워. 이번 주에\n맛있는 거 사 줄게.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13336,7 +13336,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 진짜\n고맙다.",
+   "text": "{name} 진짜\n고맙다.\n이 은혜 안 잊는다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13348,7 +13348,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 네 덕분이다.\n고마워.",
+   "text": "{name} 네 덕분이다.\n고마워.\n밥 한번 살게.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13360,7 +13360,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 다음엔\n내가 쏠게.",
+   "text": "{name} 다음엔\n내가 쏠게.\n오늘 고마웠다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13420,7 +13420,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 세심하게 챙겨 주셔서 감사합니다.",
+   "text": "{name} 늘 세심하게\n챙겨 주셔서 감사합니다.\n더 열심히 하겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13456,7 +13456,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 챙겨 주셔서 감사해요.",
+   "text": "{name} 늘 챙겨 주셔서\n감사해요. 덕분에\n힘내서 일하고 있어요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13468,7 +13468,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 도와주셔서\n감사해요.",
+   "text": "{name} 도와주셔서 감사해요.\n덕분에 일이\n잘 마무리됐어요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13480,7 +13480,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘\n감사드립니다.",
+   "text": "{name} 늘 감사드립니다.\n믿고 맡겨 주신 만큼\n더 잘하겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13532,7 +13532,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에\n잘 끝냈어요.",
+   "text": "{name} 덕분에 잘 끝냈어요.\n도와주신 것\n잊지 않을게요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13580,7 +13580,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘\n고마워요.",
+   "text": "{name} 늘\n고마워요.\n덕분에 든든해요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13592,7 +13592,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 덕분에\n살았다.",
+   "text": "{name} 덕분에\n살았다.\n커피는 내가 살게.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13644,7 +13644,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 믿고 맡겨 주셔서 감사합니다.",
+   "text": "{name} 늘 믿고 맡겨 주셔서\n감사합니다.\n더 잘하겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13680,7 +13680,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 깊이\n감사드립니다.",
+   "text": "{name} 깊이 감사드립니다.\n보내 주신 마음\n오래 기억하겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13692,7 +13692,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 믿어 주셔서\n감사해요.",
+   "text": "{name} 늘 믿어 주셔서\n감사해요.\n앞으로도 잘 부탁드려요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13736,7 +13736,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 함께해 주셔서\n감사합니다.",
+   "text": "{name} 늘 함께해 주셔서\n감사합니다.\n좋은 결과로 보답하겠습니다.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13746,9 +13746,9 @@
    "id": "ph_thanks_kids_teacher_01",
    "occasion": "thanks",
    "relation": "kids_teacher",
-   "tone": "formal",
+   "tone": "polite",
    "length": "short",
-   "text": "{name} 아이를 세심하게 살펴 주셔서 감사합니다.",
+   "text": "{name} 아이를 세심하게\n살펴 주셔서 감사합니다.\n덕분에 잘 지내요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13772,7 +13772,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n감사드려요.",
+   "text": "{name} 늘 감사드려요.\n아이가 요즘\n학교 가는 걸 좋아해요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13816,7 +13816,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 챙겨 주셔서 정말 감사해요.",
+   "text": "{name} 챙겨 주셔서\n정말 감사해요.\n다음엔 제가 대접할게요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13828,7 +13828,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에 즐거운 시간 보냈어요.\n고마워요.",
+   "text": "{name} 덕분에 즐거운 시간\n보냈어요. 고마워요.\n다음 모임에서 봬요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13840,7 +13840,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 챙겨 주셔서\n감사해요.",
+   "text": "{name} 챙겨 주셔서 감사해요.\n보내 주신 마음 덕분에\n하루가 따뜻했어요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13852,7 +13852,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 덕분에\n즐거웠어요.",
+   "text": "{name} 덕분에 즐거웠어요.\n초대해 주셔서\n정말 고마워요.",
    "imageSub": [
     "thanks",
     "flower"
@@ -13888,7 +13888,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 감사해요.",
+   "text": "{name} 늘 감사해요.\n모임에서 먼저 챙겨 주셔서\n정말 든든해요.",
    "imageSub": [
     "thanks",
     "flower"
