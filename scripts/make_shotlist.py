@@ -1,4 +1,9 @@
-"""배경 제작 목록(shot list)을 만든다. 원본은 디자인방 최종 목록 design/final-image-list.csv (src/images/ 에 복사).
+"""배경 제작 목록(shot list)을 만든다. 원본은 디자인방 목록 두 개 (src/images/ 에 복사):
+  design/final-image-list.csv (60장) + design/winter-season/winter-season-images.csv (성탄·연말·신정·동지 12장)
+
+임시 이미지: 아직 안 올라온 장은 src/images/<파일명>.png 자리에 글자 없는 단색 임시 배경을 만들어 둔다.
+  완성본을 같은 파일명으로 덮어 올리면 그대로 교체된다(다시 실행할 필요 없음).
+  임시본의 해시는 src/images/_placeholders.yaml 에 적어 두고, 실행할 때 완성본/임시본을 구분해 알려 준다.
 
 출력: src/images/shotlist.yaml (메타 원본), src/images/shotlist.csv (엑셀용, UTF-8 BOM)
 메타 필드는 개발방 build.py(images.yaml)와 같은 이름: textArea · textColor · shadow · sub · theme · style · holiday
@@ -7,13 +12,15 @@
 - holiday: seol · chuseok (명절 배경만, 나머지는 필드 없음)
 - 생성 비율 3:4, 앱이 가운데를 4:5로 잘라 씀
 """
-import csv, pathlib, re, yaml
+import csv, hashlib, pathlib, re, yaml
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "src" / "images"
 STYLES = {"jeongmul", "drawn", "flower", "hanji"}
-HOLIDAYS = {"seol", "chuseok"}
+HOLIDAYS = {"seol", "chuseok", "xmas", "yearend", "newyear", "dongji"}
+LISTS = ["final-image-list.csv", "winter-season-images.csv"]
+HOLIDAY_TAGS = {"seol": "seollal", "chuseok": "chuseok", "xmas": "christmas", "yearend": "year_end", "newyear": "new_year", "dongji": "dongji"}
 # today-<키>-... 파일의 태그 (오늘의 카드 기본 문구 고르기용)
 KEY_TAGS = {"mon": ["monday"], "tue": ["tuesday"], "wed": ["wednesday"], "thu": ["thursday"], "fri": ["friday"],
             "sat": ["saturday", "weekend"], "sun": ["sunday", "weekend"], "spring": ["spring"], "summer": ["summer", "hot"],
@@ -26,8 +33,32 @@ OVERRIDES = {
     "chuseok-hanji-songpyeon-01": {"textColor": "#FFFFFF"},  # 아래 글자 자리가 짙은 갈색 (2026-12-07 PM)
 }
 
+# 임시 배경: 3:4(1080×1440) 세로 그라데이션, 글자·무늬 없음. 계열·명절마다 색을 조금 달리하고,
+# 흰 글씨 자리(#FFFFFF)는 어두운 색으로 해서 글자가 읽히게 한다.
+TINTS = {"jeongmul": (233, 225, 214), "drawn": (238, 232, 220), "flower": (241, 230, 228), "hanji": (232, 223, 203),
+         "seol": (240, 226, 214), "chuseok": (234, 223, 201), "xmas": (226, 232, 224), "yearend": (229, 227, 236),
+         "newyear": (241, 228, 222), "dongji": (237, 226, 220)}
+DARK = (92, 78, 66)
+
+def placeholder_png(r):
+    from io import BytesIO
+    from PIL import Image
+    base = DARK if r["textColor"] == "#FFFFFF" else TINTS.get(r.get("holiday") or r["style"], TINTS["jeongmul"])
+    w, h = 1080, 1440
+    im = Image.new("RGB", (w, h))
+    px = im.load()
+    for y in range(h):
+        k = 0.06 * (y / h - 0.5)  # 위는 살짝 밝게, 아래는 살짝 어둡게
+        c = tuple(max(0, min(255, round(v * (1 - k)))) for v in base)
+        for x in range(w): px[x, y] = c
+    buf = BytesIO(); im.save(buf, "PNG", optimize=True)
+    return buf.getvalue()
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
 def tags_for(file, style, holiday, use):
-    if holiday: return ["seollal" if holiday == "seol" else "chuseok"]
+    if holiday: return [HOLIDAY_TAGS[holiday]]
     m = re.match(r"today-([a-z]+)-", file)
     if style == "jeongmul" and m and m.group(1) in KEY_TAGS:
         extra = ["snow"] if "frost" in file else []
@@ -38,7 +69,8 @@ def tags_for(file, style, holiday, use):
 
 def main():
     rows, errors = [], []
-    with open(OUT / "final-image-list.csv", encoding="utf-8-sig") as f:
+    for name in LISTS:
+      with open(OUT / name, encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
             file = r["파일명"].removesuffix(".png")
             style, holiday = r["style"], r["holiday"] or None
@@ -55,25 +87,35 @@ def main():
     if len({r["file"] for r in rows}) != len(rows): errors.append("파일명 중복")
     if errors:
         raise SystemExit("오류:\n" + "\n".join(errors))
-    # 개발방 빌드(scripts/build.py)가 읽는 src/images.yaml: 실제 파일이 올라온 장만 넣는다
-    have = {p.stem: p.name for p in OUT.glob("*.png")}
+    # 개발방 빌드(scripts/build.py)가 읽는 src/images.yaml: 목록의 모든 장. 파일이 없으면 임시 배경을 만들어 채운다.
+    ph_path = OUT / "_placeholders.yaml"
+    ph = (yaml.safe_load(ph_path.read_text(encoding="utf-8")) or {}) if ph_path.exists() else {}
+    done, temp = [], []
     meta = []
     for r in rows:
-        if r["file"] not in have: continue
-        m = {"id": r["file"], "file": have[r["file"]], "theme": r["theme"], "style": r["style"],
+        png = OUT / f"{r['file']}.png"
+        if not png.exists():
+            png.write_bytes(placeholder_png(r))
+            ph[r["file"]] = sha256(png)
+        is_temp = ph.get(r["file"]) == sha256(png)
+        if not is_temp: ph.pop(r["file"], None)
+        (temp if is_temp else done).append(r["file"])
+        m = {"id": r["file"], "file": png.name, "theme": r["theme"], "style": r["style"],
              "textArea": r["textArea"], "textColor": r["textColor"], "shadow": r["shadow"], "sub": r["sub"]}
         if r.get("holiday"): m["holiday"] = r["holiday"]
+        if is_temp: m["placeholder"] = True
         meta.append(m)
-    extra = sorted(set(have) - {r["file"] for r in rows} - {"sample-daily-01"})
+    ph_path.write_text("# 자동 생성: 임시 배경의 sha256. 같은 파일명으로 완성본을 올리면 해시가 달라져 완성본으로 인식.\n" +
+        yaml.safe_dump(dict(sorted(ph.items())), sort_keys=False), encoding="utf-8")
+    known = {r["file"] for r in rows} | {"sample-daily-01"}
+    extra = sorted(p.stem for p in OUT.glob("*.png") if p.stem not in known)
     if extra: print("목록에 없는 PNG (메타에서 빠짐):", ", ".join(extra))
-    missing = [r["file"] for r in rows if r["file"] not in have]
-    if not meta:
-        print("images.yaml: 올라온 PNG가 없어 쓰지 않음"); 
-    else: (ROOT / "src" / "images.yaml").write_text(
-        "# 자동 생성: scripts/make_shotlist.py. 손으로 고치지 말고 final-image-list.csv·OVERRIDES를 고친 뒤 다시 실행.\n"
-        "# 필드: 기술 설계 v1 + theme·style·holiday (개발방 build.py 기준)\n" +
+    (ROOT / "src" / "images.yaml").write_text(
+        "# 자동 생성: scripts/make_shotlist.py. 손으로 고치지 말고 디자인방 목록 CSV·OVERRIDES를 고친 뒤 다시 실행.\n"
+        "# 필드: 기술 설계 v1 + theme·style·holiday. placeholder: true = 아직 임시 배경 (완성본을 같은 이름으로 올리면 교체)\n" +
         yaml.safe_dump({"images": meta}, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
-    print(f"images.yaml: 파일 있는 {len(meta)}장 / 아직 없는 {len(missing)}장")
+    print(f"images.yaml: {len(meta)}장 (완성 {len(done)}장 / 임시 {len(temp)}장)")
+    if done: print("  완성:", ", ".join(done))
     (OUT / "shotlist.yaml").write_text("# 자동 생성: scripts/make_shotlist.py (원본 final-image-list.csv)\n" +
         yaml.safe_dump({"shots": rows}, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
     with open(OUT / "shotlist.csv", "w", newline="", encoding="utf-8-sig") as f:
