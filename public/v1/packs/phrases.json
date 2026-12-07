@@ -979,7 +979,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 생일 축하해.\n주말에 맛있는 거 먹으러 가자.",
+   "text": "{name} 생일 축하해.\n주말에 맛있는 거 먹으러 가자.\n오래오래 건강해.",
    "imageSub": [
     "cake",
     "flower",
@@ -1032,7 +1032,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생신 축하드려요.\n늘 건강하세요.",
+   "text": "{name} 생신 축하드려요.\n늘 건강하시고, 오늘은\n아무것도 하지 말고 쉬세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1051,9 +1051,9 @@
    "id": "ph_birthday_wife_parents_01",
    "occasion": "birthday",
    "relation": "wife_parents",
-   "tone": "polite",
+   "tone": "formal",
    "length": "short",
-   "text": "{name} 생신 진심으로 축하드립니다.\n늘 건강하세요.",
+   "text": "{name} 생신 진심으로 축하드립니다.\n늘 건강하시고\n주말에 찾아뵙겠습니다.",
    "imageSub": [
     "cake",
     "flower",
@@ -1145,7 +1145,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 장모님,\n생신 축하드려요.",
+   "text": "{name} 장모님, 생신 축하드려요.\n늘 건강하시고\n오래오래 행복하세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1166,7 +1166,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생신 축하드려요.\n늘 건강하시고 행복하세요.",
+   "text": "{name} 생신 축하드려요.\n늘 건강하시고 행복하세요.\n주말에 아이들이랑 갈게요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1263,7 +1263,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 어머님,\n생신 축하드려요.",
+   "text": "{name} 어머님, 생신 축하드려요.\n늘 저희 챙겨 주셔서\n감사해요. 건강하세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1323,7 +1323,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n조만간 밥 한번 같이 먹어요.",
+   "text": "{name} 생일 축하해요.\n조만간 밥 한번 같이 먹어요.\n올해도 좋은 일만 있길.",
    "imageSub": [
     "cake",
     "flower",
@@ -1336,7 +1336,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 생일 축하해.\n조만간 밥 한번 먹자.",
+   "text": "{name} 생일 축하해.\n조만간 밥 한번 먹자.\n늘 고맙고 응원해.",
    "imageSub": [
     "cake",
     "flower",
@@ -1381,7 +1381,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 생일 축하해\n선물 보냈어.",
+   "text": "{name} 생일 축하해.\n작은 선물 보냈어.\n오늘 하루 꼭 행복해.",
    "imageSub": [
     "cake",
     "flower",
@@ -1559,7 +1559,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 축하드려요.\n즐거운 하루 보내세요.",
+   "text": "{name} 생일 축하드려요.\n오늘은 일 생각 잠시 내려놓고\n즐거운 하루 보내세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1572,7 +1572,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 진심으로 축하드려요.\n늘 건강하세요.",
+   "text": "{name} 생일 진심으로 축하드려요.\n늘 건강하시고\n좋은 일 가득하세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1617,7 +1617,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 축하드려요.\n좋은 하루 보내세요.",
+   "text": "{name} 생일 축하드려요.\n가족분들과 함께\n좋은 하루 보내세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1798,7 +1798,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 생일을\n축하드립니다.",
+   "text": "{name} 생일을 진심으로\n축하드립니다.\n늘 건강하시길 바랍니다.",
    "imageSub": [
     "cake",
     "flower",
@@ -1819,7 +1819,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n늘 건강하고 행복하세요.",
+   "text": "{name} 생일 축하해요.\n늘 건강하고 행복하세요.\n다음 모임 때 축하해요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1895,7 +1895,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n행복한 하루 보내세요.",
+   "text": "{name} 생일 축하해요.\n행복한 하루 보내세요.\n늘 고마운 마음이에요.",
    "imageSub": [
     "cake",
     "flower",
@@ -8586,7 +8586,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n늘 건강하세요.",
+   "text": "{name} 새해에도 늘 건강하세요.\n올해는 자주 찾아뵙고\n더 많이 웃게 해 드릴게요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -9017,7 +9017,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 새해엔\n좀 쉬면서 살자.",
+   "text": "{name} 새해엔 좀\n쉬면서 살자.\n자주 보자, 친구야.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -9253,7 +9253,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올해도\n같이 힘내요.",
+   "text": "{name} 올해도\n같이 힘내요.\n잘 부탁해요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -9513,7 +9513,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 자주 봬요.",
+   "text": "{name} 새해 복 많이 받으세요.\n올해도 모임에서 자주 봬요.\n건강하세요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -11551,7 +11551,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 설날 아침\n떡국 꼭 챙겨 먹어.",
+   "text": "{name} 설날 아침 떡국 꼭\n챙겨 먹어. 이번엔 못 가서\n미안해. 곧 갈게.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -11656,7 +11656,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 설 잘 보내세요.\n곧 찾아뵐게요.",
+   "text": "{name} 설 잘 보내세요.\n연휴 끝나기 전에\n아이들이랑 찾아뵐게요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -11669,7 +11669,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n가서 세배드릴게요.",
+   "text": "{name} 설 명절 잘 보내세요.\n음식 너무 많이 하지 마시고\n가서 세배드릴게요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -11813,7 +11813,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해 복 많이 받아요.\n연휴 동안 푹 쉬어요.",
+   "text": "{name} 새해 복 많이 받아요.\n연휴 동안 푹 쉬고\n명절에 반갑게 봐요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -11963,7 +11963,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 설에\n푹 쉬어라.",
+   "text": "{name} 설에\n푹 쉬어라.\n복 많이 받고.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12028,7 +12028,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n연휴 동안 푹 쉬세요.",
+   "text": "{name} 설 명절 잘 보내세요.\n연휴 동안 가족분들과\n푹 쉬시길 바랍니다.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12317,7 +12317,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 연휴 동안 편히 쉬시고\n즐거운 설 보내세요.",
+   "text": "{name} 연휴 동안 편히 쉬시고\n즐거운 설 보내세요.\n새해에도 잘 부탁드려요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12338,7 +12338,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n즐거운 설 보내세요.",
+   "text": "{name} 즐거운 설 보내세요.\n늘 아이를 살펴 주셔서\n감사드려요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12364,7 +12364,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 가족과 함께 따뜻하고 넉넉한 설 보내세요.",
+   "text": "{name} 가족과 함께\n따뜻하고 넉넉한 설 보내세요.\n새해 복 많이 받으세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12377,7 +12377,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 귀성길 조심하시고\n즐거운 명절 보내세요.",
+   "text": "{name} 귀성길 조심하시고\n즐거운 명절 보내세요.\n연휴 끝나고 반갑게 봬요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12390,7 +12390,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 연휴 푹 쉬시고\n명절 지나 반갑게 만나요.",
+   "text": "{name} 연휴 푹 쉬시고\n명절 지나 반갑게 만나요.\n새해 복 많이 받으세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -12435,7 +12435,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 설 잘 쇠세요.",
+   "text": "{name} 설 잘 쇠세요.\n가족분들과 웃음 가득한\n명절 보내세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
