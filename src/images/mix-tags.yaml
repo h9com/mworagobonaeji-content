@@ -1,6 +1,6 @@
 # 카드 '섞기'용 배경 태그 (기획 전략 문서 '카드 만들기 흐름'). make_shotlist.py가 images.yaml에 합친다.
 # mood: bright(밝음: 축하·응원·평소) · calm(차분: 안부·위로·평소) · formal(격식: 어른·상사·거래처, 명절 한지)
-# condolence: true = 조문·부고 답례와 섞어도 되는 배경. 계절·명절 색이 없고 음식·꽃·선물이 주인공이 아닌 것만.
+# comfort: true = 위로 상황(병문안·응원 등)에 어울리는 차분한 배경. 조문·부고 답례는 기획방 결정으로 배경 없이 문구만(textOnly).
 # season은 holiday·sub에서 자동으로 정한다 (seollal·chuseok·christmas·year_end·new_year·spring·summer·autumn·winter, 없으면 null).
 bright: [today-mon-plant-01, today-tue-mandarins-01, today-tue-tulip-01, today-wed-apples-01, today-fri-sunflower-01,
   today-fri-daisies-01, today-sat-picnic-01, today-sat-strawberries-01, today-sat-lemontree-01, today-spring-cherry-01,
@@ -19,4 +19,4 @@ formal: [seol-hanji-tteokguk-01, seol-hanji-bokjumeoni-01, seol-hanji-kkotsin-01
   chuseok-hanji-gift-01, chuseok-hanji-moonwindow-01, chuseok-hanji-pears-01, chuseok-hanji-persimmonbranch-01,
   chuseok-hanji-lantern-01, chuseok-flower-mum-01, newyear-jeongmul-dawn-01, newyear-hanji-pine-01,
   newyear-hanji-sheepobject-01]
-condolence: [today-wed-curtain-01, today-wed-moonjar-01, today-rain-raindrops-01]
+comfort: [today-wed-curtain-01, today-wed-moonjar-01, today-rain-raindrops-01]

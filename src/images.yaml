@@ -12,7 +12,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-hanji-bokjumeoni-01
@@ -26,7 +26,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-hanji-kkotsin-01
@@ -40,7 +40,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-hanji-yakgwa-01
@@ -54,7 +54,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-hanji-plumgift-01
@@ -68,7 +68,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-hanji-snowmaru-01
@@ -82,7 +82,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: seol-flower-plum-01
@@ -96,7 +96,7 @@ images:
   - seollal
   mood: formal
   season: seollal
-  condolence: false
+  comfort: false
   holiday: seol
   placeholder: true
 - id: today-mon-coffee-01
@@ -111,7 +111,7 @@ images:
   - monday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-mon-plant-01
   file: today-mon-plant-01.png
@@ -125,7 +125,7 @@ images:
   - monday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-mon-teapot-01
   file: today-mon-teapot-01.png
@@ -139,7 +139,7 @@ images:
   - monday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-tue-mandarins-01
   file: today-tue-mandarins-01.png
@@ -153,7 +153,7 @@ images:
   - tuesday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-tue-tulip-01
   file: today-tue-tulip-01.png
@@ -167,7 +167,7 @@ images:
   - tuesday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-tue-greentea-01
   file: today-tue-greentea-01.png
@@ -181,7 +181,7 @@ images:
   - tuesday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-wed-apples-01
   file: today-wed-apples-01.png
@@ -195,7 +195,7 @@ images:
   - wednesday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-wed-curtain-01
   file: today-wed-curtain-01.png
@@ -209,7 +209,7 @@ images:
   - wednesday
   mood: calm
   season: null
-  condolence: true
+  comfort: true
   placeholder: true
 - id: today-wed-moonjar-01
   file: today-wed-moonjar-01.png
@@ -223,7 +223,7 @@ images:
   - wednesday
   mood: calm
   season: null
-  condolence: true
+  comfort: true
   placeholder: true
 - id: today-thu-pitcher-01
   file: today-thu-pitcher-01.png
@@ -237,7 +237,7 @@ images:
   - thursday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-thu-coffee-cookie-01
   file: today-thu-coffee-cookie-01.png
@@ -251,7 +251,7 @@ images:
   - thursday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-thu-grapes-01
   file: today-thu-grapes-01.png
@@ -265,7 +265,7 @@ images:
   - thursday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-fri-sunflower-01
   file: today-fri-sunflower-01.png
@@ -279,7 +279,7 @@ images:
   - friday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-fri-twocups-01
   file: today-fri-twocups-01.png
@@ -293,7 +293,7 @@ images:
   - friday
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-fri-daisies-01
   file: today-fri-daisies-01.png
@@ -307,7 +307,7 @@ images:
   - friday
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sat-picnic-01
   file: today-sat-picnic-01.png
@@ -322,7 +322,7 @@ images:
   - weekend
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sat-strawberries-01
   file: today-sat-strawberries-01.png
@@ -337,7 +337,7 @@ images:
   - weekend
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sat-lemontree-01
   file: today-sat-lemontree-01.png
@@ -352,7 +352,7 @@ images:
   - weekend
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sun-blanket-01
   file: today-sun-blanket-01.png
@@ -367,7 +367,7 @@ images:
   - weekend
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sun-sweetpotato-01
   file: today-sun-sweetpotato-01.png
@@ -382,7 +382,7 @@ images:
   - weekend
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-sun-courtyard-01
   file: today-sun-courtyard-01.png
@@ -397,7 +397,7 @@ images:
   - weekend
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-spring-cherry-01
   file: today-spring-cherry-01.png
@@ -411,7 +411,7 @@ images:
   - spring
   mood: bright
   season: spring
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-spring-forsythia-01
   file: today-spring-forsythia-01.png
@@ -425,7 +425,7 @@ images:
   - spring
   mood: bright
   season: spring
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-summer-watermelon-01
   file: today-summer-watermelon-01.png
@@ -440,7 +440,7 @@ images:
   - hot
   mood: bright
   season: summer
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-summer-icedtea-01
   file: today-summer-icedtea-01.png
@@ -455,7 +455,7 @@ images:
   - hot
   mood: bright
   season: summer
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-autumn-persimmon-01
   file: today-autumn-persimmon-01.png
@@ -469,7 +469,7 @@ images:
   - autumn
   mood: calm
   season: autumn
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-autumn-chestnuts-01
   file: today-autumn-chestnuts-01.png
@@ -483,7 +483,7 @@ images:
   - autumn
   mood: calm
   season: autumn
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-winter-yujacha-01
   file: today-winter-yujacha-01.png
@@ -498,7 +498,7 @@ images:
   - cold
   mood: calm
   season: winter
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-winter-frost-01
   file: today-winter-frost-01.png
@@ -514,7 +514,7 @@ images:
   - snow
   mood: calm
   season: winter
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-rain-raindrops-01
   file: today-rain-raindrops-01.png
@@ -528,7 +528,7 @@ images:
   - rain
   mood: calm
   season: null
-  condolence: true
+  comfort: true
   placeholder: true
 - id: today-drawn-mandarin-01
   file: today-drawn-mandarin-01.png
@@ -541,7 +541,7 @@ images:
   - any
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-teacup-01
   file: today-drawn-teacup-01.png
@@ -554,7 +554,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-tulip-01
   file: today-drawn-tulip-01.png
@@ -567,7 +567,7 @@ images:
   - any
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-apple-01
   file: today-drawn-apple-01.png
@@ -580,7 +580,7 @@ images:
   - any
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-persimmon-01
   file: today-drawn-persimmon-01.png
@@ -593,7 +593,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-camellia-01
   file: today-drawn-camellia-01.png
@@ -606,7 +606,7 @@ images:
   - any
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-coffee-01
   file: today-drawn-coffee-01.png
@@ -619,7 +619,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-plant-01
   file: today-drawn-plant-01.png
@@ -632,7 +632,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-umbrella-01
   file: today-drawn-umbrella-01.png
@@ -645,7 +645,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-drawn-kettle-01
   file: today-drawn-kettle-01.png
@@ -658,7 +658,7 @@ images:
   - any
   mood: calm
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: chuseok-hanji-songpyeon-01
   file: chuseok-hanji-songpyeon-01.png
@@ -671,7 +671,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-fruits-01
@@ -685,7 +685,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-gift-01
@@ -699,7 +699,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-moonwindow-01
@@ -713,7 +713,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-pears-01
@@ -727,7 +727,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-persimmonbranch-01
@@ -741,7 +741,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-hanji-lantern-01
@@ -755,7 +755,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: chuseok-flower-mum-01
@@ -769,7 +769,7 @@ images:
   - chuseok
   mood: formal
   season: chuseok
-  condolence: false
+  comfort: false
   holiday: chuseok
   placeholder: true
 - id: today-flower-magnolia-01
@@ -783,7 +783,7 @@ images:
   - spring
   mood: bright
   season: spring
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-flower-peony-01
   file: today-flower-peony-01.png
@@ -797,7 +797,7 @@ images:
   - celebrate
   mood: bright
   season: null
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-flower-hydrangea-01
   file: today-flower-hydrangea-01.png
@@ -811,7 +811,7 @@ images:
   - summer
   mood: calm
   season: summer
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-flower-cosmos-01
   file: today-flower-cosmos-01.png
@@ -824,7 +824,7 @@ images:
   - autumn
   mood: bright
   season: autumn
-  condolence: false
+  comfort: false
   placeholder: true
 - id: today-flower-camellia-01
   file: today-flower-camellia-01.png
@@ -837,7 +837,7 @@ images:
   - winter
   mood: calm
   season: winter
-  condolence: false
+  comfort: false
   placeholder: true
 - id: xmas-jeongmul-wreath-01
   file: xmas-jeongmul-wreath-01.png
@@ -850,7 +850,7 @@ images:
   - christmas
   mood: bright
   season: christmas
-  condolence: false
+  comfort: false
   holiday: xmas
   placeholder: true
 - id: xmas-jeongmul-candle-01
@@ -864,7 +864,7 @@ images:
   - christmas
   mood: calm
   season: christmas
-  condolence: false
+  comfort: false
   holiday: xmas
   placeholder: true
 - id: xmas-jeongmul-cocoa-01
@@ -878,7 +878,7 @@ images:
   - christmas
   mood: calm
   season: christmas
-  condolence: false
+  comfort: false
   holiday: xmas
   placeholder: true
 - id: xmas-jeongmul-tree-01
@@ -892,7 +892,7 @@ images:
   - christmas
   mood: bright
   season: christmas
-  condolence: false
+  comfort: false
   holiday: xmas
   placeholder: true
 - id: yearend-jeongmul-teasnow-01
@@ -906,7 +906,7 @@ images:
   - year_end
   mood: calm
   season: year_end
-  condolence: false
+  comfort: false
   holiday: yearend
   placeholder: true
 - id: yearend-jeongmul-pinevase-01
@@ -920,7 +920,7 @@ images:
   - year_end
   mood: calm
   season: year_end
-  condolence: false
+  comfort: false
   holiday: yearend
   placeholder: true
 - id: yearend-jeongmul-lamp-01
@@ -934,7 +934,7 @@ images:
   - year_end
   mood: calm
   season: year_end
-  condolence: false
+  comfort: false
   holiday: yearend
   placeholder: true
 - id: newyear-jeongmul-dawn-01
@@ -948,7 +948,7 @@ images:
   - new_year
   mood: formal
   season: new_year
-  condolence: false
+  comfort: false
   holiday: newyear
   placeholder: true
 - id: newyear-hanji-pine-01
@@ -962,7 +962,7 @@ images:
   - new_year
   mood: formal
   season: new_year
-  condolence: false
+  comfort: false
   holiday: newyear
   placeholder: true
 - id: newyear-jeongmul-redwool-01
@@ -976,7 +976,7 @@ images:
   - new_year
   mood: bright
   season: new_year
-  condolence: false
+  comfort: false
   holiday: newyear
   placeholder: true
 - id: newyear-hanji-sheepobject-01
@@ -990,7 +990,7 @@ images:
   - new_year
   mood: formal
   season: new_year
-  condolence: false
+  comfort: false
   holiday: newyear
   placeholder: true
 - id: dongji-hanji-patjuk-01
@@ -1004,6 +1004,6 @@ images:
   - dongji
   mood: calm
   season: winter
-  condolence: false
+  comfort: false
   holiday: dongji
   placeholder: true
