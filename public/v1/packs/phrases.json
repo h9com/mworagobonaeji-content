@@ -1936,7 +1936,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 혼자 짊어지지 말아요.\n우리가 있잖아요.",
+   "text": "{name} 혼자 짊어지지 말아요.\n우리가 있잖아요.\n힘들면 언제든 기대요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -1948,7 +1948,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 힘든 일 있으면 말해.\n늘 네 편이야.",
+   "text": "{name} 힘든 일 있으면 말해.\n늘 네 편이야.\n밥 먹으면서 얘기하자.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -1960,7 +1960,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 응원해요.\n잘하고 있어요.",
+   "text": "{name} 늘 응원해요.\n지금도 충분히\n잘하고 있어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -1972,7 +1972,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 조급해하지 말아요.\n천천히 가도 괜찮아요.",
+   "text": "{name} 조급해하지 말아요.\n천천히 가도 괜찮아요.\n늘 응원할게요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -1984,7 +1984,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 힘들면 언제든\n전화해. 바로 갈게.",
+   "text": "{name} 힘들면 언제든\n전화해. 바로 갈게.\n혼자 참지 말고.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -1996,7 +1996,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 너는 잘할 거야.\n내가 제일 잘 알아.",
+   "text": "{name} 너는 잘할 거야.\n내가 제일 잘 알아.\n끝까지 응원할게.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2020,7 +2020,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 결과보다 그동안 애쓴\n시간이 더 대단해요.",
+   "text": "{name} 결과보다 그동안 애쓴\n시간이 더 대단해요.\n정말 고생 많았어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2032,7 +2032,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘 하루도\n고생 많았어.",
+   "text": "{name} 오늘 하루도\n고생 많았어.\n푹 자고 내일 또 힘내.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2056,7 +2056,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 새 일 시작한다며.\n잘될 거야. 응원해.",
+   "text": "{name} 새 일 시작한다며.\n잘될 거야. 응원해.\n필요한 거 있으면 말해.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2116,7 +2116,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 누구보다\n잘 해낼 거예요.",
+   "text": "{name} 누구보다\n잘 해낼 거예요.\n늘 믿고 응원해요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2128,7 +2128,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 결과 상관없이\n넌 최고야.",
+   "text": "{name} 결과 상관없이\n넌 최고야.\n그동안 정말 애썼어.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2212,7 +2212,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 넌 잘하고\n있어.",
+   "text": "{name} 넌 잘하고\n있어.\n조금만 더 힘내.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2224,7 +2224,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 힘내라.\n내가 있다.",
+   "text": "{name} 힘내라.\n내가 있다.\n언제든 연락해.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2236,7 +2236,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 괜찮아.\n잘될 거야.",
+   "text": "{name} 괜찮아.\n잘될 거야.\n늘 응원한다.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2248,7 +2248,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘도\n수고했다.",
+   "text": "{name} 오늘도\n수고했다.\n푹 자고 힘내.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2260,7 +2260,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 필요하면\n언제든 불러.",
+   "text": "{name} 필요하면\n언제든 불러.\n바로 갈게.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2272,7 +2272,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 너무\n애쓰지 마.",
+   "text": "{name} 너무\n애쓰지 마.\n지금도 충분해.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2284,7 +2284,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 시험\n잘 보고 와.",
+   "text": "{name} 시험\n잘 보고 와.\n끝나면 밥 살게.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2296,7 +2296,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 끝나면\n한잔하자.",
+   "text": "{name} 끝나면\n한잔하자.\n고생 많았다.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2356,7 +2356,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 넌\n해낼 거야.",
+   "text": "{name} 넌\n해낼 거야.\n늘 그랬잖아.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2368,7 +2368,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 항상\n네 편이다.",
+   "text": "{name} 항상\n네 편이다.\n잊지 마라.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2420,7 +2420,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 천천히 가도\n괜찮아.",
+   "text": "{name} 천천히\n가도 괜찮아.\n늘 응원한다.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2468,7 +2468,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오늘도\n고생 많았어요.",
+   "text": "{name} 오늘도\n고생 많았어요.\n내일도 힘내요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2480,7 +2480,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘하고\n있어요.",
+   "text": "{name} 잘하고\n있어요.\n늘 든든해요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2492,7 +2492,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 발표\n잘될 거예요.",
+   "text": "{name} 발표\n잘될 거예요.\n끝나면 커피 살게요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2504,7 +2504,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 조금만\n더 힘내자.",
+   "text": "{name} 조금만\n더 힘내자.\n거의 다 왔어.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2516,7 +2516,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 마감까지\n같이 힘내요.",
+   "text": "{name} 마감까지\n같이 힘내요.\n끝나면 밥 먹어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2528,7 +2528,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 응원할게요.\n파이팅.",
+   "text": "{name} 응원할게요.\n파이팅.\n잘될 거예요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2540,7 +2540,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 너무 무리\n하지 말아요.",
+   "text": "{name} 너무 무리\n하지 말아요.\n건강이 먼저예요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2552,7 +2552,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 오늘 회의\n잘했어.",
+   "text": "{name} 오늘 회의\n잘했어.\n역시 믿음직하다.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2612,7 +2612,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘\n든든해요.",
+   "text": "{name} 늘\n든든해요.\n같이 일해서 좋아요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2664,7 +2664,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새로운 시작을 진심으로 응원해요.",
+   "text": "{name} 새로운 시작을\n진심으로 응원해요.\n분명 잘되실 거예요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2676,7 +2676,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 좋은 소식 기다릴게요.\n늘 응원합니다.",
+   "text": "{name} 좋은 소식 기다릴게요.\n늘 응원합니다.\n힘내세요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2688,7 +2688,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 응원하고\n있어요.",
+   "text": "{name} 늘 응원하고 있어요.\n힘든 일 있으면\n편하게 말씀하세요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2700,7 +2700,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘하고 계세요.\n힘내세요.",
+   "text": "{name} 잘하고 계세요.\n조금만 더 힘내시고\n건강도 챙기세요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2712,7 +2712,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 좋은 결과\n있을 거예요.",
+   "text": "{name} 좋은 결과\n있을 거예요.\n그동안 정말 애쓰셨어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2724,7 +2724,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오늘 하루도\n수고 많으셨어요.",
+   "text": "{name} 오늘 하루도\n수고 많으셨어요.\n푹 쉬시고 힘내세요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2736,7 +2736,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 필요한 일 있으면\n편하게 말씀하세요.",
+   "text": "{name} 필요한 일 있으면\n편하게 말씀하세요.\n늘 응원하고 있어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2748,7 +2748,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 너무 애쓰지 마시고\n쉬엄쉬엄 하세요.",
+   "text": "{name} 너무 애쓰지 마시고\n쉬엄쉬엄 하세요.\n지금도 충분해요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2760,7 +2760,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이 시험\n잘 보길 바랄게요.",
+   "text": "{name} 아이 시험\n잘 보길 바랄게요.\n그동안 고생 많으셨어요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2772,7 +2772,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새로운 출발\n응원합니다.",
+   "text": "{name} 새로운 출발\n응원합니다.\n분명 잘되실 거예요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -2832,7 +2832,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 곁에서\n응원할게요.",
+   "text": "{name} 늘 곁에서\n응원할게요.\n힘든 일은 나눠요.",
    "imageSub": [
     "cheer",
     "sunrise"
@@ -7500,7 +7500,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘 지내시죠?\n목소리 듣고 싶어서 연락드려요.",
+   "text": "{name} 잘 지내시죠?\n목소리 듣고 싶어서\n연락드려요. 건강하세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7512,7 +7512,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 엄마, 요즘\n별일 없으시죠?",
+   "text": "{name} 엄마, 요즘\n별일 없으시죠?\n자주 연락 못 해 죄송해요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7524,7 +7524,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 자주 연락 못 드려\n죄송해요.",
+   "text": "{name} 자주 연락 못 드려\n죄송해요. 이번 주말에\n꼭 전화드릴게요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7536,7 +7536,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 아빠, 잘 지내?\n그냥 목소리 듣고 싶어서.",
+   "text": "{name} 아빠, 잘 지내?\n그냥 목소리 듣고 싶어서.\n밥은 잘 챙겨 먹고?",
    "imageSub": [
     "tea",
     "flower"
@@ -7548,7 +7548,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 날이 추워졌어요.\n따뜻하게 지내세요.",
+   "text": "{name} 날이 추워졌어요.\n따뜻하게 지내시고\n감기 조심하세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7560,7 +7560,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 이번 주말에\n전화 길게 드릴게요.",
+   "text": "{name} 이번 주말에\n전화 길게 드릴게요.\n그동안 건강하세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7620,7 +7620,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘 지내요?\n바쁘다는 핑계로 연락이 늦었어요.",
+   "text": "{name} 잘 지내요?\n바쁘다는 핑계로\n연락이 늦었어요. 미안해요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7644,7 +7644,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 잘 지내?\n문득 생각나서.",
+   "text": "{name} 잘 지내?\n문득 생각나서.\n조만간 밥 한번 먹자.",
    "imageSub": [
     "tea",
     "flower"
@@ -7656,7 +7656,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 요즘 어떻게 지내요?\n목소리 듣고 싶네요.",
+   "text": "{name} 요즘 어떻게 지내요?\n목소리 듣고 싶네요.\n조만간 통화해요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7668,7 +7668,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 애들은 잘 크지?\n보고 싶다.",
+   "text": "{name} 애들은 잘 크지?\n보고 싶다.\n이번 달에 한번 보자.",
    "imageSub": [
     "tea",
     "flower"
@@ -7680,7 +7680,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 명절 전에\n한번 봐요.",
+   "text": "{name} 명절 전에\n한번 봐요.\n밥은 내가 살게요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7692,7 +7692,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 엄마가 네 걱정\n하더라. 연락 좀 해.",
+   "text": "{name} 엄마가 네 걱정\n하더라. 연락 좀 해.\n나도 보고 싶다.",
    "imageSub": [
     "tea",
     "flower"
@@ -7784,7 +7784,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 살아\n있냐?",
+   "text": "{name} 살아\n있냐?\n얼굴 좀 보자.",
    "imageSub": [
     "tea",
     "flower"
@@ -7796,7 +7796,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 잘 사냐?\n보고 싶다.",
+   "text": "{name} 잘 사냐?\n보고 싶다.\n밥 한번 먹자.",
    "imageSub": [
     "tea",
     "flower"
@@ -7808,7 +7808,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 갑자기\n생각났다.",
+   "text": "{name} 갑자기\n생각났다.\n잘 지내지?",
    "imageSub": [
     "tea",
     "flower"
@@ -7820,7 +7820,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 밥 한번\n먹자.",
+   "text": "{name} 밥 한번\n먹자.\n이번엔 진짜다.",
    "imageSub": [
     "tea",
     "flower"
@@ -7832,7 +7832,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 요즘\n어떻게 사냐.",
+   "text": "{name} 요즘\n어떻게 사냐.\n한번 보자.",
    "imageSub": [
     "tea",
     "flower"
@@ -7844,7 +7844,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 이번엔\n진짜 보자.",
+   "text": "{name} 이번엔\n진짜 보자.\n날 잡아라.",
    "imageSub": [
     "tea",
     "flower"
@@ -7856,7 +7856,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 연락\n좀 하자.",
+   "text": "{name} 연락\n좀 하자.\n보고 싶다.",
    "imageSub": [
     "tea",
     "flower"
@@ -7936,7 +7936,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘 지내셨어요?\n오랜만에 안부 전해요.",
+   "text": "{name} 잘 지내셨어요?\n오랜만에 안부 전해요.\n늘 건강하세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7948,7 +7948,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 그간 잘 지내셨어요?\n안부 전해 드려요.",
+   "text": "{name} 그간 잘 지내셨어요?\n안부 전해 드려요.\n조만간 찾아뵐게요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7960,7 +7960,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 건강하신지\n안부 여쭙니다.",
+   "text": "{name} 건강하신지\n안부 여쭙니다.\n늘 평안하시길 바랍니다.",
    "imageSub": [
     "tea",
     "flower"
@@ -7972,7 +7972,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 감사한 마음\n잊지 않고 있어요.",
+   "text": "{name} 늘 감사한 마음\n잊지 않고 있어요.\n건강하게 지내세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -7984,7 +7984,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 조만간 식사\n한번 모실게요.",
+   "text": "{name} 조만간 식사\n한번 모실게요.\n그간 잘 지내셨지요?",
    "imageSub": [
     "tea",
     "flower"
@@ -7996,7 +7996,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 평안하시길\n바랍니다.",
+   "text": "{name} 평안하시길 바랍니다.\n오랜만에 안부 여쭙고\n조만간 찾아뵙겠습니다.",
    "imageSub": [
     "tea",
     "flower"
@@ -8068,7 +8068,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘 지내요?\n보고 싶어요.",
+   "text": "{name} 잘 지내요?\n보고 싶어요.\n밥 한번 먹어요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8080,7 +8080,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 잘 지내?\n생각나서.",
+   "text": "{name} 잘 지내?\n생각나서.\n커피 한잔하자.",
    "imageSub": [
     "tea",
     "flower"
@@ -8092,7 +8092,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 점심 한번\n같이 해요.",
+   "text": "{name} 점심 한번\n같이 해요.\n그때 얘기 나눠요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8104,7 +8104,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 그때가\n그립네요.",
+   "text": "{name} 그때가\n그립네요.\n잘 지내죠?",
    "imageSub": [
     "tea",
     "flower"
@@ -8116,7 +8116,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 새 회사는\n어때?",
+   "text": "{name} 새 회사는\n어때?\n한번 얼굴 보자.",
    "imageSub": [
     "tea",
     "flower"
@@ -8128,7 +8128,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 조만간\n꼭 봐요.",
+   "text": "{name} 조만간\n꼭 봐요.\n잘 지내고 있죠?",
    "imageSub": [
     "tea",
     "flower"
@@ -8220,7 +8220,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 그간 잘 지내셨어요?\n안부 전해요.",
+   "text": "{name} 그간 잘 지내셨어요?\n오랜만에 안부 전해요.\n늘 건강하세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8232,7 +8232,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 늘 건승하시길\n바랍니다.",
+   "text": "{name} 늘 건승하시길\n바랍니다. 조만간\n인사드리겠습니다.",
    "imageSub": [
     "tea",
     "flower"
@@ -8244,7 +8244,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 그간 평안하셨는지\n안부 여쭙니다.",
+   "text": "{name} 그간 평안하셨는지\n안부 여쭙니다.\n늘 건강하시길 바랍니다.",
    "imageSub": [
     "tea",
     "flower"
@@ -8256,7 +8256,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 조만간 인사\n드리러 갈게요.",
+   "text": "{name} 조만간 인사\n드리러 갈게요.\n그간 잘 지내셨지요?",
    "imageSub": [
     "tea",
     "flower"
@@ -8268,7 +8268,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 늘 감사한\n마음이에요.",
+   "text": "{name} 늘 감사한 마음이에요.\n잘 지내시는지 궁금해\n연락드려요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8340,7 +8340,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 요즘 어떻게 지내세요?\n조만간 얼굴 봐요.",
+   "text": "{name} 요즘 어떻게 지내세요?\n조만간 얼굴 봐요.\n차 한잔해요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8352,7 +8352,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 잘 지내시죠?\n문득 생각났어요.",
+   "text": "{name} 잘 지내시죠?\n문득 생각났어요.\n조만간 연락드릴게요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8364,7 +8364,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 다음 모임에서\n꼭 봬요.",
+   "text": "{name} 다음 모임에서\n꼭 봬요.\n그동안 보고 싶었어요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8376,7 +8376,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 아이들은\n잘 크죠?",
+   "text": "{name} 아이들은 잘 크죠?\n오랜만에 안부 전해요.\n조만간 봬요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8388,7 +8388,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 날이 추워요.\n감기 조심하세요.",
+   "text": "{name} 날이 추워요.\n감기 조심하시고\n따뜻하게 지내세요.",
    "imageSub": [
     "tea",
     "flower"
@@ -8400,7 +8400,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 차 한잔\n같이 해요.",
+   "text": "{name} 차 한잔\n같이 해요.\n그동안 이야기 나눠요.",
    "imageSub": [
     "tea",
     "flower"
