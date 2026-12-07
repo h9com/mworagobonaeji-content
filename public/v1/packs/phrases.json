@@ -3894,7 +3894,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n곧 내려갈게요.",
+   "text": "{name} 추석 잘 보내세요.\n곧 내려갈게요.\n음식은 같이 해요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -3936,7 +3936,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내세요.\n늘 고맙고 사랑해요.",
+   "text": "{name} 풍성한 한가위 보내세요.\n늘 고맙고 사랑해요.\n오래오래 건강하세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -3950,7 +3950,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 추석 잘 보내.\n곧 갈게, 무리하지 말고.",
+   "text": "{name} 추석 잘 보내.\n곧 갈게, 무리하지 말고.\n음식은 가서 같이 하자.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4004,7 +4004,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 보름달처럼\n늘 환하게 웃으세요.",
+   "text": "{name} 보름달처럼\n늘 환하게 웃으세요.\n이번 추석에 뵈어요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4018,7 +4018,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n찾아뵙고 인사드리겠습니다.",
+   "text": "{name} 추석 잘 보내세요.\n찾아뵙고 인사드리겠습니다.\n늘 건강하세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4032,7 +4032,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내시고\n늘 건강하세요.",
+   "text": "{name} 풍성한 한가위 보내시고\n늘 건강하세요.\n연휴에 찾아뵐게요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4114,7 +4114,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n곧 찾아뵐게요.",
+   "text": "{name} 추석 잘 보내세요.\n곧 찾아뵐게요.\n오시는 길 조심하세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4128,7 +4128,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n가서 인사드릴게요.",
+   "text": "{name} 추석 잘 보내세요.\n가서 인사드릴게요.\n음식은 같이 해요, 어머님.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4170,7 +4170,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.",
+   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.\n오래오래 건강하세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4238,7 +4238,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내요.\n이번엔 다 같이 모여요.",
+   "text": "{name} 추석 잘 보내요.\n이번엔 다 같이 모여서\n밤새 이야기해요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4252,7 +4252,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 오가는 길 조심하고\n풍성한 한가위 보내요.",
+   "text": "{name} 오가는 길 조심하고\n풍성한 한가위 보내요.\n부모님 댁에서 봐요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4294,7 +4294,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 추석 잘 보내.\n이번엔 다 같이 모이자.",
+   "text": "{name} 추석 잘 보내.\n이번엔 다 같이 모이자.\n음식은 나눠서 하자.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4348,7 +4348,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한\n한가위 보내요.",
+   "text": "{name} 풍성한 한가위 보내요.\n보름달 보면서\n소원 하나 꼭 빌어요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4480,7 +4480,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내십시오.\n늘 감사드립니다.",
+   "text": "{name} 풍성한 한가위 보내십시오.\n늘 감사드립니다.\n연휴 편히 쉬십시오.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4536,7 +4536,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n연휴 동안 푹 쉬세요.",
+   "text": "{name} 추석 잘 보내세요.\n연휴 동안 가족분들과\n푹 쉬시길 바랍니다.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4550,7 +4550,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.",
+   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.\n연휴 잘 쉬고 오세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4720,7 +4720,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 가족과 함께 넉넉하고 편안한 추석 되십시오.",
+   "text": "{name} 가족과 함께\n넉넉하고 편안한\n한가위 되시길 바랍니다.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4762,7 +4762,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.",
+   "text": "{name} 풍성한 한가위 보내세요.\n늘 감사드려요.\n연휴 뒤에 연락드릴게요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4852,7 +4852,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n즐거운 추석 보내세요.",
+   "text": "{name} 즐거운 추석 보내세요.\n연휴 동안 푹 쉬시고\n건강하게 뵐게요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4866,7 +4866,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 풍성하고 즐거운 한가위 보내세요.",
+   "text": "{name} 풍성하고 즐거운\n한가위 보내세요.\n연휴 뒤에 반갑게 봬요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4894,7 +4894,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 가족과 함께 웃음 가득한 추석 보내세요.",
+   "text": "{name} 가족과 함께\n웃음 가득한 추석 보내세요.\n귀성길 조심하세요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -4908,7 +4908,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 귀성길 조심하시고\n편안한 연휴 보내세요.",
+   "text": "{name} 귀성길 조심하시고\n편안한 연휴 보내세요.\n추석 지나 모임에서 봬요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -14886,7 +14886,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올해도 건강하게\n함께해 주셔서 감사해요.",
+   "text": "{name} 올해도 건강하게\n함께해 주셔서 감사해요.\n새해에도 오래 곁에 계세요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -14899,7 +14899,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 추운 날씨에\n감기 조심하세요.",
+   "text": "{name} 추운 날씨에\n감기 조심하세요.\n연말에 따뜻하게 찾아뵐게요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -14912,7 +14912,7 @@
    "relation": "parents",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 올해도 고마웠어.\n연말 따뜻하게 보내.",
+   "text": "{name} 올해도 고마웠어.\n연말 따뜻하게 보내.\n새해에도 건강하자.",
    "imageSub": [
     "year_end",
     "snow",
@@ -14973,7 +14973,7 @@
    "relation": "parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n건강하세요.",
+   "text": "{name} 새해에도 건강하세요.\n올해 못다 한 효도\n내년에 더 할게요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15007,7 +15007,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올 한 해\n감사했습니다.",
+   "text": "{name} 올 한 해 감사했습니다.\n늘 챙겨 주신 덕분에\n잘 지낼 수 있었어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15020,7 +15020,7 @@
    "relation": "wife_parents",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 연말\n보내십시오.",
+   "text": "{name} 따뜻한 연말 보내십시오.\n올 한 해도 베풀어 주신\n사랑에 감사드립니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15065,7 +15065,7 @@
    "relation": "wife_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n건강하세요.",
+   "text": "{name} 새해에도 건강하세요.\n새해 첫 주에\n아이들이랑 찾아뵐게요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15091,7 +15091,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올 한 해\n감사했어요.",
+   "text": "{name} 올 한 해 감사했어요.\n어머님 덕분에\n든든하게 보냈어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15104,7 +15104,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 연말\n보내세요.",
+   "text": "{name} 따뜻한 연말 보내세요.\n추운 날 외출하실 땐\n꼭 따뜻하게 입으세요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15141,7 +15141,7 @@
    "relation": "husband_parents",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n자주 찾아뵐게요.",
+   "text": "{name} 새해에도 자주 찾아뵐게요.\n올 한 해 저희 챙겨 주셔서\n정말 감사했어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15180,7 +15180,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 올해도\n고생 많았다.",
+   "text": "{name} 올해도\n고생 많았다.\n내년엔 덜 바쁘자.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15193,7 +15193,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 연말에\n한잔하자.",
+   "text": "{name} 연말에\n한잔하자.\n얼굴 좀 보자.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15206,7 +15206,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 남은 며칠\n잘 마무리해.",
+   "text": "{name} 남은 며칠\n잘 마무리해.\n고생 많았다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15251,7 +15251,7 @@
    "relation": "friend",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 새해 복\n많이 받아.",
+   "text": "{name} 새해 복\n많이 받아.\n올해도 고마웠다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15324,7 +15324,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 한 해 동안\n감사했어요.",
+   "text": "{name} 한 해 동안 감사했어요.\n덕분에 많이 배웠어요.\n새해에도 잘 부탁드려요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15337,7 +15337,7 @@
    "relation": "boss",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 연말\n보내십시오.",
+   "text": "{name} 따뜻한 연말 보내십시오.\n한 해 동안 이끌어 주셔서\n감사드립니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15390,7 +15390,7 @@
    "relation": "boss",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n잘 부탁드려요.",
+   "text": "{name} 새해에도 잘 부탁드려요.\n연말 잘 마무리하시고\n푹 쉬세요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15429,7 +15429,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올해도\n고생 많았어요.",
+   "text": "{name} 올해도\n고생 많았어요.\n내년에도 같이 해요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15442,7 +15442,7 @@
    "relation": "coworker",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 한 해 동안\n고마웠어.",
+   "text": "{name} 한 해 동안\n고마웠어.\n연말 잘 쉬어.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15455,7 +15455,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 연말엔\n푹 쉬어요.",
+   "text": "{name} 연말엔\n푹 쉬어요.\n정말 고마웠어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15500,7 +15500,7 @@
    "relation": "coworker",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n같이 힘내요.",
+   "text": "{name} 새해에도\n같이 힘내요.\n올해 고생 많았어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15539,7 +15539,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 한 해 동안\n감사했습니다.",
+   "text": "{name} 한 해 동안 감사했습니다.\n보내 주신 신뢰 덕분에\n잘 마무리합니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15552,7 +15552,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 송구영신,\n새해에도 잘 부탁드립니다.",
+   "text": "{name} 송구영신,\n한 해 동안 감사했습니다.\n새해에도 잘 부탁드립니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15565,7 +15565,7 @@
    "relation": "client",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올 한 해\n감사했어요.",
+   "text": "{name} 올 한 해 감사했어요.\n따뜻한 연말 보내시고\n새해에도 잘 부탁드려요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15618,7 +15618,7 @@
    "relation": "client",
    "tone": "formal",
    "length": "short",
-   "text": "{name} 따뜻한 연말\n보내십시오.",
+   "text": "{name} 따뜻한 연말 보내십시오.\n새해에도 좋은 일로\n자주 뵙기를 바랍니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15652,7 +15652,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 한 해 동안\n감사했어요.",
+   "text": "{name} 한 해 동안 감사했어요.\n덕분에 아이가\n즐겁게 한 해를 보냈어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15689,7 +15689,7 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 선생님,\n따뜻한 연말 보내세요.",
+   "text": "{name} 따뜻한 연말 보내세요.\n한 해 동안 아이를\n살펴 주셔서 감사해요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15736,7 +15736,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올 한 해\n함께해서 즐거웠어요.",
+   "text": "{name} 올 한 해\n함께해서 즐거웠어요.\n새해에도 자주 봬요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15749,7 +15749,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 따뜻한 연말\n보내세요.",
+   "text": "{name} 따뜻한 연말 보내세요.\n올 한 해 모임에서\n즐거웠어요, 고마워요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15786,7 +15786,7 @@
    "relation": "acquaintance",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해에도\n자주 봬요.",
+   "text": "{name} 새해에도 자주 봬요.\n올 한 해 챙겨 주셔서\n정말 고마웠어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15799,7 +15799,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 올 한 해\n고생 많았어요.",
+   "text": "{name} 올 한 해 고생 많았어요.\n연말엔 푹 쉬고\n새해에 반갑게 봐요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15812,7 +15812,7 @@
    "relation": "siblings",
    "tone": "casual",
    "length": "short",
-   "text": "{name} 올해도 고마웠어.\n연말 잘 보내.",
+   "text": "{name} 올해도 고마웠어.\n연말 잘 보내.\n새해엔 자주 보자.",
    "imageSub": [
     "year_end",
     "snow",
@@ -15849,7 +15849,7 @@
    "relation": "siblings",
    "tone": "polite",
    "length": "short",
-   "text": "{name} 새해엔\n자주 봐요.",
+   "text": "{name} 새해엔 자주 봐요.\n올해 바빠서 못 본 만큼\n밥도 자주 먹어요.",
    "imageSub": [
     "year_end",
     "snow",
