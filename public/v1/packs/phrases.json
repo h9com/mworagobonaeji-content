@@ -10579,6 +10579,150 @@
    ]
   },
   {
+   "id": "ph_wedding_friend_04",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 결혼\n축하한다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_05",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 행복하게\n잘 살아라.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_06",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 드디어\n국수 먹는다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_07",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 딸 결혼\n축하한다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_08",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 아들 장가\n축하해.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_09",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 둘이\n잘 어울린다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_friend_10",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 결혼 진짜 축하한다.\n청첩장 받고 한참 웃었다. 네가 이렇게 다정한 얼굴로 사진을 찍을 줄은 몰랐다. 좋은 사람 만나서 내가 다 든든하다. 식장에서 제일 크게 박수 쳐 줄게."
+  },
+  {
+   "id": "ph_wedding_friend_11",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 딸 시집보낸다며.\n엊그제 유치원 다니던 애가 벌써 결혼이라니 믿기지가 않는다. 서운하기도 하겠지만 그만큼 잘 키웠다는 거다. 정말 축하한다. 식장에서 울지 마라."
+  },
+  {
+   "id": "ph_wedding_friend_12",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 아들 장가가는 거 축하한다.\n너 닮아서 듬직하더니 좋은 짝 만났네. 그동안 애 키우느라 정말 고생 많았다. 이제 며느리까지 생겼으니 더 바빠지겠다. 식장에서 보자."
+  },
+  {
+   "id": "ph_wedding_friend_13",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 결혼식 못 가서 정말 미안하다.\n하필 그날 출장이 잡혀서 마음이 계속 쓰인다. 사진으로 봤는데 둘이 너무 잘 어울리더라. 돌아가면 신혼집 집들이 꼭 불러라. 선물 들고 갈게."
+  },
+  {
+   "id": "ph_wedding_friend_14",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 드디어 간다니 내가 다 설렌다.\n우리 중에 제일 늦게 가는 거 아니냐고 놀렸는데, 오래 기다린 만큼 진짜 좋은 사람 만났네. 행복하게 살아라. 결혼식 사회는 내가 볼까?"
+  },
+  {
+   "id": "ph_wedding_friend_15",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 청첩장 받았다. 진짜 축하한다.\n둘이 처음 만났다는 얘기 들은 게 엊그제 같은데 벌써 결혼이라니. 서로 아껴 주면서 예쁘게 살아라. 신혼여행 다녀오면 밥 한번 먹자."
+  },
+  {
+   "id": "ph_wedding_friend_16",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 결혼 진심으로 축하한다.\n우리 스무 살 때 서로 결혼식 사회 봐 주자고 했던 거 기억나냐? 그때는 농담이었는데 이렇게 진짜 그날이 오니까 기분이 묘하다. 너 혼자 사는 게 편하다고 큰소리치더니 결국 이렇게 좋은 사람을 만났네.\n살다 보면 다투는 날도 있고 서운한 날도 있겠지만, 그래도 오늘 같은 마음 잊지 말고 서로 편이 되어 줘라. 너는 누구보다 좋은 남편이 될 거다. 내가 보증한다. 식장에서 제일 큰 박수 칠게. 행복하게 잘 살아라."
+  },
+  {
+   "id": "ph_wedding_friend_17",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 딸 결혼 진짜 축하한다.\n돌잔치 때 네가 애 안고 어쩔 줄 몰라 하던 모습이 아직도 눈에 선한데, 그 아이가 벌써 신부가 된다니 세월 참 빠르다. 사춘기 때 말 안 듣는다고 속상해하던 것도 엊그제 같은데 이렇게 예쁘게 커서 좋은 사람을 만났네.\n보내는 마음이 많이 허전하겠지만, 그만큼 네가 잘 키웠다는 거다. 정말 고생 많았다. 식장에서 너무 울지 말고 웃으면서 보내 줘라. 끝나고 우리끼리 따로 한잔하자. 오늘은 내가 산다."
+  },
+  {
+   "id": "ph_wedding_friend_18",
+   "occasion": "wedding",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 아들 장가가는 거 진심으로 축하한다.\n애가 중학생 때 너랑 둘이 맨날 싸운다고 하소연하던 게 엊그제 같은데, 이렇게 반듯하게 커서 좋은 짝을 만났네. 지난번에 인사하러 왔을 때 보니까 예의도 바르고 듬직하더라. 다 네가 잘 키운 덕이다.\n이제 며느리 생기면 또 다른 재미가 있을 거다. 서운한 마음은 잠깐이고, 식구가 늘어나는 기쁨이 훨씬 클 거야. 그동안 애 키우느라 정말 고생 많았다. 식장에서 보자."
+  },
+  {
    "id": "ph_wedding_siblings_01",
    "occasion": "wedding",
    "relation": "siblings",
@@ -10613,6 +10757,130 @@
     "wedding",
     "flower"
    ]
+  },
+  {
+   "id": "ph_wedding_siblings_04",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 결혼\n진심으로 축하해요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_siblings_05",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 결혼 축하해.\n행복하게 살아.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_siblings_06",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 조카 결혼\n정말 축하해요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_siblings_07",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 두 사람\n오래오래 행복해요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_siblings_08",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 우리 막내가\n장가를 가네.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_siblings_09",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼 진심으로 축하해요.\n늘 동생으로만 보였는데 이렇게 좋은 사람을 데려오니 기분이 묘해요. 서로 아껴 주면서 예쁘게 살아요. 엄마 아빠도 정말 기뻐하세요."
+  },
+  {
+   "id": "ph_wedding_siblings_10",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 조카 결혼 정말 축하해요.\n갓난아기 때 안아 보던 게 엊그제 같은데 벌써 이렇게 컸네요. 그동안 키우느라 정말 고생 많았어요. 식장에서 제일 앞에서 축하해 줄게요."
+  },
+  {
+   "id": "ph_wedding_siblings_11",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 결혼 축하해.\n어릴 때 맨날 나랑 싸우던 네가 결혼을 한다니 아직도 실감이 안 난다. 좋은 사람 만나서 다행이야. 행복하게 잘 살아. 언니가 늘 응원할게."
+  },
+  {
+   "id": "ph_wedding_siblings_12",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼식 준비하느라 고생 많았죠?\n이것저것 신경 쓸 게 많아서 많이 지쳤을 거예요. 그래도 식 당일만큼은 아무 걱정 말고 즐겨요. 필요한 거 있으면 말해요. 바로 챙길게요."
+  },
+  {
+   "id": "ph_wedding_siblings_13",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 형, 조카 결혼 축하해.\n형 닮아서 착하고 성실하더니 좋은 사람 만났더라. 형수님도 그동안 고생 많으셨어. 식장에서 형 울면 내가 사진 찍어 둘 거야."
+  },
+  {
+   "id": "ph_wedding_siblings_14",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 결혼 진심으로 축하해요.\n어릴 때 내 뒤만 졸졸 따라다니던 동생이 어느새 이렇게 커서 한 가정을 꾸린다니 아직도 실감이 나지 않아요. 상견례 날 처음 인사하던 모습을 보면서 정말 좋은 사람을 만났다는 생각에 마음이 놓였어요.\n결혼하고 나면 서로 맞춰 가야 할 것들이 생각보다 많을 거예요. 그래도 지금처럼 서로 아끼는 마음만 잊지 않으면 다 괜찮아요. 힘든 일 있으면 언제든 와요. 언니가 늘 편이 되어 줄게요. 행복하게 잘 살아요."
+  },
+  {
+   "id": "ph_wedding_siblings_15",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 조카 결혼 진심으로 축하해요.\n태어나던 날 병원에 달려가서 처음 안아 보던 순간이 아직도 생생한데, 그 아이가 벌써 신랑이 된다니 세월이 참 빠르네요. 어릴 때 우리 집에 와서 하루 종일 놀던 모습이 자꾸 떠올라요.\n그동안 아이 키우면서 마음고생도 많았을 텐데 이렇게 반듯하게 키워 낸 거 정말 대단해요. 이제 며느리까지 생겼으니 집안이 더 북적이겠네요. 식장에서 제일 크게 박수 칠게요. 정말 수고 많았어요."
+  },
+  {
+   "id": "ph_wedding_siblings_16",
+   "occasion": "wedding",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 우리 막내 결혼 진짜 축하한다.\n엄마 아빠 늦둥이로 태어나서 집안 사랑을 독차지하던 네가 이제 한 가정의 가장이 된다니 형으로서 기분이 묘하다. 너 어릴 때 자전거 가르쳐 준다고 하루 종일 뒤에서 잡아 주던 게 엊그제 같은데.\n살다 보면 생각처럼 안 되는 날도 있을 거야. 그럴 때 혼자 끙끙대지 말고 형한테 연락해. 술 한잔 사 줄게. 제수씨 많이 아껴 주고, 부모님께도 자주 얼굴 보여 드려라. 행복하게 잘 살아라."
   },
   {
    "id": "ph_wedding_boss_01",
@@ -10675,6 +10943,122 @@
    ]
   },
   {
+   "id": "ph_wedding_boss_06",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 자녀분 결혼을\n축하드립니다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_07",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 댁의 경사를\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_08",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 두 사람 앞날에\n행복을 빕니다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_09",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 따님 결혼\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_10",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 아드님 결혼\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_boss_11",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 자녀분의 결혼을 진심으로 축하드립니다.\n그동안 자녀분 키우시느라 애쓰신 보람이 크실 것 같습니다. 새로 꾸리는 가정에 늘 웃음과 행복이 가득하길 바랍니다. 식장에서 직접 축하드리겠습니다."
+  },
+  {
+   "id": "ph_wedding_boss_12",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 따님 결혼 진심으로 축하드려요.\n평소에 따님 이야기 하실 때마다 표정이 밝아지셔서 얼마나 아끼시는지 다 느껴졌어요. 보내시는 마음이 서운하시겠지만 좋은 짝 만난 것 축하드려요."
+  },
+  {
+   "id": "ph_wedding_boss_13",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 아드님의 결혼을 진심으로 축하드립니다.\n늘 회사 일에 바쁘신 와중에도 가정을 잘 챙기셨던 모습이 이런 결실로 이어진 것 같습니다. 새 가정에 행복이 가득하길 바랍니다."
+  },
+  {
+   "id": "ph_wedding_boss_14",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 직접 찾아뵙고 축하드려야 하는데 부득이하게 참석하지 못해 죄송합니다.\n자녀분의 결혼을 진심으로 축하드립니다. 두 사람 앞날에 늘 행복이 함께하길 바랍니다."
+  },
+  {
+   "id": "ph_wedding_boss_15",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 자녀분 결혼 정말 축하드려요.\n식장에서 뵈니 정말 행복해 보이셔서 저까지 기분이 좋았어요. 그동안 준비하시느라 고생 많으셨어요. 이제 조금 쉬세요."
+  },
+  {
+   "id": "ph_wedding_boss_16",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 자녀분의 결혼을 진심으로 축하드립니다.\n평소 회의 중에도 가끔 자녀분 이야기를 하실 때면 얼굴이 환해지시던 모습이 떠오릅니다. 그만큼 정성 들여 키우신 자녀분이 좋은 짝을 만나 새 가정을 꾸린다니 저희도 진심으로 기쁩니다.\n보내시는 마음 한편에는 서운함도 크실 것 같습니다. 그래도 새 가족을 맞이하는 기쁨이 그보다 더 크시리라 믿습니다. 두 사람 앞날에 늘 웃음과 행복이 가득하길 바라며, 댁내 두루 평안하시길 기원합니다."
+  },
+  {
+   "id": "ph_wedding_boss_17",
+   "occasion": "wedding",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 따님 결혼 진심으로 축하드려요.\n예식장에서 따님 손을 잡고 들어가시는 모습을 보는데 저도 모르게 눈시울이 뜨거워졌어요. 평소 회사에서는 늘 단단하고 흔들림 없으신 모습만 뵈었는데, 그날만큼은 한없이 다정한 아버지셨어요.\n그동안 따님 키우시느라 정말 애 많이 쓰셨어요. 보내시는 마음이 많이 허전하시겠지만, 좋은 사위 얻으셨으니 이제 든든한 아들이 하나 더 생기신 거예요. 두 사람 늘 행복하길 진심으로 바랄게요."
+  },
+  {
    "id": "ph_wedding_coworker_01",
    "occasion": "wedding",
    "relation": "coworker",
@@ -10723,6 +11107,130 @@
    ]
   },
   {
+   "id": "ph_wedding_coworker_05",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 결혼\n축하해요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_coworker_06",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 행복하게\n잘 살아요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_coworker_07",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 결혼\n축하해.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_coworker_08",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 둘이 정말\n잘 어울려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_coworker_09",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 신혼여행\n잘 다녀와요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_coworker_10",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼 진심으로 축하해요.\n청첩장 돌리는 날 수줍게 웃던 모습이 아직도 생각나요. 두 사람 정말 잘 어울려요. 서로 아껴 주면서 예쁘게 살아요. 식장에서 봬요."
+  },
+  {
+   "id": "ph_wedding_coworker_11",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼식 정말 예뻤어요.\n둘이 서로 바라보는 눈빛만 봐도 얼마나 아끼는지 다 느껴졌어요. 신혼여행은 일 생각 하나도 하지 말고 마음껏 즐기고 와요. 업무는 제가 잘 챙길게요."
+  },
+  {
+   "id": "ph_wedding_coworker_12",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 결혼 축하해.\n평소에 그렇게 연애 얘기 안 하더니 갑자기 청첩장 내밀어서 깜짝 놀랐잖아. 정말 잘됐다. 행복하게 잘 살아. 신혼여행 사진 꼭 보여 줘."
+  },
+  {
+   "id": "ph_wedding_coworker_13",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼식에 못 가서 정말 미안해요.\n집안일이 겹쳐서 어쩔 수 없었어요. 사진으로 봤는데 너무 예쁘더라고요. 돌아오면 팀 사람들이랑 같이 축하 자리 만들어요."
+  },
+  {
+   "id": "ph_wedding_coworker_14",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼 준비하느라 많이 바빴죠?\n회사 일까지 챙기면서 준비하는 게 쉽지 않았을 텐데 티 하나 안 내서 대단하다고 생각했어요. 이제 마음 편하게 결혼식 즐겨요. 진심으로 축하해요."
+  },
+  {
+   "id": "ph_wedding_coworker_15",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 결혼 진심으로 축하해요.\n처음 입사해서 긴장한 얼굴로 인사하던 게 엊그제 같은데 어느새 이렇게 한 가정을 꾸린다니 시간이 참 빠르네요. 그동안 옆에서 같이 일하면서 얼마나 성실하고 따뜻한 사람인지 지켜봐 왔어요.\n그래서 좋은 사람을 만났다는 이야기를 들었을 때 정말 내 일처럼 기뻤어요. 살다 보면 바쁜 날도 있고 힘든 날도 있겠지만, 지금처럼 서로 아끼는 마음 잊지 말아요. 신혼여행 마음껏 즐기고 오세요. 업무는 걱정 마요."
+  },
+  {
+   "id": "ph_wedding_coworker_16",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 결혼 진짜 축하해.\n입사 동기로 만나서 벌써 십 년이 넘었네. 같이 야근하면서 컵라면 먹던 날, 회의 끝나고 옥상에서 투덜대던 날이 엊그제 같은데, 그런 네가 결혼한다니 기분이 묘하다.\n그동안 회사에서 힘들 때마다 옆에서 버텨 줘서 정말 고마웠어. 이제는 네 옆에 더 든든한 사람이 생겼으니 마음이 놓인다. 결혼하고도 우리 점심 메이트 계속하는 거다. 행복하게 잘 살아. 진심으로 축하해."
+  },
+  {
+   "id": "ph_wedding_coworker_17",
+   "occasion": "wedding",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 결혼 진심으로 축하해요.\n늦게 만난 인연이라 더 소중하다고 이야기하던 모습이 기억에 남아요. 서두르지 않고 오래 기다린 만큼 정말 잘 맞는 사람을 만난 것 같아요. 식장에서 두 사람이 서로 바라보며 웃는 모습을 보니 저까지 마음이 따뜻해졌어요.\n앞으로 함께 살아가면서 맞춰 가야 할 것도 많겠지만, 지금처럼 서로를 먼저 생각하는 마음이면 충분할 거예요. 신혼여행 다녀오면 팀 사람들이랑 축하 자리 마련할게요. 두 사람 늘 행복하길 바라요."
+  },
+  {
    "id": "ph_wedding_client_01",
    "occasion": "wedding",
    "relation": "client",
@@ -10745,6 +11253,102 @@
     "wedding",
     "flower"
    ]
+  },
+  {
+   "id": "ph_wedding_client_03",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 자녀분 결혼을\n축하드립니다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_client_04",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 댁내 경사를\n축하드립니다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_client_05",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 결혼\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_client_06",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "short",
+   "text": "{name} 두 분 앞날에\n행복을 빕니다.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_client_07",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 자녀분의 결혼을 진심으로 축하드립니다.\n댁내에 큰 경사가 있다는 소식을 듣고 저희도 진심으로 기뻤습니다. 새로 시작하는 가정에 늘 행복과 웃음이 가득하길 바랍니다."
+  },
+  {
+   "id": "ph_wedding_client_08",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 결혼을 진심으로 축하드립니다.\n함께 일하면서 늘 배려해 주셔서 감사했는데, 이렇게 기쁜 소식을 들으니 저희 일처럼 반갑습니다. 두 분 앞날에 행복이 가득하길 바랍니다."
+  },
+  {
+   "id": "ph_wedding_client_09",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 자녀분 결혼 정말 축하드려요.\n식장에서 뵈니 너무 행복해 보이셔서 저도 기분이 좋았어요. 그동안 준비하시느라 고생 많으셨어요. 댁내 늘 평안하시길 바랄게요."
+  },
+  {
+   "id": "ph_wedding_client_10",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 부득이한 일정으로 참석하지 못해 송구합니다.\n자녀분의 결혼을 진심으로 축하드립니다. 직접 축하드리지 못한 아쉬움을 이렇게 글로 대신합니다. 두 사람 앞날에 행복이 가득하길 기원합니다."
+  },
+  {
+   "id": "ph_wedding_client_11",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 자녀분의 결혼을 진심으로 축하드립니다.\n오랜 시간 함께 일하면서 늘 저희를 믿어 주시고 어려울 때마다 먼저 손을 내밀어 주셨던 분이시기에, 댁에 큰 경사가 있다는 소식이 저희에게도 남다르게 기쁩니다.\n그동안 자녀분 키우시며 쏟으신 정성이 이렇게 좋은 인연으로 이어진 것 같습니다. 보내시는 마음에 서운함도 있으시겠지만, 새 가족을 맞이하는 기쁨이 더 크시리라 믿습니다. 두 사람의 새 출발을 진심으로 축하드리며, 댁내 두루 평안하시길 바랍니다."
+  },
+  {
+   "id": "ph_wedding_client_12",
+   "occasion": "wedding",
+   "relation": "client",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 결혼을 진심으로 축하드립니다.\n함께 프로젝트를 진행하는 동안 늘 꼼꼼하고 따뜻하게 챙겨 주셔서 저희가 많이 의지했습니다. 바쁜 일정 속에서도 결혼 준비까지 해내셨다니 정말 대단하다는 생각이 듭니다.\n앞으로 새로 꾸리시는 가정에 늘 웃음이 끊이지 않기를 바랍니다. 일과 가정 모두 지금처럼 균형 있게 잘 해 나가시리라 믿습니다. 신혼여행 편안히 다녀오시고, 돌아오시면 축하의 의미로 식사 한번 대접하겠습니다."
   },
   {
    "id": "ph_wedding_acquaintance_01",
@@ -10781,6 +11385,122 @@
     "wedding",
     "flower"
    ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_04",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 자녀분 결혼\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_05",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 결혼\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_06",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 댁에 큰 경사\n축하드려요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_07",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 두 사람\n행복하길 바라요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_08",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 식장에서\n축하드릴게요.",
+   "imageSub": [
+    "wedding",
+    "flower"
+   ]
+  },
+  {
+   "id": "ph_wedding_acquaintance_09",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 따님 결혼 진심으로 축하드려요.\n학부모 모임에서 처음 만났을 때 아이들이 초등학생이었는데 벌써 결혼이라니 믿기지가 않아요. 그동안 키우시느라 정말 고생 많으셨어요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_10",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 아드님 결혼 축하드려요.\n어릴 때부터 인사성 바르고 착하더니 좋은 짝을 만났네요. 식장에서 뵈니 정말 듬직하더라고요. 이제 며느리 생기셔서 더 행복하시겠어요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_11",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼 진심으로 축하드려요.\n모임에서 늘 밝은 얼굴로 다른 사람들 챙겨 주셔서 고마웠는데, 이렇게 좋은 소식을 들으니 저도 정말 기뻐요. 두 분 오래오래 행복하세요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_12",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 결혼식에 참석하지 못해 정말 죄송해요.\n집안일이 겹쳐서 어쩔 수 없었어요. 사진으로 봤는데 정말 아름다웠어요. 다음 모임에서 직접 축하드릴게요. 진심으로 축하드려요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_13",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 자녀분 결혼 준비하시느라 많이 바쁘셨죠?\n이것저것 챙기실 게 많아서 많이 지치셨을 텐데 식장에서 보니 정말 환하게 웃고 계셔서 저도 기뻤어요. 이제 조금 쉬세요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_14",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 따님 결혼 진심으로 축하드려요.\n아이들 어린이집 다니던 시절에 같이 손잡고 등원하던 모습이 엊그제 같은데, 그 꼬마 아가씨가 이렇게 고운 신부가 되다니 정말 믿기지 않아요. 식장에서 따님 모습 보는데 저까지 눈물이 날 뻔했어요.\n그동안 일하시면서 아이 키우느라 얼마나 애쓰셨는지 옆에서 다 봐 왔어요. 그 정성이 이렇게 좋은 결실로 이어진 것 같아요. 보내시는 마음이 허전하시겠지만 좋은 사위 얻으셨으니 든든하시겠어요. 다시 한번 진심으로 축하드려요."
+  },
+  {
+   "id": "ph_wedding_acquaintance_15",
+   "occasion": "wedding",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 아드님 결혼 진심으로 축하드려요.\n동네에서 오며 가며 인사하던 아이가 어느새 이렇게 늠름한 신랑이 되었네요. 늘 예의 바르고 다정해서 참 잘 키우셨다고 생각했는데, 역시 좋은 짝을 만났어요.\n아들 장가보내는 마음이 시원섭섭하다고들 하잖아요. 그래도 이제 딸 같은 며느리가 생기셨으니 집안이 더 화목해질 거예요. 그동안 준비하시느라 정말 고생 많으셨어요. 두 사람 앞날에 행복이 가득하길 바랄게요."
   },
   {
    "id": "ph_year_end_parents_01",
