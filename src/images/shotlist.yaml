@@ -76,7 +76,7 @@ shots:
   sub:
   - seollal
   use: 설날 · 눈 온 마루
-  prompt: a brass yugi bowl of tangerines on a dark polished hanok maru floor, fresh snow in the small courtyard beyond the open door, soft winter morning light. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, latticed paper window light, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a brass yugi bowl of tangerines on a dark polished hanok maru floor, fresh snow in the small courtyard beyond the open door, soft winter morning light. Korean traditional still life, photorealistic, warm hanji paper and dark polished wood, soft diffused daylight, muted ivory and deep brown tones with one accent color, quiet and elegant, high-end editorial quality, refined color grading. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. Camera at a low angle looking slightly down at the floor; the top 32% shows only a plain softly lit ivory hanji wall or pale snowy sky, with no rafters, beams, eaves or window lattice in it. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
   holiday: seol
 - file: seol-flower-plum-01
   group: 1
@@ -395,7 +395,7 @@ shots:
   - morning
   - spring
   use: 꽃 피는 봄날처럼 / 활짝 웃는 하루 보내세요 · 흰 종이 (가까이) · 역광 · 가까이(클로즈업)
-  prompt: a few forsythia branches in a glass jar, on plain white paper against a white wall. bright backlight from a window behind the subject, glowing translucent highlights, airy. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a few forsythia branches in a glass jar, on plain white paper against a white wall. bright backlight from a window behind the subject, glowing translucent highlights, airy. close-up shot with a 100mm lens, shallow depth of field, background softly blurred, the subject fills about half of the frame. photorealistic, realistic proportions, physically based materials, natural surface detail, muted natural colors. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. The glass jar and all branches stay entirely inside the upper 60% of the frame; nothing, not even the base of the jar, reaches into the bottom 32%, which is only plain white surface. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-summer-watermelon-01
   group: 2
   status: 만들기
@@ -503,7 +503,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: two mandarin oranges with one green leaf. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: two mandarin oranges with one green leaf. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, one continuous sheet with no fold, seam or joint line, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-teacup-01
   group: 3
   status: 만들기 (시험)
@@ -539,7 +539,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: one red apple. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: one red apple. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-persimmon-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -551,7 +551,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: two ripe persimmons on a short branch. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: two ripe persimmons on a short branch. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-camellia-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -563,7 +563,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: a red camellia flower with two leaves. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a red camellia flower with two leaves. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-coffee-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -575,7 +575,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: a cup of coffee on a saucer. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a cup of coffee on a saucer. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-plant-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -587,7 +587,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: a small plant in a clay pot. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a small plant in a clay pot. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-umbrella-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -599,7 +599,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: a closed yellow umbrella leaning, a few raindrops. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a closed yellow umbrella leaning, a few raindrops. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the lower 60%. The top 32% is plain, calm background with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: today-drawn-kettle-01
   group: 3
   status: 만들기 (시험 통과 후)
@@ -611,7 +611,7 @@ shots:
   sub:
   - any
   use: 평소 · 손그림
-  prompt: a small enamel kettle. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
+  prompt: a small enamel kettle. hand-drawn illustration in colored pencil and gouache on warm off-white textured paper, visible pencil strokes and paper grain, soft muted colors, slightly imperfect hand-made lines, simple single subject, lots of empty paper, full-bleed paper, no paper border, no paper edge, flat even lighting, not digital, not 3D, not photorealistic. vertical 3:4 image. Keep the top and bottom 5% free of anything important (the app trims them). Subject in the upper 60%. The bottom 32% is plain, calm surface with nothing in it. Bottom-right corner empty. no text, no letters, no numbers, no calligraphy, no seal stamp, no logo, no watermark, no people, no hands, no animals
 - file: chuseok-hanji-songpyeon-01
   group: 4
   status: 만들기
