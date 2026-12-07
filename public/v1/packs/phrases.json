@@ -4967,6 +4967,23 @@
     "new_year",
     "seollal",
     "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
    ]
   },
   {
@@ -4978,6 +4995,23 @@
    "use": [
     "new_year",
     "seollal"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
    ]
   },
   {
@@ -4987,7 +5021,20 @@
    "hanja": "無病長壽",
    "meaning": "병 없이 오래 삶",
    "use": [
-    "birthday"
+    "birthday",
+    "parents_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "boss",
+    "client",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
    ]
   },
   {
@@ -4998,7 +5045,24 @@
    "meaning": "집안이 화목하면 모든 일이 잘 이루어짐",
    "use": [
     "seollal",
-    "chuseok"
+    "chuseok",
+    "wedding"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
    ]
   },
   {
@@ -5010,6 +5074,22 @@
    "use": [
     "year_end",
     "new_year"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
    ]
   },
   {
@@ -5020,6 +5100,17 @@
    "meaning": "삼가 새해를 축하드림",
    "use": [
     "new_year"
+   ],
+   "relations": [
+    "boss",
+    "client",
+    "kids_teacher",
+    "wife_parents",
+    "husband_parents",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal"
    ]
   },
   {
@@ -5030,6 +5121,23 @@
    "meaning": "부부가 평생 함께 늙어 감",
    "use": [
     "wedding"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
    ]
   },
   {
@@ -5041,6 +5149,16 @@
    "use": [
     "cheer",
     "promotion"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
    ]
   },
   {
@@ -5052,6 +5170,956 @@
    "use": [
     "promotion",
     "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_14",
+   "kind": "idiom",
+   "text": "만수무강",
+   "hanja": "萬壽無疆",
+   "meaning": "아무 탈 없이 오래오래 사심",
+   "use": [
+    "birthday",
+    "parents_day",
+    "new_year"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_15",
+   "kind": "idiom",
+   "text": "수복강녕",
+   "hanja": "壽福康寧",
+   "meaning": "오래 살고 복을 누리며 건강하고 평안함",
+   "use": [
+    "birthday",
+    "new_year",
+    "seollal"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "boss",
+    "client"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_16",
+   "kind": "idiom",
+   "text": "건강장수",
+   "hanja": "健康長壽",
+   "meaning": "건강하게 오래 삶",
+   "use": [
+    "birthday",
+    "parents_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_17",
+   "kind": "idiom",
+   "text": "새옹지마",
+   "hanja": "塞翁之馬",
+   "meaning": "좋은 일과 나쁜 일은 늘 바뀌니 너무 마음 쓰지 말라는 뜻",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_18",
+   "kind": "idiom",
+   "text": "전화위복",
+   "hanja": "轉禍爲福",
+   "meaning": "어려운 일이 오히려 좋은 일의 계기가 됨",
+   "use": [
+    "cheer",
+    "get_well"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_19",
+   "kind": "idiom",
+   "text": "고진감래",
+   "hanja": "苦盡甘來",
+   "meaning": "고생 끝에 즐거움이 옴",
+   "use": [
+    "cheer",
+    "promotion"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_20",
+   "kind": "idiom",
+   "text": "대기만성",
+   "hanja": "大器晩成",
+   "meaning": "큰 그릇은 늦게 이루어짐. 크게 될 사람은 시간이 걸린다는 뜻",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_21",
+   "kind": "idiom",
+   "text": "일신우일신",
+   "hanja": "日新又日新",
+   "meaning": "날마다 새로워지고 또 새로워짐",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_22",
+   "kind": "idiom",
+   "text": "금상첨화",
+   "hanja": "錦上添花",
+   "meaning": "좋은 일에 좋은 일이 더해짐",
+   "use": [
+    "wedding",
+    "promotion"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_23",
+   "kind": "idiom",
+   "text": "천생연분",
+   "hanja": "天生緣分",
+   "meaning": "하늘이 맺어 준 인연",
+   "use": [
+    "wedding"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_24",
+   "kind": "idiom",
+   "text": "승승장구",
+   "hanja": "乘勝長驅",
+   "meaning": "기세를 타고 거침없이 나아감",
+   "use": [
+    "promotion",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_25",
+   "kind": "idiom",
+   "text": "사업번창",
+   "hanja": "事業繁昌",
+   "meaning": "하시는 일이 크게 잘됨",
+   "use": [
+    "new_year"
+   ],
+   "relations": [
+    "client",
+    "acquaintance",
+    "friend",
+    "siblings"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_26",
+   "kind": "idiom",
+   "text": "청출어람",
+   "hanja": "靑出於藍",
+   "meaning": "제자가 스승보다 더 나아짐",
+   "use": [
+    "teachers_day"
+   ],
+   "relations": [
+    "kids_teacher"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_27",
+   "kind": "idiom",
+   "text": "결초보은",
+   "hanja": "結草報恩",
+   "meaning": "죽어서도 은혜를 잊지 않고 갚음",
+   "use": [
+    "thanks"
+   ],
+   "relations": [
+    "boss",
+    "client",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_28",
+   "kind": "idiom",
+   "text": "각골난망",
+   "hanja": "刻骨難忘",
+   "meaning": "입은 은혜를 뼈에 새길 만큼 잊지 못함",
+   "use": [
+    "thanks"
+   ],
+   "relations": [
+    "boss",
+    "client",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_29",
+   "kind": "idiom",
+   "text": "관포지교",
+   "hanja": "管鮑之交",
+   "meaning": "서로를 깊이 알고 믿는 친구 사이",
+   "use": [
+    "long_time",
+    "thanks",
+    "birthday"
+   ],
+   "relations": [
+    "friend"
+   ],
+   "tones": [
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_30",
+   "kind": "idiom",
+   "text": "죽마고우",
+   "hanja": "竹馬故友",
+   "meaning": "어릴 때부터 함께 자란 오랜 친구",
+   "use": [
+    "long_time",
+    "birthday"
+   ],
+   "relations": [
+    "friend"
+   ],
+   "tones": [
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_31",
+   "kind": "idiom",
+   "text": "금란지교",
+   "hanja": "金蘭之交",
+   "meaning": "쇠처럼 단단하고 난초처럼 향기로운 우정",
+   "use": [
+    "long_time",
+    "thanks"
+   ],
+   "relations": [
+    "friend",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_32",
+   "kind": "idiom",
+   "text": "동고동락",
+   "hanja": "同苦同樂",
+   "meaning": "괴로움과 즐거움을 함께함",
+   "use": [
+    "year_end",
+    "thanks"
+   ],
+   "relations": [
+    "coworker",
+    "boss",
+    "friend",
+    "siblings",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_33",
+   "kind": "idiom",
+   "text": "일일삼추",
+   "hanja": "一日三秋",
+   "meaning": "하루가 세 해처럼 길게 느껴질 만큼 보고 싶음",
+   "use": [
+    "long_time"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "parents"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_34",
+   "kind": "idiom",
+   "text": "화기애애",
+   "hanja": "和氣靄靄",
+   "meaning": "온화하고 다정한 기운이 가득함",
+   "use": [
+    "seollal",
+    "chuseok",
+    "year_end"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_35",
+   "kind": "idiom",
+   "text": "오곡백과",
+   "hanja": "五穀百果",
+   "meaning": "온갖 곡식과 과일. 풍성한 가을을 이르는 말",
+   "use": [
+    "chuseok"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_36",
+   "kind": "idiom",
+   "text": "유종지미",
+   "hanja": "有終之美",
+   "meaning": "끝을 잘 맺는 아름다움",
+   "use": [
+    "year_end"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_37",
+   "kind": "idiom",
+   "text": "초지일관",
+   "hanja": "初志一貫",
+   "meaning": "처음 먹은 마음을 끝까지 지킴",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_38",
+   "kind": "idiom",
+   "text": "칠전팔기",
+   "hanja": "七顚八起",
+   "meaning": "일곱 번 넘어져도 여덟 번 일어남",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_39",
+   "kind": "idiom",
+   "text": "우공이산",
+   "hanja": "愚公移山",
+   "meaning": "꾸준히 하면 산도 옮길 수 있음",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_40",
+   "kind": "idiom",
+   "text": "마부작침",
+   "hanja": "磨斧作針",
+   "meaning": "도끼를 갈아 바늘을 만듦. 끈기 있게 하면 이룸",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_42",
+   "kind": "idiom",
+   "text": "금의환향",
+   "hanja": "錦衣還鄕",
+   "meaning": "성공해서 고향에 돌아옴",
+   "use": [
+    "promotion",
+    "seollal",
+    "chuseok"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_43",
+   "kind": "idiom",
+   "text": "공하신희",
+   "hanja": "恭賀新禧",
+   "meaning": "삼가 새해의 기쁨을 축하드림",
+   "use": [
+    "new_year"
+   ],
+   "relations": [
+    "boss",
+    "client",
+    "kids_teacher"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_44",
+   "kind": "idiom",
+   "text": "반포지효",
+   "hanja": "反哺之孝",
+   "meaning": "자라서 부모의 은혜를 갚는 효도",
+   "use": [
+    "parents_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_45",
+   "kind": "idiom",
+   "text": "상부상조",
+   "hanja": "相扶相助",
+   "meaning": "서로 돕고 의지함",
+   "use": [
+    "thanks",
+    "year_end"
+   ],
+   "relations": [
+    "coworker",
+    "acquaintance",
+    "siblings",
+    "client"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_46",
+   "kind": "idiom",
+   "text": "온고지신",
+   "hanja": "溫故知新",
+   "meaning": "옛것을 익혀 새것을 앎",
+   "use": [
+    "teachers_day"
+   ],
+   "relations": [
+    "kids_teacher",
+    "boss"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_47",
+   "kind": "idiom",
+   "text": "교학상장",
+   "hanja": "敎學相長",
+   "meaning": "가르치고 배우며 서로 함께 자람",
+   "use": [
+    "teachers_day"
+   ],
+   "relations": [
+    "kids_teacher"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_48",
+   "kind": "idiom",
+   "text": "화이부동",
+   "hanja": "和而不同",
+   "meaning": "서로 생각이 달라도 사이좋게 어울림",
+   "use": [
+    "thanks",
+    "year_end"
+   ],
+   "relations": [
+    "coworker",
+    "boss",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_49",
+   "kind": "idiom",
+   "text": "진인사대천명",
+   "hanja": "盡人事待天命",
+   "meaning": "할 수 있는 일을 다 하고 결과를 기다림",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_51",
+   "kind": "idiom",
+   "text": "천고마비",
+   "hanja": "天高馬肥",
+   "meaning": "하늘은 높고 말은 살찜. 풍요로운 가을",
+   "use": [
+    "chuseok",
+    "daily"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_52",
+   "kind": "idiom",
+   "text": "입춘대길",
+   "hanja": "立春大吉",
+   "meaning": "봄이 시작되니 크게 좋은 일이 있기를",
+   "use": [
+    "daily"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_53",
+   "kind": "idiom",
+   "text": "건양다경",
+   "hanja": "建陽多慶",
+   "meaning": "따뜻한 기운이 도니 경사가 많기를",
+   "use": [
+    "daily"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_54",
+   "kind": "idiom",
+   "text": "수어지교",
+   "hanja": "水魚之交",
+   "meaning": "물과 물고기처럼 떼려야 뗄 수 없는 사이",
+   "use": [
+    "thanks",
+    "wedding"
+   ],
+   "relations": [
+    "coworker",
+    "friend",
+    "siblings"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_55",
+   "kind": "idiom",
+   "text": "역지사지",
+   "hanja": "易地思之",
+   "meaning": "처지를 바꾸어 생각함",
+   "use": [
+    "thanks"
+   ],
+   "relations": [
+    "coworker",
+    "friend",
+    "siblings"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_56",
+   "kind": "idiom",
+   "text": "학수고대",
+   "hanja": "鶴首苦待",
+   "meaning": "학처럼 목을 빼고 간절히 기다림",
+   "use": [
+    "long_time"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_57",
+   "kind": "idiom",
+   "text": "안과태평",
+   "hanja": "安過太平",
+   "meaning": "탈 없이 편안하게 지냄",
+   "use": [
+    "new_year",
+    "seollal",
+    "chuseok",
+    "long_time"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
    ]
   },
   {
@@ -5061,6 +6129,23 @@
    "meaning": "늘 추석처럼 넉넉하기를 바라는 말",
    "use": [
     "chuseok"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
    ]
   },
   {
@@ -5069,7 +6154,373 @@
    "text": "웃으면 복이 온다",
    "meaning": "늘 웃고 지내면 좋은 일이 찾아옴",
    "use": [
-    "daily"
+    "daily",
+    "new_year"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_60",
+   "kind": "proverb",
+   "text": "시작이 반이다",
+   "meaning": "시작하기가 어렵지, 시작하면 절반은 이룬 셈",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_61",
+   "kind": "proverb",
+   "text": "천 리 길도 한 걸음부터",
+   "meaning": "큰일도 작은 것부터 시작됨",
+   "use": [
+    "cheer",
+    "new_year"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_62",
+   "kind": "proverb",
+   "text": "티끌 모아 태산",
+   "meaning": "작은 것도 모이면 크게 됨",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_63",
+   "kind": "proverb",
+   "text": "고생 끝에 낙이 온다",
+   "meaning": "어려움을 견디면 좋은 날이 옴",
+   "use": [
+    "cheer",
+    "promotion"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_64",
+   "kind": "proverb",
+   "text": "뜻이 있는 곳에 길이 있다",
+   "meaning": "하려는 마음이 있으면 방법이 생김",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_65",
+   "kind": "proverb",
+   "text": "백지장도 맞들면 낫다",
+   "meaning": "쉬운 일도 함께하면 더 쉬움",
+   "use": [
+    "thanks",
+    "year_end"
+   ],
+   "relations": [
+    "coworker",
+    "siblings",
+    "friend",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_66",
+   "kind": "proverb",
+   "text": "구슬이 서 말이라도 꿰어야 보배",
+   "meaning": "좋은 것도 다듬고 이어야 쓸모가 있음",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_67",
+   "kind": "proverb",
+   "text": "내리사랑은 있어도 치사랑은 없다",
+   "meaning": "부모가 자식을 아끼는 만큼 자식이 부모를 아끼기는 어려움. 그래서 더 감사하다는 뜻으로 씀",
+   "use": [
+    "parents_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents"
+   ],
+   "tones": [
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_68",
+   "kind": "proverb",
+   "text": "될성부른 나무는 떡잎부터 알아본다",
+   "meaning": "잘될 사람은 어릴 때부터 남다름",
+   "use": [
+    "birthday"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_69",
+   "kind": "proverb",
+   "text": "비 온 뒤에 땅이 굳어진다",
+   "meaning": "어려움을 겪고 나면 더 단단해짐",
+   "use": [
+    "cheer",
+    "get_well",
+    "wedding"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_70",
+   "kind": "proverb",
+   "text": "쥐구멍에도 볕 들 날 있다",
+   "meaning": "힘든 때가 지나면 좋은 날이 옴",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_71",
+   "kind": "proverb",
+   "text": "십 년이면 강산도 변한다",
+   "meaning": "오랜 시간이 흐르면 많은 것이 바뀜",
+   "use": [
+    "long_time"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_72",
+   "kind": "proverb",
+   "text": "먼 사촌보다 가까운 이웃",
+   "meaning": "가까이서 서로 돕는 사람이 더 소중함",
+   "use": [
+    "thanks",
+    "year_end"
+   ],
+   "relations": [
+    "acquaintance",
+    "coworker",
+    "friend"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_73",
+   "kind": "proverb",
+   "text": "오는 정이 있어야 가는 정이 있다",
+   "meaning": "마음은 서로 주고받으며 깊어짐",
+   "use": [
+    "thanks"
+   ],
+   "relations": [
+    "acquaintance",
+    "coworker",
+    "friend",
+    "siblings"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_74",
+   "kind": "proverb",
+   "text": "호랑이도 제 말 하면 온다",
+   "meaning": "마침 이야기하던 사람이 나타남",
+   "use": [
+    "long_time"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "coworker"
+   ],
+   "tones": [
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_75",
+   "kind": "proverb",
+   "text": "가는 말이 고와야 오는 말이 곱다",
+   "meaning": "내가 먼저 좋게 대해야 상대도 좋게 대함",
+   "use": [
+    "thanks"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "coworker"
+   ],
+   "tones": [
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_76",
+   "kind": "proverb",
+   "text": "금강산도 식후경",
+   "meaning": "아무리 좋은 것도 배가 불러야 즐길 수 있음",
+   "use": [
+    "chuseok",
+    "seollal",
+    "long_time"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "coworker"
+   ],
+   "tones": [
+    "casual"
    ]
   },
   {
@@ -5077,9 +6528,20 @@
    "kind": "classic",
    "text": "벗이 먼 곳에서 찾아오니 이 또한 즐겁지 아니한가",
    "original": "有朋自遠方來 不亦樂乎",
-   "source": "논어 학이편 (공자)",
+   "source": "논어 학이편",
    "use": [
-    "long_time"
+    "long_time",
+    "seollal",
+    "chuseok"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
    ]
   },
   {
@@ -5087,10 +6549,791 @@
    "kind": "classic",
    "text": "덕이 있는 사람은 외롭지 않으니 반드시 이웃이 있다",
    "original": "德不孤 必有鄰",
-   "source": "논어 이인편 (공자)",
+   "source": "논어 이인편",
    "use": [
     "thanks",
     "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_80",
+   "kind": "classic",
+   "text": "부모님의 나이는 꼭 알아 두어야 한다. 한편으로는 오래 사셔서 기쁘고, 한편으로는 늙어 가셔서 걱정되기 때문이다",
+   "original": "父母之年 不可不知也 一則以喜 一則以懼",
+   "source": "논어 이인편",
+   "use": [
+    "birthday",
+    "parents_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_81",
+   "kind": "classic",
+   "text": "날이 추워진 뒤에야 소나무와 잣나무가 늦게 시든다는 것을 안다",
+   "original": "歲寒然後 知松柏之後彫也",
+   "source": "논어 자한편",
+   "use": [
+    "thanks",
+    "year_end",
+    "get_well"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_82",
+   "kind": "classic",
+   "text": "세 사람이 길을 가면 그 가운데 반드시 내 스승이 있다",
+   "original": "三人行 必有我師焉",
+   "source": "논어 술이편",
+   "use": [
+    "teachers_day",
+    "thanks"
+   ],
+   "relations": [
+    "boss",
+    "coworker",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_83",
+   "kind": "classic",
+   "text": "아는 사람은 좋아하는 사람만 못하고, 좋아하는 사람은 즐기는 사람만 못하다",
+   "original": "知之者不如好之者 好之者不如樂之者",
+   "source": "논어 옹야편",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_84",
+   "kind": "classic",
+   "text": "배우고 때때로 익히니 이 또한 기쁘지 아니한가",
+   "original": "學而時習之 不亦說乎",
+   "source": "논어 학이편",
+   "use": [
+    "teachers_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_85",
+   "kind": "classic",
+   "text": "옛것을 익혀 새것을 알면 남의 스승이 될 수 있다",
+   "original": "溫故而知新 可以爲師矣",
+   "source": "논어 위정편",
+   "use": [
+    "teachers_day",
+    "promotion"
+   ],
+   "relations": [
+    "kids_teacher",
+    "boss"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_86",
+   "kind": "classic",
+   "text": "하늘의 때는 땅의 이로움만 못하고, 땅의 이로움은 사람의 화합만 못하다",
+   "original": "天時不如地利 地利不如人和",
+   "source": "맹자 공손추 하",
+   "use": [
+    "year_end",
+    "thanks"
+   ],
+   "relations": [
+    "boss",
+    "coworker",
+    "client"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_87",
+   "kind": "classic",
+   "text": "진실로 하루를 새롭게 하려거든 날마다 새롭게 하고 또 새롭게 하라",
+   "original": "苟日新 日日新 又日新",
+   "source": "대학 전 2장",
+   "use": [
+    "new_year"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_88",
+   "kind": "classic",
+   "text": "남이 한 번에 해내면 나는 백 번을 하고, 남이 열 번에 해내면 나는 천 번을 한다",
+   "original": "人一能之 己百之 人十能之 己千之",
+   "source": "중용 20장",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_89",
+   "kind": "classic",
+   "text": "천 리 길도 발밑에서 시작된다",
+   "original": "千里之行 始於足下",
+   "source": "도덕경 64장",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_90",
+   "kind": "classic",
+   "text": "가장 좋은 것은 물과 같다",
+   "original": "上善若水",
+   "source": "도덕경 8장",
+   "use": [
+    "daily",
+    "thanks"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_91",
+   "kind": "classic",
+   "text": "만족할 줄 아는 사람이 부자다",
+   "original": "知足者富",
+   "source": "도덕경 33장",
+   "use": [
+    "daily",
+    "year_end"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_93",
+   "kind": "classic",
+   "text": "복숭아나무와 오얏나무는 말이 없어도 그 아래에 저절로 길이 난다",
+   "original": "桃李不言 下自成蹊",
+   "source": "사기 이장군열전",
+   "use": [
+    "teachers_day",
+    "promotion",
+    "thanks"
+   ],
+   "relations": [
+    "boss",
+    "kids_teacher",
+    "client",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal"
+   ]
+  },
+  {
+   "id": "sy_95",
+   "kind": "classic",
+   "text": "새기다 멈추지 않으면 쇠와 돌에도 새길 수 있다",
+   "original": "鍥而不舍 金石可鏤",
+   "source": "순자 권학편",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_97",
+   "kind": "classic",
+   "text": "만족할 줄 알아 늘 넉넉하면 평생 욕될 일이 없다",
+   "original": "知足常足 終身不辱",
+   "source": "명심보감 안분편",
+   "use": [
+    "daily",
+    "year_end"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_98",
+   "kind": "classic",
+   "text": "세상을 살 때 한 걸음 양보하는 것이 높은 것이니, 물러섬이 곧 나아감의 바탕이다",
+   "original": "處世讓一步爲高 退步卽進步的張本",
+   "source": "채근담 전집",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "boss",
+    "coworker",
+    "acquaintance",
+    "friend"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_100",
+   "kind": "classic",
+   "text": "미루는 사이에 인생은 지나가 버린다",
+   "original": "Dum differtur vita transcurrit.",
+   "source": "세네카, 『도덕 서간』 1.2",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_101",
+   "kind": "classic",
+   "text": "사람은 가르치면서 배운다",
+   "original": "Homines dum docent discunt.",
+   "source": "세네카, 『도덕 서간』 7.8",
+   "use": [
+    "teachers_day",
+    "thanks"
+   ],
+   "relations": [
+    "kids_teacher",
+    "boss",
+    "coworker"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_102",
+   "kind": "classic",
+   "text": "사랑받고 싶다면 먼저 사랑하라",
+   "original": "Si vis amari, ama.",
+   "source": "세네카, 『도덕 서간』 9.6",
+   "use": [
+    "wedding",
+    "thanks"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_103",
+   "kind": "classic",
+   "text": "우리에게 시간이 적은 것이 아니라, 많이 흘려보낼 뿐이다",
+   "original": "Non exiguum temporis habemus, sed multum perdidimus.",
+   "source": "세네카, 『인생의 짧음에 대하여』 1.3",
+   "use": [
+    "new_year",
+    "year_end"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_104",
+   "kind": "classic",
+   "text": "우정은 좋은 일을 더 빛나게 하고, 어려운 일은 나누어 가볍게 한다",
+   "original": "Secundas res splendidiores facit amicitia et adversas partiens communicansque leviores.",
+   "source": "키케로, 『우정에 대하여』 22",
+   "use": [
+    "thanks",
+    "long_time",
+    "birthday",
+    "get_well"
+   ],
+   "relations": [
+    "friend",
+    "siblings",
+    "acquaintance",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_105",
+   "kind": "classic",
+   "text": "감사하는 마음은 가장 큰 덕일 뿐 아니라 다른 모든 덕의 어머니다",
+   "original": "Gratus animus est una virtus non solum maxima, sed etiam mater virtutum omnium reliquarum.",
+   "source": "키케로, 『플란키우스 변론』 80",
+   "use": [
+    "thanks",
+    "parents_day",
+    "teachers_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
+   ]
+  },
+  {
+   "id": "sy_106",
+   "kind": "classic",
+   "text": "시작한 사람은 이미 절반을 이룬 것이다",
+   "original": "Dimidium facti qui coepit habet.",
+   "source": "호라티우스, 『서간집』 1.2.40",
+   "use": [
+    "new_year",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_107",
+   "kind": "classic",
+   "text": "오늘을 붙잡아라",
+   "original": "Carpe diem.",
+   "source": "호라티우스, 『송가』 1.11",
+   "use": [
+    "daily",
+    "cheer",
+    "birthday"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_108",
+   "kind": "classic",
+   "text": "끈질긴 노력이 모든 것을 이겨 냈다",
+   "original": "Labor omnia vicit improbus.",
+   "source": "베르길리우스, 『농경시』 1.145",
+   "use": [
+    "promotion",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_109",
+   "kind": "classic",
+   "text": "물방울이 돌을 뚫는다",
+   "original": "Gutta cavat lapidem.",
+   "source": "오비디우스, 『흑해에서 보낸 편지』 4.10.5",
+   "use": [
+    "cheer"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_110",
+   "kind": "classic",
+   "text": "세상은 늘 변하고, 삶은 마음먹기에 달렸다",
+   "original": "Ὁ κόσμος ἀλλοίωσις, ὁ βίος ὑπόληψις.",
+   "source": "마르쿠스 아우렐리우스, 『명상록』 4.3",
+   "use": [
+    "cheer",
+    "get_well"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_111",
+   "kind": "classic",
+   "text": "잘한 일이 잘한 말보다 낫다",
+   "original": "Well done is better than well said.",
+   "source": "벤저민 프랭클린, 『가난한 리처드의 달력』 1737",
+   "use": [
+    "promotion",
+    "cheer"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_112",
+   "kind": "classic",
+   "text": "일찍 자고 일찍 일어나면 건강하고 넉넉하고 지혜로워진다",
+   "original": "Early to bed and early to rise, makes a man healthy, wealthy and wise.",
+   "source": "벤저민 프랭클린, 『가난한 리처드의 달력』 1735",
+   "use": [
+    "daily",
+    "new_year"
+   ],
+   "relations": [
+    "siblings",
+    "friend",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_113",
+   "kind": "classic",
+   "text": "친구를 얻는 단 하나의 길은 내가 먼저 친구가 되는 것이다",
+   "original": "The only way to have a friend is to be one.",
+   "source": "랠프 월도 에머슨, 『우정』(1841)",
+   "use": [
+    "thanks",
+    "long_time",
+    "birthday"
+   ],
+   "relations": [
+    "friend",
+    "acquaintance",
+    "coworker"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_114",
+   "kind": "classic",
+   "text": "끝이 좋으면 다 좋다",
+   "original": "All's well that ends well.",
+   "source": "셰익스피어, 『끝이 좋으면 다 좋아』",
+   "use": [
+    "year_end",
+    "get_well"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "polite",
+    "casual"
+   ]
+  },
+  {
+   "id": "sy_115",
+   "kind": "classic",
+   "text": "배움의 길은 길고 인생은 짧다",
+   "original": "Ars longa, vita brevis.",
+   "source": "히포크라테스, 『잠언』 1.1 (라틴어 옮김)",
+   "use": [
+    "teachers_day"
+   ],
+   "relations": [
+    "parents",
+    "wife_parents",
+    "husband_parents",
+    "siblings",
+    "friend",
+    "boss",
+    "coworker",
+    "client",
+    "kids_teacher",
+    "acquaintance"
+   ],
+   "tones": [
+    "formal",
+    "polite"
    ]
   }
  ]

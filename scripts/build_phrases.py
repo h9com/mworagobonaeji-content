@@ -117,14 +117,29 @@ def main(check_only=False):
     phrases = [p for p in phrases if p["occasion"] in released]
     tips = [t for t in tips if t["occasion"] in released]
 
-    sayings = []
+    sayings, seen_sy = [], set()
     for sy in load(SRC / "_sayings.yaml")["sayings"]:
+        where = f"sayings {sy.get('id')}"
+        if sy["id"] in seen_sy: errors.append(f"{where}: id 중복")
+        seen_sy.add(sy["id"])
+        if sy["kind"] not in ("idiom", "proverb", "classic"): errors.append(f"{where}: kind는 idiom|proverb|classic")
+        if sy["kind"] == "classic" and not (sy.get("source") and sy.get("original")):
+            errors.append(f"{where}: 고전 구절은 original(원문)과 source(출처) 필수")
+        if sy["kind"] == "idiom" and not sy.get("hanja"): errors.append(f"{where}: 사자성어는 hanja 필수")
+        if not sy.get("meaning") and sy["kind"] != "classic": errors.append(f"{where}: meaning(뜻풀이) 필수")
+        if EMOJI.search(sy["text"]): errors.append(f"{where}: 이모지 금지")
         for u in sy["use"]:
-            if u != "daily" and u not in occ_by: errors.append(f"sayings {sy['id']}: 알 수 없는 use {u}")
-        if sy["kind"] == "classic" and not sy.get("source"): errors.append(f"sayings {sy['id']}: 고전 구절은 source 필수")
+            if u != "daily" and u not in occ_by: errors.append(f"{where}: 알 수 없는 use {u}")
+        rels = sy.get("relations", ["*"])
+        for r in rels:
+            if r != "*" and r not in rel_ids: errors.append(f"{where}: 알 수 없는 relation {r}")
+        tones = sy.get("tones", list(TONES))
+        for t in tones:
+            if t not in TONES: errors.append(f"{where}: tones는 {TONES} 중")
         use = [u for u in sy["use"] if u == "daily" or u in released]
         if use:
-            sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)} | {"use": use})
+            sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)}
+                           | {"use": use, "relations": rel_ids if rels == ["*"] else rels, "tones": tones})
 
     out = {
         "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
