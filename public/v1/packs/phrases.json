@@ -4451,6 +4451,59 @@
    ]
   },
   {
+   "id": "ph_seollal_parents_06",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 연휴에 내려갈게요.\n음식은 조금만 하시고, 저희 가면 같이 해요. 엄마 혼자 며칠 전부터 준비하시느라 고생하시는 거 다 알아요.\n오가는 길 조심히 다녀갈게요. 가서 맛있는 거 같이 먹어요."
+  },
+  {
+   "id": "ph_seollal_parents_07",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 이번 설엔 일이 겹쳐서 못 내려가게 됐어요. 정말 죄송해요.\n대신 다음 주말에 아이들 데리고 꼭 찾아뵐게요. 떡국 잘 챙겨 드시고, 두 분 따뜻하게 지내세요. 새해 복 많이 받으세요."
+  },
+  {
+   "id": "ph_seollal_parents_08",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 엄마, 설에 가면 뭐 사 갈까?\n해마다 필요한 거 없다고만 하지 말고 이번엔 꼭 말해 줘. 아빠 좋아하는 것도 같이 챙겨 갈게.\n음식 많이 하지 말고 기다리고 있어."
+  },
+  {
+   "id": "ph_seollal_parents_09",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 새해 복 많이 받으세요.\n어릴 때는 설날이 세뱃돈 받는 날이었는데, 이제는 두 분 얼굴 한 번 더 보는 날이라 더 소중해요. 해마다 조금씩 작아지시는 것 같은 두 분 모습을 보면 마음이 짠해요.\n이번 설에는 일 생각 다 내려놓고 두 분 곁에서 푹 쉬다 올게요. 아이들도 할머니 할아버지 보러 간다고 벌써부터 들떠 있어요.\n오래오래 건강하게 저희 곁에 계셔 주세요. 사랑해요."
+  },
+  {
+   "id": "ph_seollal_parents_10",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 설 명절 잘 보내세요.\n올해는 아이들 학원 일정 때문에 연휴 내내 있지는 못하고 하루만 머물다 와야 할 것 같아요. 늘 짧게 왔다 가서 서운하실 텐데 죄송해요.\n그래도 그 하루만큼은 엄마 아빠 이야기 많이 들어 드리고, 같이 산책도 하고 올게요. 지난번에 말씀하신 안마 의자도 이번에 같이 보러 가요.\n두 분 건강이 제일이에요. 새해에도 늘 웃는 일 많으세요."
+  },
+  {
+   "id": "ph_seollal_parents_11",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 설날 아침\n떡국 꼭 챙겨 먹어.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
    "id": "ph_seollal_wife_parents_01",
    "occasion": "seollal",
    "relation": "wife_parents",
@@ -4496,6 +4549,59 @@
    "tone": "polite",
    "length": "short",
    "text": "{name} 명절 준비로 무리하지 마시고\n편안한 설 보내세요.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
+   "id": "ph_seollal_wife_parents_05",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 연휴에 찾아뵐게요.\n해마다 저희 온다고 음식 준비 많이 하시는데, 이번엔 장모님 힘드시지 않게 조금만 하세요. 가서 제가 도울게요.\n두 분 건강하시고 새해 복 많이 받으세요."
+  },
+  {
+   "id": "ph_seollal_wife_parents_06",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 설 명절 잘 보내십시오.\n올해는 본가에 먼저 들렀다가 연휴 셋째 날 찾아뵙겠습니다. 늘 순서 때문에 마음 쓰게 해 드려 죄송합니다.\n가서 그동안 못 드린 이야기 많이 나누겠습니다. 새해 복 많이 받으십시오."
+  },
+  {
+   "id": "ph_seollal_wife_parents_07",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n이번 설엔 아이들이 직접 세배 연습을 한다고 거실에서 몇 번이나 절을 해 보더라고요. 할머니 할아버지께 예쁘게 보여 드리고 싶대요.\n가서 맛있는 것 같이 먹어요. 곧 뵐게요."
+  },
+  {
+   "id": "ph_seollal_wife_parents_08",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 장인어른 장모님, 새해 복 많이 받으십시오.\n결혼하고 맞는 설이 벌써 여러 번째인데, 해마다 저를 친아들처럼 반겨 주시는 두 분께 늘 감사한 마음입니다. 처음 인사드리러 갔던 날 긴장해서 말 한마디 제대로 못 하던 저를 웃으며 편하게 해 주시던 모습이 아직도 기억납니다.\n지난 한 해 아이들 돌봐 주시느라 고생 많으셨습니다. 올해는 저희가 더 자주 찾아뵙고, 작은 것이라도 보답하겠습니다.\n늘 건강하시고 평안한 설 보내십시오."
+  },
+  {
+   "id": "ph_seollal_wife_parents_09",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으세요.\n명절마다 양가를 오가느라 장인어른 장모님 댁에는 늘 짧게 머물다 와서 마음에 걸렸어요. 그런데도 한 번도 서운한 내색 없이 반겨 주셔서 더 죄송하고 감사해요.\n이번 설에는 하루 더 머물면서 같이 윷놀이도 하고 산책도 하려고요. 아이들도 외갓집에서 자는 걸 제일 좋아해요.\n두 분 늘 건강하시고 좋은 일만 가득한 한 해 되세요.\n곧 아이들 데리고 찾아뵐게요."
+  },
+  {
+   "id": "ph_seollal_wife_parents_10",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 설 잘 보내세요.\n곧 찾아뵐게요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -4568,6 +4674,46 @@
    ]
   },
   {
+   "id": "ph_seollal_husband_parents_06",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 어머님, 설 음식 준비하시느라 힘드시죠.\n올해는 제가 하루 일찍 가서 전 부치는 거 도울게요. 너무 많이 하지 마시고 몸 아끼세요.\n새해 복 많이 받으세요."
+  },
+  {
+   "id": "ph_seollal_husband_parents_07",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 설 명절 잘 보내십시오.\n올해는 친정 사정으로 연휴 첫날에는 찾아뵙기 어렵게 되었습니다. 너그럽게 이해해 주셔서 감사합니다.\n둘째 날 아침 일찍 가겠습니다. 새해 복 많이 받으십시오."
+  },
+  {
+   "id": "ph_seollal_husband_parents_08",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n아이들이 할아버지께 드린다고 직접 편지를 썼어요. 맞춤법은 엉망이지만 마음은 진짜예요.\n가서 꼭 읽어 드리라고 하더라고요. 곧 뵐게요."
+  },
+  {
+   "id": "ph_seollal_husband_parents_09",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 어머님 아버님, 새해 복 많이 받으세요.\n해마다 설이 되면 처음 시댁에서 명절을 보내던 날이 생각나요. 모든 게 낯설어서 부엌에서 우왕좌왕하던 저에게 어머님이 천천히 하라고, 틀려도 괜찮다고 해 주신 말씀이 지금까지 큰 힘이 돼요.\n그때부터 지금까지 늘 딸처럼 아껴 주셔서 감사해요. 올해는 저도 더 많이 돕고, 더 자주 연락드릴게요.\n두 분 건강하시고 평안한 설 보내세요."
+  },
+  {
+   "id": "ph_seollal_husband_parents_10",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 저희 가족을 늘 걱정해 주시고, 바쁜 저희 대신 아이들까지 살펴 주셔서 진심으로 감사드립니다. 명절이면 먼 길 오는 저희를 위해 며칠 전부터 준비하시는 걸 알기에 더 죄송한 마음입니다.\n이번 설에는 어머님께서 조금이라도 쉬실 수 있도록 제가 더 많이 거들겠습니다.\n올 한 해도 두 분 강건하시고, 집안에 웃음이 가득하시길 바랍니다."
+  },
+  {
    "id": "ph_seollal_siblings_01",
    "occasion": "seollal",
    "relation": "siblings",
@@ -4633,6 +4779,46 @@
    ]
   },
   {
+   "id": "ph_seollal_siblings_06",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설에 부모님 댁에서 봐요.\n장 보는 건 이번엔 내가 할게요. 필요한 거 목록 보내 줘요.\n오가는 길 막히니까 너무 일찍 출발하지 말고 천천히 와요. 조카들 보고 싶다."
+  },
+  {
+   "id": "ph_seollal_siblings_07",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 이번 설에 못 가서 미안해.\n부모님 혼자 챙기느라 고생하겠다. 다음 달에 내가 내려가서 한 번 모시고 나갈게.\n연휴에 너도 좀 쉬어. 새해 복 많이 받아."
+  },
+  {
+   "id": "ph_seollal_siblings_08",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받아요.\n명절마다 음식이며 설거지며 제일 많이 고생하는 거 다 알아요. 이번엔 내가 설거지 맡을게요.\n부모님 앞에서 우리 사이좋게 지내는 모습 보여 드려요."
+  },
+  {
+   "id": "ph_seollal_siblings_09",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받아요.\n어릴 때는 설날마다 세뱃돈 더 받겠다고 다투던 우리가, 이제는 부모님 용돈 봉투를 같이 준비하는 나이가 됐네요. 가끔은 그 시절이 그리워요.\n부모님 연세가 드실수록 형제가 있다는 게 얼마나 든든한지 몰라요. 늘 먼저 챙겨 줘서 고마워요.\n이번 설에는 부모님 모시고 다 같이 가족사진 한 장 찍어요. 해마다 하자고만 하고 못 했잖아요. 우리 가족 모두 건강하고 행복한 한 해 되길 바라요."
+  },
+  {
+   "id": "ph_seollal_siblings_10",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받아.\n작년에 너 이직 준비하느라 마음고생 많았던 거 알아. 명절에 친척들이 이것저것 물어보면 내가 옆에서 말 돌려 줄 테니까 너무 신경 쓰지 마.\n결과가 어떻든 넌 충분히 잘하고 있어. 누구보다 열심히 사는 거 내가 제일 잘 알아.\n연휴 동안은 맛있는 거 먹고 푹 쉬자. 올해는 너한테 좋은 일만 생기길 진심으로 바란다.\n이번 설에 다 같이 맛있는 거 먹자."
+  },
+  {
    "id": "ph_seollal_friend_01",
    "occasion": "seollal",
    "relation": "friend",
@@ -4678,6 +4864,51 @@
    "tone": "casual",
    "length": "short",
    "text": "{name} 떡국 더 먹어도\n우린 아직 젊다.\n새해 복 많이 받아.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
+   "id": "ph_seollal_friend_05",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 설 잘 보내.\n명절이라고 이것저것 신경 쓰다가 너무 지치지 말고, 틈날 때 커피라도 한잔하면서 숨 좀 돌려.\n연휴 끝나고 한번 보자. 새해 복 많이 받아."
+  },
+  {
+   "id": "ph_seollal_friend_06",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받아.\n고향 가는 길 차 엄청 막힐 텐데 운전 조심해. 졸리면 꼭 쉬었다 가고.\n가서 부모님께 안부 전해 드려. 다녀와서 연락해. 연휴 끝나면 밥 한번 먹자."
+  },
+  {
+   "id": "ph_seollal_friend_07",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 설 연휴에 동창들 몇 명 모이기로 했는데 너도 시간 되면 와.\n못 오면 다음에 따로 보자. 명절 스트레스 받지 말고 맛있는 거 많이 먹어. 새해 복 많이 받아라."
+  },
+  {
+   "id": "ph_seollal_friend_08",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받아.\n명절만 되면 생각나는 게, 대학 때 고향 못 내려간 우리끼리 자취방에서 라면 끓여 먹으면서 설을 보냈던 거야. 그때는 그게 서러웠는데 지금 생각하면 제일 재밌었던 설 같다.\n이제는 각자 가족 챙기느라 명절이 더 바쁘지만, 그래도 이렇게 연락할 친구가 있어서 다행이다.\n연휴 동안 너무 무리하지 말고, 부모님께 효도 많이 하고 와. 다녀와서 꼭 한번 보자."
+  },
+  {
+   "id": "ph_seollal_friend_09",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "short",
+   "text": "{name} 설에\n푹 쉬어라.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -4763,6 +4994,46 @@
    ]
   },
   {
+   "id": "ph_seollal_boss_07",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 명절 잘 보내세요.\n연휴 동안은 업무 생각 내려놓으시고 가족분들과 편안한 시간 보내셨으면 좋겠어요.\n먼 길 다녀오신다면 오가는 길 조심하세요. 새해 복 많이 받으세요."
+  },
+  {
+   "id": "ph_seollal_boss_08",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 늘 믿고 이끌어 주셔서 감사했습니다.\n연휴 동안 가족분들과 넉넉하고 편안한 시간 보내시고, 건강한 모습으로 뵙겠습니다. 새해 복 많이 받으십시오."
+  },
+  {
+   "id": "ph_seollal_boss_09",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n연휴 전에 급한 건은 다 정리해 두었어요. 혹시 연락드릴 일 생기면 제가 먼저 챙길 테니 편히 쉬세요.\n가족분들과 즐거운 설 보내세요."
+  },
+  {
+   "id": "ph_seollal_boss_10",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 부족한 점이 많았는데도 늘 기회를 주시고 기다려 주셔서 진심으로 감사드립니다. 어려운 순간마다 먼저 방향을 잡아 주신 덕분에 팀 모두가 끝까지 함께할 수 있었습니다.\n올해는 맡겨 주신 일을 더 책임감 있게 해내고, 팀에 힘이 되는 사람이 되도록 하겠습니다.\n연휴 동안 가족분들과 넉넉하고 평안한 시간 보내시고, 새해에도 늘 건강하십시오."
+  },
+  {
+   "id": "ph_seollal_boss_11",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으세요.\n작년에 처음 이 팀에 왔을 때 낯설고 모르는 것투성이였는데, 바쁘신 와중에도 하나하나 알려 주시고 믿고 맡겨 주셔서 정말 감사했어요. 덕분에 한 해를 무사히 보낼 수 있었어요.\n명절에는 업무 걱정은 잠시 내려두시고 가족분들과 맛있는 음식 드시면서 푹 쉬셨으면 좋겠어요.\n올해도 잘 부탁드려요. 늘 건강하세요.\n올해도 많이 배우겠습니다."
+  },
+  {
    "id": "ph_seollal_coworker_01",
    "occasion": "seollal",
    "relation": "coworker",
@@ -4826,6 +5097,38 @@
     "tteokguk",
     "bow"
    ]
+  },
+  {
+   "id": "ph_seollal_coworker_06",
+   "occasion": "seollal",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 잘 보내세요.\n연휴 전날까지 같이 마감하느라 고생 많았어요. 덕분에 마음 편하게 쉴 수 있겠어요.\n고향 가는 길 조심하고, 연휴 끝나고 반갑게 봐요. 새해 복 많이 받아요."
+  },
+  {
+   "id": "ph_seollal_coworker_07",
+   "occasion": "seollal",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n명절에 친척 어른들 잔소리 들어도 너무 마음에 담아 두지 말아요. 다 잘되라고 하시는 말씀이니까요.\n맛있는 거 많이 먹고 푹 쉬다 와요."
+  },
+  {
+   "id": "ph_seollal_coworker_08",
+   "occasion": "seollal",
+   "relation": "coworker",
+   "tone": "casual",
+   "length": "medium",
+   "text": "{name} 설 잘 보내.\n연휴 때 회사 메신저는 꺼 두자. 급한 거 있으면 내가 볼게.\n떡국 많이 먹고 와. 올해도 잘 부탁해. 우리 팀 다 같이 좋은 일만 있길."
+  },
+  {
+   "id": "ph_seollal_coworker_09",
+   "occasion": "seollal",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으세요.\n돌아보면 작년 한 해는 정말 정신없이 지나간 것 같아요. 그래도 힘든 순간마다 옆에서 같이 웃어 주고, 먼저 일을 나눠 가져가 줘서 끝까지 버틸 수 있었어요. 좋은 동료가 있다는 게 얼마나 큰 힘인지 새삼 느낀 한 해였어요.\n이번 연휴만큼은 일 생각 하지 말고 가족들과 푹 쉬다 와요. 올해도 같이 잘해 봐요. 잘 부탁해요.\n연휴 끝나고 반갑게 봐요."
   },
   {
    "id": "ph_seollal_client_01",
@@ -4893,6 +5196,46 @@
    ]
   },
   {
+   "id": "ph_seollal_client_06",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 저희와 함께해 주셔서 진심으로 감사드립니다.\n가족분들과 풍성하고 편안한 설 보내시고, 새해에도 변함없이 잘 부탁드립니다."
+  },
+  {
+   "id": "ph_seollal_client_07",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으십시오.\n명절을 앞두고 바쁘신 줄 알기에 짧게 인사 올립니다.\n연휴 동안 편히 쉬시고 건강한 모습으로 다시 뵙겠습니다. 귀사의 무궁한 발전을 기원합니다."
+  },
+  {
+   "id": "ph_seollal_client_08",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 잘 보내세요.\n작년에 여러모로 배려해 주셔서 감사했어요. 덕분에 일이 순조롭게 마무리됐어요.\n가족분들과 즐거운 명절 보내시고, 새해에도 잘 부탁드려요."
+  },
+  {
+   "id": "ph_seollal_client_09",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "formal",
+   "length": "long",
+   "text": "{name} 설 명절을 맞아 감사의 인사를 드립니다.\n지난 한 해 저희를 믿고 함께해 주신 덕분에 어려운 과제도 무사히 마칠 수 있었습니다. 일정이 빠듯할 때 먼저 배려해 주시고, 문제가 생겼을 때도 함께 해결 방법을 찾아 주셔서 늘 든든했습니다.\n올해는 저희가 더 먼저 살피고 더 꼼꼼하게 준비하여 기대에 보답하겠습니다.\n연휴 동안 가족분들과 넉넉하고 평안한 시간 보내시길 바라며, 새해에도 귀사의 무궁한 발전을 기원합니다."
+  },
+  {
+   "id": "ph_seollal_client_10",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으세요.\n처음 함께 일하게 됐을 때는 서로 맞춰 가느라 시간이 좀 걸렸는데, 이제는 말하지 않아도 먼저 챙겨 주실 만큼 손발이 잘 맞게 된 것 같아요. 그만큼 믿고 맡겨 주셔서 감사해요.\n올해도 좋은 일 함께 많이 만들어 가요. 명절에는 업무 걱정 잠시 내려놓으시고 가족분들과 즐겁고 편안한 시간 보내세요.\n늘 건강하시고, 하시는 일 모두 잘되시길 바랄게요."
+  },
+  {
    "id": "ph_seollal_kids_teacher_01",
    "occasion": "seollal",
    "relation": "kids_teacher",
@@ -4912,6 +5255,27 @@
    "tone": "polite",
    "length": "short",
    "text": "{name} 연휴 동안 편히 쉬시고\n즐거운 설 보내세요.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
+   "id": "ph_seollal_kids_teacher_03",
+   "occasion": "seollal",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 선생님, 설 명절 잘 보내세요.\n방학 동안에도 아이가 선생님 이야기를 자주 해요. 개학하면 선생님 뵐 생각에 들떠 있어요.\n가족분들과 따뜻하고 편안한 연휴 보내세요."
+  },
+  {
+   "id": "ph_seollal_kids_teacher_04",
+   "occasion": "seollal",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 선생님,\n즐거운 설 보내세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -4964,6 +5328,51 @@
    "tone": "polite",
    "length": "short",
    "text": "{name} 연휴 푹 쉬시고\n명절 지나 반갑게 만나요.",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ]
+  },
+  {
+   "id": "ph_seollal_acquaintance_05",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 설 잘 보내세요.\n작년 한 해 모임에서 함께해 주셔서 즐거웠어요. 명절 준비로 바쁘시겠지만 틈틈이 쉬세요.\n연휴 끝나고 반갑게 봬요. 새해 복 많이 받으세요."
+  },
+  {
+   "id": "ph_seollal_acquaintance_06",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n명절에 고향 가시는 길 차 많이 막힐 텐데 조심히 다녀오세요.\n가족분들과 맛있는 음식 드시면서 즐거운 시간 보내세요. 다녀오셔서 또 봬요."
+  },
+  {
+   "id": "ph_seollal_acquaintance_07",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 즐거운 설 보내세요.\n늘 먼저 연락 주시고 챙겨 주셔서 감사해요.\n올해도 좋은 인연 이어 가요. 가족 모두 건강하시고 웃음 가득한 명절 되세요. 연휴 끝나고 반갑게 봬요."
+  },
+  {
+   "id": "ph_seollal_acquaintance_08",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 새해 복 많이 받으세요.\n작년 이맘때 처음 모임에 나갔을 때는 아는 사람이 하나도 없어서 어색했는데, 먼저 말 걸어 주시고 챙겨 주신 덕분에 금방 편해졌어요. 그 뒤로 한 해 동안 같이 웃고 이야기 나눈 시간들이 참 고마웠어요.\n명절에 가족분들과 넉넉하고 따뜻한 시간 보내시고, 올해도 지금처럼 좋은 인연 이어 가요. 늘 건강하시고 좋은 일만 가득하세요.\n연휴 끝나고 모임에서 반갑게 봬요."
+  },
+  {
+   "id": "ph_seollal_acquaintance_09",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "short",
+   "text": "{name} 설 잘 쇠세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
