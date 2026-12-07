@@ -1722,6 +1722,14 @@
    "text": "{name} 생일 축하해요.\n같은 팀에서 일한 지 벌써 몇 해가 지났는데, 돌아보면 힘든 일 있을 때마다 옆에서 묵묵히 도와준 게 제일 먼저 떠올라요. 마감 때 같이 밤새던 날도, 실수해서 혼날 때 같이 수습해 준 날도 다 고마웠어요.\n오늘만큼은 일 생각 내려놓고 가족들이랑 맛있는 거 먹으면서 푹 쉬어요. 남은 일은 제가 챙길게요.\n올 한 해도 건강하고 좋은 일만 가득하길 바라요."
   },
   {
+   "id": "ph_birthday_coworker_10",
+   "occasion": "birthday",
+   "relation": "coworker",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 생일 정말 축하해요.\n같은 팀에서 매일 얼굴 보면서도 고맙다는 말을 제대로 한 적이 없었네요. 바쁠 때마다 먼저 손 내밀어 줘서 늘 든든했어요. 오늘 점심은 제가 살게요."
+  },
+  {
    "id": "ph_birthday_client_01",
    "occasion": "birthday",
    "relation": "client",
@@ -1901,6 +1909,14 @@
    "tone": "polite",
    "length": "medium",
    "text": "{name} 생일 축하드려요.\n늘 모임에서 먼저 챙겨 주시고 따뜻하게 대해 주셔서 감사해요. 오늘 하루는 가족분들께 축하 많이 받으시고 맛있는 것 드시면서 푹 쉬세요. 다음 모임 때 다 같이 축하해요."
+  },
+  {
+   "id": "ph_birthday_acquaintance_10",
+   "occasion": "birthday",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 생일 진심으로 축하드려요.\n모임에서 늘 밝은 웃음으로 분위기를 만들어 주셔서 감사해요. 오늘 하루만큼은 가족분들께 마음껏 축하받으시고 행복한 시간 보내세요."
   },
   {
    "id": "ph_cheer_siblings_01",
@@ -4341,6 +4357,14 @@
    ]
   },
   {
+   "id": "ph_chuseok_siblings_12",
+   "occasion": "chuseok",
+   "relation": "siblings",
+   "tone": "polite",
+   "length": "long",
+   "text": "{name} 추석 잘 보내요.\n올해는 회사 일정 때문에 명절에 내려가지 못해서 정말 미안해요. 부모님 모시느라 혼자 고생할 거 생각하면 마음이 무거워요. 장 보는 거며 음식 하는 거며 다 떠맡게 해서 미안하고 고마워요.\n대신 다음 주말에 부모님 댁에 가서 내가 집안일 다 할게요. 그때 우리 둘이서 오랜만에 이야기도 실컷 해요. 이번 명절에는 너무 무리하지 말고 쉬엄쉬엄 해요. 언제나 고마워요."
+  },
+  {
    "id": "ph_chuseok_friend_01",
    "occasion": "chuseok",
    "relation": "friend",
@@ -4441,6 +4465,14 @@
     "songpyeon",
     "persimmon"
    ]
+  },
+  {
+   "id": "ph_chuseok_friend_10",
+   "occasion": "chuseok",
+   "relation": "friend",
+   "tone": "casual",
+   "length": "long",
+   "text": "{name} 추석 잘 보내라.\n명절이면 고향 내려가서 다 같이 모이던 게 엊그제 같은데, 요즘은 각자 처가며 시댁이며 챙기느라 얼굴 한번 보기도 힘들다. 그래도 명절만 되면 이상하게 네 생각이 먼저 난다. 어릴 때 송편 먹으면서 동네 뛰어다니던 그때가 그립다.\n올해도 부모님 잘 챙기고, 운전 조심하고, 너무 많이 먹지 마라. 연휴 끝나고 시간 되면 한번 보자. 이번에는 진짜다. 둘이서 막걸리 한잔하면서 옛날이야기 하자."
   },
   {
    "id": "ph_chuseok_boss_01",
@@ -12259,6 +12291,14 @@
    "text": "{name} 새해 복 많이 받으세요.\n처음 함께 일하게 됐을 때는 서로 맞춰 가느라 시간이 좀 걸렸는데, 이제는 말하지 않아도 먼저 챙겨 주실 만큼 손발이 잘 맞게 된 것 같아요. 그만큼 믿고 맡겨 주셔서 감사해요.\n올해도 좋은 일 함께 많이 만들어 가요. 명절에는 업무 걱정 잠시 내려놓으시고 가족분들과 즐겁고 편안한 시간 보내세요.\n늘 건강하시고, 하시는 일 모두 잘되시길 바랄게요."
   },
   {
+   "id": "ph_seollal_client_11",
+   "occasion": "seollal",
+   "relation": "client",
+   "tone": "formal",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 저희를 믿고 함께해 주셔서 진심으로 감사드립니다. 설 연휴 동안 가족분들과 편안한 시간 보내시고, 올해도 좋은 인연 이어 가기를 바랍니다."
+  },
+  {
    "id": "ph_seollal_kids_teacher_01",
    "occasion": "seollal",
    "relation": "kids_teacher",
@@ -12401,6 +12441,14 @@
     "tteokguk",
     "bow"
    ]
+  },
+  {
+   "id": "ph_seollal_acquaintance_10",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n지난해 모임에서 늘 따뜻하게 챙겨 주셔서 감사했어요. 설 연휴에 가족분들과 맛있는 음식 드시면서 푹 쉬세요. 올해도 자주 얼굴 봐요."
   },
   {
    "id": "ph_teachers_day_kids_teacher_01",
