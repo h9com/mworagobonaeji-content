@@ -26449,7 +26449,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 텃밭 채소\n나눠 주셔서\n잘 먹었어요. 감사해요.",
+   "text": "{name} 텃밭 상추가\n어찌나 싱싱한지\n쌈 싸 먹고 반했어요.",
    "topic": "gift",
    "imageSub": [
     "thanks",
@@ -26974,7 +26974,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 결혼 진심으로\n축하드려요.\n행복하게 사세요.",
+   "text": "{name} 신혼집 정리 끝나면\n모임 식구들\n집들이 초대해 주세요.",
    "topic": "congrats",
    "imageSub": [
     "wedding",

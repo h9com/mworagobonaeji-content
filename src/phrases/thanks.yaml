@@ -113,7 +113,7 @@ phrases:
   - { r: kids_teacher, t: late, s: "작년에 맡아 주신 덕분에 | 아이가 올해도 | 잘 지내요. 감사해요." }
   # 지인·모임 9
   - { r: acquaintance, t: help, s: "아이 학원 알아봐 주셔서 | 큰 도움이 됐어요. | 감사해요." }
-  - { r: acquaintance, t: gift, s: "텃밭 채소 | 나눠 주셔서 | 잘 먹었어요. 감사해요." }
+  - { r: acquaintance, t: gift, s: "텃밭 상추가 | 어찌나 싱싱한지 | 쌈 싸 먹고 반했어요." }
   - { r: acquaintance, t: comfort, s: "힘들 때 반찬 챙겨 주신 | 마음 잊지 않을게요. | 고마워요." }
   - { r: acquaintance, t: meal, s: "어제 모임 덕분에 | 오랜만에 | 실컷 웃었어요." }
   - { r: acquaintance, t: everyday, s: "궂은일 마다 않고 | 늘 모임 챙겨 주셔서 | 고마워요." }

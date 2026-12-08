@@ -44,7 +44,7 @@ phrases:
   - { r: acquaintance, t: parent, s: "자녀분 결혼을 | 진심으로 축하드려요. | 기쁘시죠?" }
   - { r: acquaintance, t: parent, s: "따님 시집보내시는 날, | 혼주 한복 입으신 모습 | 기대할게요." }
   - { r: acquaintance, t: parent, s: "아드님 결혼 축하드려요. | 좋은 며느리 | 맞으셨네요." }
-  - { r: acquaintance, t: congrats, s: "결혼 진심으로 | 축하드려요. | 행복하게 사세요." }
+  - { r: acquaintance, t: congrats, s: "신혼집 정리 끝나면 | 모임 식구들 | 집들이 초대해 주세요." }
   - { r: acquaintance, t: blessing, s: "두 사람 | 백년해로하며 | 늘 행복하길 바라요." }
   - { r: acquaintance, t: absent, s: "식장에 못 가 | 죄송해요. | 마음으로 축하드려요." }
   - { r: acquaintance, t: parent, s: "아드님 결혼 진심으로 축하드려요.\n모임에서 아이들 어릴 때 이야기 나누던 게 엊그제 같은데 벌써 장가를 보내시네요. 혼주로 바쁘시겠지만 그날 꼭 즐기세요. 저희 모임 식구들 다 같이 갈게요." }
