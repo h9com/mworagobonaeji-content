@@ -10,6 +10,7 @@ images:
   shadow: false
   sub:
   - seollal
+  - tteokguk
   mood: formal
   season: seollal
   comfort: false
@@ -25,6 +26,7 @@ images:
   shadow: false
   sub:
   - seollal
+  - lucky_pouch
   mood: formal
   season: seollal
   comfort: false
@@ -55,6 +57,7 @@ images:
   shadow: false
   sub:
   - seollal
+  - sweets
   mood: formal
   season: seollal
   comfort: false
@@ -70,6 +73,8 @@ images:
   shadow: false
   sub:
   - seollal
+  - gift
+  - thanks
   mood: formal
   season: seollal
   comfort: false
@@ -85,6 +90,8 @@ images:
   shadow: false
   sub:
   - seollal
+  - snow
+  - fruit
   mood: formal
   season: seollal
   comfort: false
@@ -100,6 +107,7 @@ images:
   shadow: false
   sub:
   - seollal
+  - flower
   mood: formal
   season: seollal
   comfort: false
@@ -116,10 +124,14 @@ images:
   sub:
   - morning
   - monday
+  - coffee
   mood: calm
   season: null
   comfort: false
   order: 1
+  defaultText: '월요일 아침이에요
+
+    한 주 힘차게 시작해요'
   placeholder: true
 - id: today-mon-plant-01
   file: today-mon-plant-01.png
@@ -131,10 +143,14 @@ images:
   sub:
   - morning
   - monday
+  - plant
   mood: bright
   season: null
   comfort: false
   order: 2
+  defaultText: '새로운 한 주도
+
+    건강하게 웃으며 보내세요'
   placeholder: true
 - id: today-mon-teapot-01
   file: today-mon-teapot-01.png
@@ -146,10 +162,14 @@ images:
   sub:
   - morning
   - monday
+  - tea
   mood: calm
   season: null
   comfort: false
   order: 3
+  defaultText: '월요일도 반가워요
+
+    좋은 일로 가득한 한 주 되세요'
   placeholder: true
 - id: today-tue-mandarins-01
   file: today-tue-mandarins-01.png
@@ -161,10 +181,14 @@ images:
   sub:
   - morning
   - tuesday
+  - fruit
   mood: bright
   season: null
   comfort: false
   order: 4
+  defaultText: '화요일도 활기차게
+
+    좋은 하루 되세요'
   placeholder: true
 - id: today-tue-tulip-01
   file: today-tue-tulip-01.png
@@ -176,10 +200,15 @@ images:
   sub:
   - morning
   - tuesday
+  - flower
+  - thanks
   mood: bright
   season: null
   comfort: false
   order: 5
+  defaultText: '화요일 아침이에요
+
+    오늘도 반가워요'
   placeholder: true
 - id: today-tue-greentea-01
   file: today-tue-greentea-01.png
@@ -191,10 +220,14 @@ images:
   sub:
   - morning
   - tuesday
+  - tea
   mood: calm
   season: null
   comfort: false
   order: 6
+  defaultText: '차곡차곡 쌓이는 하루
+
+    화요일도 힘내세요'
   placeholder: true
 - id: today-wed-apples-01
   file: today-wed-apples-01.png
@@ -206,10 +239,14 @@ images:
   sub:
   - morning
   - wednesday
+  - fruit
   mood: bright
   season: null
   comfort: false
   order: 7
+  defaultText: '한 주의 한가운데 수요일
+
+    조금만 더 힘내요'
   placeholder: true
 - id: today-wed-curtain-01
   file: today-wed-curtain-01.png
@@ -221,10 +258,14 @@ images:
   sub:
   - morning
   - wednesday
+  - comfort
   mood: calm
   season: null
   comfort: true
   order: 8
+  defaultText: '수요일 아침이에요
+
+    쉬엄쉬엄 가도 괜찮아요'
   placeholder: true
 - id: today-wed-moonjar-01
   file: today-wed-moonjar-01.png
@@ -236,10 +277,14 @@ images:
   sub:
   - morning
   - wednesday
+  - comfort
   mood: calm
   season: null
   comfort: true
   order: 9
+  defaultText: '벌써 수요일이에요
+
+    오늘도 건강하세요'
   placeholder: true
 - id: today-thu-pitcher-01
   file: today-thu-pitcher-01.png
@@ -255,6 +300,9 @@ images:
   season: null
   comfort: false
   order: 10
+  defaultText: '목요일 아침이에요
+
+    좋은 소식 가득하길 바라요'
   placeholder: true
 - id: today-thu-coffee-cookie-01
   file: today-thu-coffee-cookie-01.png
@@ -266,10 +314,15 @@ images:
   sub:
   - morning
   - thursday
+  - coffee
+  - sweets
   mood: calm
   season: null
   comfort: false
   order: 11
+  defaultText: '주말이 코앞이에요
+
+    목요일도 힘내세요'
   placeholder: true
 - id: today-thu-grapes-01
   file: today-thu-grapes-01.png
@@ -281,10 +334,14 @@ images:
   sub:
   - morning
   - thursday
+  - fruit
   mood: calm
   season: null
   comfort: false
   order: 12
+  defaultText: '목요일도 웃으면서
+
+    즐겁게 보내세요'
   placeholder: true
 - id: today-fri-sunflower-01
   file: today-fri-sunflower-01.png
@@ -296,10 +353,15 @@ images:
   sub:
   - morning
   - friday
+  - flower
+  - celebrate
   mood: bright
   season: null
   comfort: false
   order: 13
+  defaultText: '기분 좋은 금요일이에요
+
+    한 주 동안 수고 많으셨어요'
   placeholder: true
 - id: today-fri-twocups-01
   file: today-fri-twocups-01.png
@@ -311,10 +373,14 @@ images:
   sub:
   - morning
   - friday
+  - coffee
   mood: calm
   season: null
   comfort: false
   order: 14
+  defaultText: '금요일 아침이에요
+
+    오늘만 지나면 주말이에요'
   placeholder: true
 - id: today-fri-daisies-01
   file: today-fri-daisies-01.png
@@ -326,10 +392,15 @@ images:
   sub:
   - morning
   - friday
+  - flower
+  - celebrate
   mood: bright
   season: null
   comfort: false
   order: 15
+  defaultText: '신나는 금요일
+
+    좋은 일만 생기세요'
   placeholder: true
 - id: today-sat-picnic-01
   file: today-sat-picnic-01.png
@@ -346,6 +417,9 @@ images:
   season: null
   comfort: false
   order: 16
+  defaultText: '여유로운 토요일 아침이에요
+
+    편안한 주말 보내세요'
   placeholder: true
 - id: today-sat-strawberries-01
   file: today-sat-strawberries-01.png
@@ -358,10 +432,15 @@ images:
   - morning
   - saturday
   - weekend
+  - fruit
+  - celebrate
   mood: bright
   season: null
   comfort: false
   order: 17
+  defaultText: '좋은 아침이에요
+
+    오늘도 웃는 하루 보내세요'
   placeholder: true
 - id: today-sat-lemontree-01
   file: today-sat-lemontree-01.png
@@ -374,10 +453,15 @@ images:
   - morning
   - saturday
   - weekend
+  - fruit
+  - plant
   mood: bright
   season: null
   comfort: false
   order: 18
+  defaultText: '반가운 주말이에요
+
+    푹 쉬시고 즐겁게 보내세요'
   placeholder: true
 - id: today-sun-blanket-01
   file: today-sun-blanket-01.png
@@ -394,6 +478,9 @@ images:
   season: null
   comfort: false
   order: 19
+  defaultText: '느긋한 일요일 아침이에요
+
+    푹 쉬는 하루 되세요'
   placeholder: true
 - id: today-sun-sweetpotato-01
   file: today-sun-sweetpotato-01.png
@@ -410,6 +497,9 @@ images:
   season: null
   comfort: false
   order: 20
+  defaultText: '가족과 함께
+
+    행복한 일요일 보내세요'
   placeholder: true
 - id: today-sun-courtyard-01
   file: today-sun-courtyard-01.png
@@ -426,6 +516,9 @@ images:
   season: null
   comfort: false
   order: 21
+  defaultText: '편안한 일요일 보내시고
+
+    새 한 주도 힘내세요'
   placeholder: true
 - id: today-spring-cherry-01
   file: today-spring-cherry-01.png
@@ -437,10 +530,14 @@ images:
   sub:
   - morning
   - spring
+  - flower
   mood: bright
   season: spring
   comfort: false
   order: 22
+  defaultText: '봄바람처럼 살랑살랑
+
+    기분 좋은 하루 되세요'
   placeholder: true
 - id: today-spring-forsythia-01
   file: today-spring-forsythia-01.png
@@ -452,10 +549,14 @@ images:
   sub:
   - morning
   - spring
+  - flower
   mood: bright
   season: spring
   comfort: false
   order: 23
+  defaultText: '꽃 피는 봄날처럼
+
+    활짝 웃는 하루 보내세요'
   placeholder: true
 - id: today-summer-watermelon-01
   file: today-summer-watermelon-01.png
@@ -468,10 +569,14 @@ images:
   - morning
   - summer
   - hot
+  - fruit
   mood: bright
   season: summer
   comfort: false
   order: 24
+  defaultText: '더운 날씨에 물 많이 드시고
+
+    건강한 하루 보내세요'
   placeholder: true
 - id: today-summer-icedtea-01
   file: today-summer-icedtea-01.png
@@ -484,10 +589,14 @@ images:
   - morning
   - summer
   - hot
+  - tea
   mood: bright
   season: summer
   comfort: false
   order: 25
+  defaultText: '시원한 바람 같은
+
+    하루 되세요'
   placeholder: true
 - id: today-autumn-persimmon-01
   file: today-autumn-persimmon-01.png
@@ -499,10 +608,15 @@ images:
   sub:
   - morning
   - autumn
+  - fruit
+  - persimmon
   mood: calm
   season: autumn
   comfort: false
   order: 26
+  defaultText: '높고 푸른 가을 하늘처럼
+
+    마음도 넉넉한 하루 되세요'
   placeholder: true
 - id: today-autumn-chestnuts-01
   file: today-autumn-chestnuts-01.png
@@ -518,6 +632,9 @@ images:
   season: autumn
   comfort: false
   order: 27
+  defaultText: '단풍처럼
+
+    고운 하루 보내세요'
   placeholder: true
 - id: today-winter-yujacha-01
   file: today-winter-yujacha-01.png
@@ -530,10 +647,14 @@ images:
   - morning
   - winter
   - cold
+  - tea
   mood: calm
   season: winter
   comfort: false
   order: 28
+  defaultText: '따끈한 차 한 잔과 함께
+
+    따뜻한 하루 보내세요'
   placeholder: true
 - id: today-winter-frost-01
   file: today-winter-frost-01.png
@@ -551,6 +672,9 @@ images:
   season: winter
   comfort: false
   order: 29
+  defaultText: '추운 날씨에 따뜻하게 입으시고
+
+    포근한 하루 되세요'
   placeholder: true
 - id: today-rain-raindrops-01
   file: today-rain-raindrops-01.png
@@ -562,10 +686,14 @@ images:
   sub:
   - morning
   - rain
+  - comfort
   mood: calm
   season: null
   comfort: true
   order: 30
+  defaultText: '비 오는 날이에요
+
+    우산 챙기시고 미끄럼 조심하세요'
   placeholder: true
 - id: today-drawn-mandarin-01
   file: today-drawn-mandarin-01.png
@@ -576,10 +704,14 @@ images:
   shadow: false
   sub:
   - any
+  - fruit
   mood: bright
   season: null
   comfort: false
   order: 1
+  defaultText: '상쾌한 아침이에요
+
+    오늘 하루도 힘차게 시작해요'
   placeholder: true
 - id: today-drawn-teacup-01
   file: today-drawn-teacup-01.png
@@ -590,10 +722,14 @@ images:
   shadow: false
   sub:
   - any
+  - tea
   mood: calm
   season: null
   comfort: false
   order: 2
+  defaultText: '따뜻한 차 한 잔처럼
+
+    포근한 하루 되세요'
   placeholder: true
 - id: today-drawn-tulip-01
   file: today-drawn-tulip-01.png
@@ -604,10 +740,15 @@ images:
   shadow: false
   sub:
   - any
+  - flower
+  - thanks
   mood: bright
   season: null
   comfort: false
   order: 3
+  defaultText: '오늘도 건강하게
+
+    좋은 일만 가득하세요'
   placeholder: true
 - id: today-drawn-apple-01
   file: today-drawn-apple-01.png
@@ -618,10 +759,14 @@ images:
   shadow: false
   sub:
   - any
+  - fruit
   mood: bright
   season: null
   comfort: false
   order: 4
+  defaultText: '아침 햇살처럼
+
+    환한 하루 되세요'
   placeholder: true
 - id: today-drawn-persimmon-01
   file: today-drawn-persimmon-01.png
@@ -632,10 +777,15 @@ images:
   shadow: false
   sub:
   - any
+  - fruit
+  - persimmon
   mood: calm
   season: null
   comfort: false
   order: 5
+  defaultText: '반가운 아침 인사 드려요
+
+    오늘도 평안하세요'
   placeholder: true
 - id: today-drawn-camellia-01
   file: today-drawn-camellia-01.png
@@ -646,10 +796,14 @@ images:
   shadow: false
   sub:
   - any
+  - flower
   mood: bright
   season: null
   comfort: false
   order: 6
+  defaultText: '오늘 하루도 무탈하게
+
+    행복하게 보내세요'
   placeholder: true
 - id: today-drawn-coffee-01
   file: today-drawn-coffee-01.png
@@ -660,10 +814,14 @@ images:
   shadow: false
   sub:
   - any
+  - coffee
   mood: calm
   season: null
   comfort: false
   order: 7
+  defaultText: '좋은 사람과
+
+    좋은 하루 보내세요'
   placeholder: true
 - id: today-drawn-plant-01
   file: today-drawn-plant-01.png
@@ -674,10 +832,14 @@ images:
   shadow: false
   sub:
   - any
+  - plant
   mood: calm
   season: null
   comfort: false
   order: 8
+  defaultText: '좋은 아침이에요
+
+    오늘도 웃는 하루 보내세요'
   placeholder: true
 - id: today-drawn-umbrella-01
   file: today-drawn-umbrella-01.png
@@ -692,6 +854,9 @@ images:
   season: null
   comfort: false
   order: 9
+  defaultText: '상쾌한 아침이에요
+
+    오늘 하루도 힘차게 시작해요'
   placeholder: true
 - id: today-drawn-kettle-01
   file: today-drawn-kettle-01.png
@@ -702,10 +867,14 @@ images:
   shadow: false
   sub:
   - any
+  - tea
   mood: calm
   season: null
   comfort: false
   order: 10
+  defaultText: '따뜻한 차 한 잔처럼
+
+    포근한 하루 되세요'
   placeholder: true
 - id: chuseok-hanji-songpyeon-01
   file: chuseok-hanji-songpyeon-01.png
@@ -716,6 +885,7 @@ images:
   shadow: true
   sub:
   - chuseok
+  - songpyeon
   mood: formal
   season: chuseok
   comfort: false
@@ -731,6 +901,7 @@ images:
   shadow: false
   sub:
   - chuseok
+  - fruit
   mood: formal
   season: chuseok
   comfort: false
@@ -746,6 +917,8 @@ images:
   shadow: false
   sub:
   - chuseok
+  - gift
+  - thanks
   mood: formal
   season: chuseok
   comfort: false
@@ -761,6 +934,7 @@ images:
   shadow: true
   sub:
   - chuseok
+  - full_moon
   mood: formal
   season: chuseok
   comfort: false
@@ -776,6 +950,7 @@ images:
   shadow: false
   sub:
   - chuseok
+  - fruit
   mood: formal
   season: chuseok
   comfort: false
@@ -791,6 +966,8 @@ images:
   shadow: false
   sub:
   - chuseok
+  - fruit
+  - persimmon
   mood: formal
   season: chuseok
   comfort: false
@@ -806,6 +983,7 @@ images:
   shadow: true
   sub:
   - chuseok
+  - full_moon
   mood: formal
   season: chuseok
   comfort: false
@@ -821,6 +999,7 @@ images:
   shadow: false
   sub:
   - chuseok
+  - flower
   mood: formal
   season: chuseok
   comfort: false
@@ -836,10 +1015,15 @@ images:
   shadow: false
   sub:
   - spring
+  - flower
+  - thanks
   mood: bright
   season: spring
   comfort: false
   order: 3
+  defaultText: '봄바람처럼 살랑살랑
+
+    기분 좋은 하루 되세요'
   placeholder: true
 - id: today-flower-peony-01
   file: today-flower-peony-01.png
@@ -851,10 +1035,15 @@ images:
   sub:
   - birthday
   - celebrate
+  - flower
+  - thanks
   mood: bright
   season: null
   comfort: false
   order: 4
+  defaultText: '오늘도 건강하게
+
+    좋은 일만 가득하세요'
   placeholder: true
 - id: today-flower-hydrangea-01
   file: today-flower-hydrangea-01.png
@@ -866,10 +1055,15 @@ images:
   sub:
   - rain
   - summer
+  - flower
+  - thanks
   mood: calm
   season: summer
   comfort: false
   order: 5
+  defaultText: '비 오는 날이에요
+
+    우산 챙기시고 미끄럼 조심하세요'
   placeholder: true
 - id: today-flower-cosmos-01
   file: today-flower-cosmos-01.png
@@ -880,10 +1074,14 @@ images:
   shadow: false
   sub:
   - autumn
+  - flower
   mood: bright
   season: autumn
   comfort: false
   order: 6
+  defaultText: '높고 푸른 가을 하늘처럼
+
+    마음도 넉넉한 하루 되세요'
   placeholder: true
 - id: today-flower-camellia-01
   file: today-flower-camellia-01.png
@@ -894,10 +1092,14 @@ images:
   shadow: false
   sub:
   - winter
+  - flower
   mood: calm
   season: winter
   comfort: false
   order: 7
+  defaultText: '추운 날씨에 따뜻하게 입으시고
+
+    포근한 하루 되세요'
   placeholder: true
 - id: xmas-jeongmul-wreath-01
   file: xmas-jeongmul-wreath-01.png
@@ -923,6 +1125,7 @@ images:
   shadow: false
   sub:
   - christmas
+  - candle
   mood: calm
   season: christmas
   comfort: false
@@ -938,6 +1141,7 @@ images:
   shadow: false
   sub:
   - christmas
+  - tea
   mood: calm
   season: christmas
   comfort: false
@@ -953,6 +1157,7 @@ images:
   shadow: false
   sub:
   - christmas
+  - plant
   mood: bright
   season: christmas
   comfort: false
@@ -968,6 +1173,8 @@ images:
   shadow: false
   sub:
   - year_end
+  - tea
+  - snow
   mood: calm
   season: year_end
   comfort: false
@@ -983,6 +1190,8 @@ images:
   shadow: false
   sub:
   - year_end
+  - plant
+  - snow
   mood: calm
   season: year_end
   comfort: false
@@ -1013,6 +1222,7 @@ images:
   shadow: false
   sub:
   - new_year
+  - sunrise
   mood: formal
   season: new_year
   comfort: false
@@ -1028,6 +1238,7 @@ images:
   shadow: false
   sub:
   - new_year
+  - plant
   mood: formal
   season: new_year
   comfort: false
@@ -1073,9 +1284,209 @@ images:
   shadow: false
   sub:
   - dongji
+  - patjuk
   mood: calm
   season: winter
   comfort: false
   order: 16
   holiday: dongji
+  placeholder: true
+- id: parents-jeongmul-carnation-01
+  file: parents-jeongmul-carnation-01.png
+  theme: warm
+  style: jeongmul
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - carnation
+  - flower
+  - thanks
+  mood: bright
+  season: null
+  comfort: false
+  order: 40
+  placeholder: true
+- id: teacher-hanji-carnation-01
+  file: teacher-hanji-carnation-01.png
+  theme: warm
+  style: hanji
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - carnation
+  - flower
+  - thanks
+  mood: formal
+  season: null
+  comfort: false
+  order: 17
+  placeholder: true
+- id: birthday-jeongmul-cake-01
+  file: birthday-jeongmul-cake-01.png
+  theme: warm
+  style: jeongmul
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - cake
+  - birthday
+  - celebrate
+  mood: bright
+  season: null
+  comfort: false
+  order: 41
+  placeholder: true
+- id: hwangap-hanji-ricecake-01
+  file: hwangap-hanji-ricecake-01.png
+  theme: warm
+  style: hanji
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - cake
+  - birthday
+  - celebrate
+  mood: formal
+  season: null
+  comfort: false
+  order: 18
+  placeholder: true
+- id: wedding-flower-bouquet-01
+  file: wedding-flower-bouquet-01.png
+  theme: warm
+  style: flower
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - bouquet
+  - flower
+  - celebrate
+  mood: bright
+  season: null
+  comfort: false
+  order: 8
+  placeholder: true
+- id: celebrate-flower-bouquet-01
+  file: celebrate-flower-bouquet-01.png
+  theme: warm
+  style: flower
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - celebrate
+  - bouquet
+  - flower
+  mood: bright
+  season: null
+  comfort: false
+  order: 9
+  placeholder: true
+- id: thanks-jeongmul-letter-01
+  file: thanks-jeongmul-letter-01.png
+  theme: warm
+  style: jeongmul
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - letter
+  - thanks
+  mood: calm
+  season: null
+  comfort: false
+  order: 42
+  placeholder: true
+- id: thanks-hanji-letter-01
+  file: thanks-hanji-letter-01.png
+  theme: warm
+  style: hanji
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - letter
+  - thanks
+  mood: formal
+  season: null
+  comfort: false
+  order: 19
+  placeholder: true
+- id: comfort-jeongmul-window-01
+  file: comfort-jeongmul-window-01.png
+  theme: warm
+  style: jeongmul
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - comfort
+  - tea
+  mood: calm
+  season: null
+  comfort: true
+  order: 43
+  placeholder: true
+- id: home-jeongmul-plant-01
+  file: home-jeongmul-plant-01.png
+  theme: warm
+  style: jeongmul
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - plant
+  - home
+  mood: bright
+  season: null
+  comfort: false
+  order: 44
+  placeholder: true
+- id: cheer-jeongmul-sprout-01
+  file: cheer-jeongmul-sprout-01.png
+  theme: warm
+  style: jeongmul
+  textArea: bottom
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - sprout
+  - sunrise
+  - plant
+  mood: bright
+  season: null
+  comfort: false
+  order: 45
+  placeholder: true
+- id: welcome-jeongmul-twocoffee-01
+  file: welcome-jeongmul-twocoffee-01.png
+  theme: warm
+  style: jeongmul
+  textArea: top
+  textColor: '#1C1C1E'
+  shadow: false
+  sub:
+  - any
+  - welcome
+  - coffee
+  - flower
+  mood: bright
+  season: null
+  comfort: false
+  order: 46
   placeholder: true

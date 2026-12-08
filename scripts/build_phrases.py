@@ -150,6 +150,15 @@ def main(check_only=False):
                 if any(p["occasion"] == oc and p["relation"] == r for p in phrases):
                     tips.append({"occasion": oc, "relation": r, "text": t["text"]})
 
+    # imageSub 낱말 검사(2026-12-08 개발방 요청): 앱은 문구의 imageSub와 배경 sub가 정확히 같은 낱말일 때만 맞춰 고른다
+    img_meta = ROOT / "src" / "images.yaml"
+    if img_meta.is_file():
+        img_subs = {s for im in (yaml.safe_load(img_meta.read_text(encoding="utf-8")) or {}).get("images", []) for s in im.get("sub") or []}
+        for o in occ:
+            for s in o.get("imageSub") or []:
+                if s not in img_subs:
+                    errors.append(f"_occasions.yaml {o['id']}: imageSub '{s}'를 쓰는 배경이 없음 (images.yaml sub에 있는 낱말만)")
+
     # 비슷한 문구 검사(2026-12-08 현식 요청 "글들이 너무 비슷비슷"): 같은 날·관계·길이·말투 안에서
     # (2차 날도 검사) 글자 유사도 0.6 이상이면 경고. 새로 쓸 때 다른 상황·소재로 바꾼다.
     import difflib
