@@ -245,28 +245,31 @@ def main() -> int:
             if f.is_file():
                 shutil.copyfile(f, root / f.name)
 
-    # 콘텐츠 버전·변경 내역(2026-12-08 현식 요청): 앱이 버전으로 새 데이터를 알아채고, 설정에서 무엇이 바뀌었는지 보여 준다
-    content_version, changelog = 0, []
+    # 콘텐츠 버전·변경 내역(2026-12-08 현식 요청): 앱이 contentVersion으로 새 데이터를 알아채고(바뀐 파일만 sha256로 받음),
+    # 설정에서 무엇이 바뀌었는지 changelog로 보여 준다. 형식은 개발방과 맞춤:
+    # "contentVersion": "2026.12.08", "changelog": [{"date": "2026-12-08", "changes": ["한 줄", ...]}] (최신이 위)
+    content_version, changelog = None, []
     if (src / "changelog.yaml").is_file():
-        entries = load_yaml(src / "changelog.yaml").get("changelog") or []
         prev = None
-        for i, e in enumerate(entries):
+        for i, e in enumerate(load_yaml(src / "changelog.yaml").get("changelog") or []):
             where = f"changelog[{i}]"
-            if not isinstance(e.get("version"), int): raise BuildError(f"{where}: version은 정수")
-            if prev is not None and e["version"] >= prev: raise BuildError(f"{where}: version은 위로 갈수록 커야 함")
-            if not e.get("items"): raise BuildError(f"{where}: items 비어 있음")
-            prev = e["version"]
-            changelog.append({"version": e["version"], "date": str(e["date"]), "title": e.get("title", ""),
-                              "items": [str(x) for x in e["items"]]})
+            d = str(e.get("date", ""))
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d): raise BuildError(f"{where}: date는 YYYY-MM-DD")
+            ver = str(e.get("version") or d.replace("-", "."))
+            if prev is not None and ver >= prev: raise BuildError(f"{where}: 위 항목보다 version이 작아야 함(최신이 위)")
+            if not e.get("changes"): raise BuildError(f"{where}: changes 비어 있음")
+            prev = ver
+            changelog.append({"version": ver, "date": d, "changes": [str(x) for x in e["changes"]]})
         if changelog:
             content_version = changelog[0]["version"]
         changelog = changelog[:20]
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     manifest = {
-        "schema": SCHEMA,
-        "contentVersion": content_version,
+        "contentVersion": content_version or generated_at,
         "changelog": changelog,
-        "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "schema": SCHEMA,
+        "generatedAt": generated_at,
         "minAppVersion": 1,
         "assetBaseUrl": args.base_url.rstrip("/") + "/v1/img/" if args.base_url else "img/",
         "packs": manifest_packs,

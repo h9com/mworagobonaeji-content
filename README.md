@@ -26,7 +26,7 @@ public/       빌드 결과 (커밋하지 않음, Actions가 생성)
 1. `src/`를 고쳐서 push (또는 PR).
 2. Actions "콘텐츠 검증·배포"가 검증 → WebP 변환 → `public/v1/*.json` 생성. main이면 Pages에 배포.
 3. 앱은 하루 1회 `manifest.json`을 확인하고 바뀐 팩만 받습니다.
-4. 바뀐 내용은 `src/changelog.yaml` 맨 위에 항목을 더해 적습니다(version +1). manifest의 `contentVersion`·`changelog`로 나가서 앱 설정의 업데이트 내역에 보입니다.
+4. 바뀐 내용은 `src/changelog.yaml` 맨 위에 날짜와 changes를 더해 적습니다. manifest의 `contentVersion`·`changelog`로 나가서 앱 설정의 업데이트 내역에 보입니다.
 
 로컬 확인: `pip install pyyaml pillow && python3 scripts/build.py`
 

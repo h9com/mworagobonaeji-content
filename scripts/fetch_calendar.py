@@ -23,13 +23,17 @@ OPERATIONS = {
 }
 # 우리 문구·시즌팩 occasion id와 잇는 표. 천문연 dateName 기준.
 OCCASION_BY_NAME = {
-    "1월1일": "newyear",
+    "1월1일": "new_year",
     "설날": "seollal",
     "추석": "chuseok",
     "어버이날": "parents_day",
     "스승의날": "teachers_day",
     "기독탄신일": "christmas",
     "정월대보름": "daeboreum",
+    "초복": "boknal",
+    "중복": "boknal",
+    "말복": "boknal",
+    "어린이날": "childrens_day",
     "동지": "dongji",
     "입춘": "ipchun",
 }
