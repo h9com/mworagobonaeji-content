@@ -486,7 +486,37 @@
    "group": "care",
    "category": "care",
    "calendarKey": null,
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "gift",
+     "name": "선물 잘 받았어요"
+    },
+    {
+     "id": "help",
+     "name": "도와줘서 고마워요"
+    },
+    {
+     "id": "comfort",
+     "name": "힘들 때 곁에 있어 줘서"
+    },
+    {
+     "id": "work",
+     "name": "일로 신세 졌어요"
+    },
+    {
+     "id": "meal",
+     "name": "대접·식사 감사"
+    },
+    {
+     "id": "everyday",
+     "name": "늘 고마운 마음"
+    },
+    {
+     "id": "late",
+     "name": "늦게 전하는 감사"
+    }
+   ]
   },
   {
    "id": "cheer",
@@ -23831,7 +23861,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 보내 주신 반찬 잘 받았어요.\n아이들이 너무 잘 먹어요. 감사해요.",
+   "text": "{name} 보내 주신 반찬\n아이들이 하루 만에\n다 먹었어요. 감사해요.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
@@ -23845,7 +23876,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 챙겨 주셔서 고마워요.\n말로 다 못 해도 마음은 늘 감사해요.",
+   "text": "{name} 아이 봐 주셔서\n오늘 일 잘 마쳤어요.\n정말 감사해요.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -23856,24 +23888,11 @@
    "id": "ph_thanks_parents_03",
    "occasion": "thanks",
    "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 보내 준 거 잘 받았어.\n고마워, 잘 먹을게.\n엄마도 밥 잘 챙겨 먹어.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_thanks_parents_04",
-   "occasion": "thanks",
-   "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 감사해요.\n말로 다 못 해도\n마음은 늘 그래요.",
+   "text": "{name} 늘 아무 말 없이\n뒤에서 버텨 주셔서\n고마워요.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
@@ -23881,32 +23900,41 @@
    "order": 3
   },
   {
-   "id": "ph_thanks_parents_05",
-   "occasion": "thanks",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 보내 주신 김치\n잘 먹을게요.\n덕분에 한 달은 든든해요.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_thanks_parents_06",
+   "id": "ph_thanks_parents_04",
    "occasion": "thanks",
    "relation": "parents",
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 엄마 덕분에 살았어.\n고마워. 다음엔\n내가 맛있는 거 살게.",
+   "text": "{name} 엄마 목소리 들으니까\n힘이 나.\n전화 받아 줘서 고마워.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 7
+   "order": 6
+  },
+  {
+   "id": "ph_thanks_parents_05",
+   "occasion": "thanks",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마, 보내 주신 김장 김치 잘 받았어요.\n해마다 허리 아프시다면서도 저희 몫까지 다 챙겨 주셔서 받을 때마다 마음이 뭉클해요. 내년엔 꼭 같이 가서 도울게요. 정말 감사해요.",
+   "topic": "gift",
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_parents_06",
+   "occasion": "thanks",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 아빠, 이사 도와주셔서 정말 감사해요.\n무거운 거 들지 마시라고 그렇게 말씀드렸는데 결국 책장까지 다 옮기셨죠. 허리 괜찮으세요? 덕분에 새집 정리가 하루 만에 끝났어요.",
+   "topic": "help",
+   "order": 2
   },
   {
    "id": "ph_thanks_parents_07",
@@ -23915,8 +23943,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 보내 주신 반찬 잘 받았어요.\n아이들이 할머니 반찬이 제일 맛있다고 밥을 두 그릇씩 먹어요. 바쁜 저희 생각해서 매번 이렇게 챙겨 주셔서 정말 감사해요. 다음엔 무거운 거 들지 마시고 제가 가지러 갈게요.",
-   "order": 1
+   "text": "{name} 엄마 아빠, 갑자기 생각나서 연락드려요.\n요즘 아이 학원비를 내다 보니 문득 두 분이 저희 셋 대학 등록금을 어떻게 다 마련하셨을까 싶더라고요. 그땐 당연하게 받았던 것들이 이제야 얼마나 큰 희생이었는지 알겠어요.\n늦었지만 꼭 말씀드리고 싶었어요. 정말 감사해요. 그리고 사랑해요.",
+   "topic": "late",
+   "order": 3
   },
   {
    "id": "ph_thanks_parents_08",
@@ -23924,58 +23953,24 @@
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 이번에 아이 아플 때 와 주셔서 정말 감사했어요.\n회사에 급한 일이 겹쳐 어쩔 줄 모를 때 엄마가 와 주셔서 얼마나 든든했는지 몰라요. 덕분에 아이도 금방 나았어요. 주말에 맛있는 거 사 들고 갈게요.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 회사 일로 힘들다고\n했더니 바로 반찬\n보내 주셨죠. 고마워요.",
+   "topic": "comfort",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 4
   },
   {
    "id": "ph_thanks_parents_09",
    "occasion": "thanks",
    "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 아빠, 차 봐 줘서 고마워.\n정비소 갔으면 돈도 많이 들고 하루 종일 걸렸을 텐데 아빠 덕분에 금방 해결했어. 역시 아빠밖에 없다. 다음에 갈 때 아빠 좋아하는 막걸리 사 갈게.",
-   "order": 3
-  },
-  {
-   "id": "ph_thanks_parents_10",
-   "occasion": "thanks",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 엄마 아빠, 늘 고맙다는 말을 제대로 못 한 것 같아 오늘은 꼭 전하고 싶어요.\n이번에 이사하면서 두 분이 며칠씩 와서 짐 싸고 정리하는 걸 도와주셨죠. 허리 아프신데도 쉬지 않고 움직이시는 모습을 보면서 감사하고 또 죄송했어요. 제가 이 나이가 되도록 여전히 두 분께 기대고 있다는 생각에 마음이 먹먹하기도 했어요.\n덕분에 새집에서 잘 지내고 있어요. 다음 달에 꼭 집들이 겸 모실게요. 사랑해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_parents_11",
-   "occasion": "thanks",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 엄마, 오늘 전화 고마웠어요.\n요즘 회사 일로 많이 지쳐서 아무 말도 하기 싫었는데, 엄마 목소리 듣고 밥은 잘 먹고 다니냐는 말 한마디에 괜히 눈물이 나더라고요. 나이가 들어도 힘들 때 제일 먼저 생각나는 건 역시 엄마예요.\n걱정하실까 봐 괜찮은 척했지만 사실 큰 위로가 됐어요. 이번 주말에 아이들 데리고 갈게요. 엄마가 해 주는 된장찌개 먹고 싶어요. 늘 고마워요.",
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_parents_12",
-   "occasion": "thanks",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 엄마 아빠, 이번에 정말 감사했어요.\n남편 회사 일이 어려워져서 저희 형편이 힘들 때, 아무것도 묻지 않고 조용히 도와주셨잖아요. 그때는 죄송한 마음에 제대로 고맙다는 말도 못 하고 울기만 했던 것 같아요. 두 분도 넉넉하지 않으신 걸 알기에 더 마음이 아팠어요.\n덕분에 다시 자리를 잡아 가고 있어요. 꼭 갚을게요. 무엇보다 늘 믿고 기다려 주셔서 감사해요. 사랑해요.",
-   "order": 3
-  },
-  {
-   "id": "ph_thanks_parents_13",
-   "occasion": "thanks",
-   "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 엄마 아빠, 늘 고마워요.\n주말에 전화할게요.\n밥 잘 챙겨 드세요.",
+   "text": "{name} 주말에 해 주신\n갈비찜 생각이\n아직도 나요. 감사해요.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
@@ -23989,26 +23984,28 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 보내 주신 것 잘 받았습니다.\n늘 챙겨 주셔서 감사합니다.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_wife_parents_02",
-   "occasion": "thanks",
-   "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 아이들 봐 주셔서 정말 감사했습니다.\n덕분에 한숨 돌렸습니다.",
+   "text": "{name} 보내 주신 과일\n잘 받았습니다.\n늘 감사합니다.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
    ],
    "order": 3
+  },
+  {
+   "id": "ph_thanks_wife_parents_02",
+   "occasion": "thanks",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이들 봐 주셔서\n저희 부부가\n큰 힘을 얻었어요.",
+   "topic": "help",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 1
   },
   {
    "id": "ph_thanks_wife_parents_03",
@@ -24017,12 +24014,13 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 챙겨 주셔서 감사해요.\n덕분에 저희 가족이\n든든하게 지내요.",
+   "text": "{name} 장모님 밥상은\n언제 먹어도\n최고예요. 잘 먹었습니다.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 1
+   "order": 2
   },
   {
    "id": "ph_thanks_wife_parents_04",
@@ -24031,7 +24029,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 깊이 감사드립니다.\n베풀어 주신 마음\n잊지 않겠습니다.",
+   "text": "{name} 늘 저를 아들처럼\n챙겨 주셔서\n진심으로 감사합니다.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
@@ -24042,41 +24041,38 @@
    "id": "ph_thanks_wife_parents_05",
    "occasion": "thanks",
    "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "medium",
-   "text": "{name} 보내 주신 반찬 잘 받았어요.\n장모님 손맛 덕분에 이번 주 내내 아이들이 밥을 잘 먹었어요. 늘 이렇게 챙겨 주셔서 정말 감사해요. 다음 주말에 찾아뵐 때 장모님 좋아하시는 것 사 갈게요.",
-   "order": 1
+   "text": "{name} 장인어른, 이번 이직 문제로 고민할 때 긴 시간 이야기를 들어 주시고 조언해 주셔서 감사했습니다.\n덕분에 마음을 정할 수 있었습니다. 새 회사에서 잘 자리 잡겠습니다.",
+   "topic": "help",
+   "order": 2
   },
   {
    "id": "ph_thanks_wife_parents_06",
    "occasion": "thanks",
    "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 이번에 아이들을 돌봐 주셔서 진심으로 감사드립니다.\n갑자기 출장이 잡혀 막막했는데 흔쾌히 와 주셔서 마음 놓고 다녀올 수 있었습니다. 늘 받기만 하는 것 같아 죄송한 마음입니다. 곧 찾아뵙겠습니다.",
-   "order": 3
+   "text": "{name} 장모님, 아이 입학 선물로 보내 주신 책가방 잘 받았어요.\n아이가 매일 메고 거울 앞에 서 있어요. 할머니가 사 준 가방이라고 친구들한테 자랑할 거래요. 감사합니다.",
+   "topic": "gift",
+   "order": 1
   },
   {
    "id": "ph_thanks_wife_parents_07",
    "occasion": "thanks",
    "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 장인어른, 이번에 이사 도와주셔서 정말 감사했어요.\n무거운 짐까지 직접 옮겨 주시고 며칠 동안 집 정리까지 해 주셔서 얼마나 든든했는지 몰라요. 그런데 허리가 아프시다고 들어서 마음이 쓰였어요. 무리하신 것 같아 죄송해요.\n저희는 덕분에 새집에서 잘 지내고 있어요. 아이들도 새 방이 생겼다고 무척 좋아해요. 다음 달에 두 분 모셔서 제대로 대접해 드릴게요. 늘 건강하세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_wife_parents_08",
-   "occasion": "thanks",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 장모님, 이번에 아이들 방학 동안 맡아 주셔서 정말 감사해요.\n두 분 덕분에 아이들이 시골에서 마음껏 뛰어놀고 왔어요. 얼굴이 까맣게 탔는데도 할머니 집이 최고라며 또 가고 싶대요. 주말에 찾아뵐게요.",
-   "order": 2
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 아내가 아플 때\n와서 돌봐 주셔서\n정말 감사했습니다.",
+   "topic": "comfort",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
   },
   {
    "id": "ph_thanks_husband_parents_01",
@@ -24085,7 +24081,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 보내 주신 반찬 정말 맛있게 먹었어요.\n감사해요.",
+   "text": "{name} 보내 주신 반찬\n잘 받았어요.\n늘 감사해요, 어머님.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
@@ -24099,7 +24096,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 아이들 봐 주셔서 감사해요.\n덕분에 큰 도움이 됐어요.",
+   "text": "{name} 제가 아플 때\n아이들 챙겨 주셔서\n정말 감사했어요.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24113,7 +24111,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 어머님, 늘 감사해요.\n보내 주신 반찬 덕분에\n아이들이 잘 먹어요.",
+   "text": "{name} 어머님 된장찌개\n아이들이 또\n먹고 싶대요.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
@@ -24127,7 +24126,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 보내 주신 것\n잘 받았어요.\n늘 챙겨 주셔서 감사해요.",
+   "text": "{name} 늘 제 편 들어 주셔서\n감사해요.\n친정 같아요.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
@@ -24141,38 +24141,35 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 어머님, 보내 주신 김장 김치 잘 받았어요.\n해마다 저희 몫까지 챙겨 주시느라 얼마나 힘드셨을지 생각하면 죄송해요. 올해는 바빠서 김장하는 날 가서 돕지도 못했네요. 내년엔 꼭 일찍 가서 도울게요. 정말 감사해요.",
+   "text": "{name} 어머님, 이번 주 아이 방학 동안 봐 주셔서 정말 감사해요.\n제가 출장 가 있는 동안 아이들이 할머니 집에서 너무 즐거웠대요. 덕분에 일에 집중할 수 있었어요. 다음 주말에 맛있는 거 사 들고 갈게요.",
+   "topic": "help",
    "order": 1
   },
   {
    "id": "ph_thanks_husband_parents_06",
    "occasion": "thanks",
    "relation": "husband_parents",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 아버님, 이번에 많이 도와주셔서 진심으로 감사드립니다.\n아이 학교 문제로 고민이 많았는데 아버님께서 차분하게 이야기 들어 주시고 좋은 말씀 해 주셔서 마음이 한결 가벼워졌습니다. 늘 든든하게 계셔 주셔서 감사합니다.",
-   "order": 3
+   "text": "{name} 어머님, 결혼하고 지금까지 제대로 감사 인사를 드린 적이 없는 것 같아서요.\n첫아이 낳고 몸조리할 때 매일 미역국 끓여 오시던 거, 제가 일 다시 시작할 때 아이 맡아 주신 거 다 기억해요. 그 덕분에 지금의 제가 있어요. 정말 감사해요.",
+   "topic": "late",
+   "order": 2
   },
   {
    "id": "ph_thanks_husband_parents_07",
    "occasion": "thanks",
    "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 어머님 아버님, 이번에 정말 감사했어요.\n제가 수술하고 회복하는 동안 아이들 등하원부터 식사까지 다 챙겨 주시고, 집안일까지 도맡아 해 주셔서 마음 편히 쉴 수 있었어요. 몸은 아팠지만 두 분 덕분에 마음은 참 따뜻했어요.\n결혼하고 나서 늘 딸처럼 대해 주셨는데, 이번에 그 마음을 다시 한번 깊이 느꼈어요. 이제 많이 좋아졌으니 걱정 마세요. 곧 아이들이랑 찾아뵙고 맛있는 것 대접할게요. 정말 감사해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_husband_parents_08",
-   "occasion": "thanks",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 어머님, 이번에 아이 생일상 차려 주셔서 정말 감사해요.\n제가 바빠서 제대로 준비를 못 했는데 어머님 덕분에 아이가 정말 행복한 생일을 보냈어요. 아이가 할머니가 해 준 잡채가 제일 맛있었대요.",
-   "order": 2
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 아버님께서 손수 기르신\n쌀과 채소\n감사히 먹겠습니다.",
+   "topic": "gift",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
   },
   {
    "id": "ph_thanks_siblings_01",
@@ -24181,7 +24178,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 이번에 정말 고마웠어요.\n덕분에 큰 힘이 됐어요.",
+   "text": "{name} 급할 때\n조카들 봐 줘서\n정말 고마웠어요.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24195,7 +24193,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 먼저 챙겨 줘서\n고마워요.\n다음엔 내가 챙길게요.",
+   "text": "{name} 부모님 일\n늘 먼저 챙겨 줘서\n고마워요.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
@@ -24206,15 +24205,16 @@
    "id": "ph_thanks_siblings_03",
    "occasion": "thanks",
    "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
-   "text": "{name} 이번에 정말 고마웠어요.\n덕분에 한숨 돌렸어요.\n밥 한번 살게요.",
+   "text": "{name} 보내 준 선물\n잘 받았어.\n딱 필요했던 거야.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 3
+   "order": 5
   },
   {
    "id": "ph_thanks_siblings_04",
@@ -24223,12 +24223,13 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 덕분에 살았다.\n고마워. 이번 주에\n맛있는 거 사 줄게.",
+   "text": "{name} 힘들 때\n아무것도 안 묻고 와 줘서\n고마웠어.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 4
+   "order": 6
   },
   {
    "id": "ph_thanks_siblings_05",
@@ -24237,7 +24238,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 이번에 부모님 병원 모시고 가 줘서 정말 고마워요.\n나는 회사 일 때문에 못 가서 계속 마음에 걸렸는데, 덕분에 검사 잘 받으셨다니 안심이 돼요. 다음번엔 내가 꼭 모시고 갈게요. 늘 먼저 나서 줘서 고마워요.",
+   "text": "{name} 언니, 이번에 엄마 병원 다니실 때 거의 매일 모시고 다녀 줘서 정말 고마워요.\n저는 멀리 산다는 핑계로 전화만 했는데 언니가 다 했잖아요. 다음 달부터는 주말마다 내가 내려갈게요.",
+   "topic": "help",
    "order": 1
   },
   {
@@ -24247,7 +24249,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 이번에 애들 봐 줘서 진짜 고마웠어.\n갑자기 일이 생겨서 막막했는데 네가 흔쾌히 와 줘서 살았다. 조카들도 이모랑 노는 게 제일 재밌었대. 다음에 맛있는 거 내가 쏠게.",
+   "text": "{name} 형, 회사 그만두고 힘들 때 아무것도 묻지 않고 술 한잔 사 줘서 고마웠어.\n그때 형이 '너는 뭘 해도 잘할 거다'라고 해 준 말이 지금까지 큰 힘이 돼. 이제 자리 잡았으니까 다음엔 내가 살게.",
+   "topic": "comfort",
    "order": 2
   },
   {
@@ -24256,19 +24259,249 @@
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 늘 고맙다는 말을 제대로 못 한 것 같아 이번엔 꼭 전하고 싶었어요.\n부모님 연세가 드시면서 병원 다니실 일이 많아졌는데, 가까이 산다는 이유로 거의 모든 걸 혼자 챙기고 있잖아요. 나는 멀리 있다는 핑계로 전화 몇 통 하는 게 전부라 늘 미안했어요.\n힘든 내색 한 번 안 하고 오히려 나한테 걱정 말라고 해 줘서 더 고맙고 미안해요. 앞으로는 내가 더 자주 내려가서 같이 챙길게요. 혼자 너무 애쓰지 말아요.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 언니네 집 저녁은\n언제 먹어도\n엄마 밥 같아요.",
+   "topic": "meal",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 3
   },
   {
    "id": "ph_thanks_siblings_08",
    "occasion": "thanks",
    "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 어릴 때 나 대신\n혼나 줬던 거\n이제야 고마워요.",
+   "topic": "late",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_thanks_spouse_01",
+   "occasion": "thanks",
+   "relation": "spouse",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 이번에 진짜 고마웠어.\n내가 아파서 입원했을 때 회사 휴가까지 내고 와서 며칠 동안 애들 챙겨 주고, 병원에도 매일 들러 줬잖아. 그때는 아파서 정신이 없어서 고맙다는 말도 제대로 못 했던 것 같아. 형제가 이렇게 든든한 거구나 그때 처음 느꼈다.\n이제 다 나았으니까 걱정하지 마. 다음 달에 맛있는 거 사 들고 갈게. 조카들한테도 고맙다고 전해 줘.\n늘 고마워요. 정말로요.",
+   "length": "short",
+   "text": "{name} 매일 아침\n내 커피까지 내려 줘서\n고마워, 여보.",
+   "topic": "everyday",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_spouse_02",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 내가 아플 때\n애들 다 챙겨 줘서\n정말 고마웠어.",
+   "topic": "help",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
    "order": 2
+  },
+  {
+   "id": "ph_thanks_spouse_03",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 회사 일로 힘들 때\n아무 말 없이\n안아 줘서 고마워.",
+   "topic": "comfort",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_thanks_spouse_04",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘 저녁\n정말 맛있었어.\n고마워, 여보.",
+   "topic": "meal",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_thanks_spouse_05",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 오늘 갑자기 고맙다는 말이 하고 싶어서.\n아침마다 애들 깨우고, 도시락 싸고, 출근하는 나까지 챙기는 거 당연한 게 아닌데 내가 너무 당연하게 받았던 것 같아. 늘 고마워.",
+   "topic": "everyday",
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_spouse_06",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님 병원 일정\n같이 챙겨 줘서\n고마워요.",
+   "topic": "help",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_thanks_spouse_07",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 지난번에 내가 짜증 냈을 때 그냥 들어 줘서 고마웠어.\n그날 회사에서 안 좋은 일이 있었는데 당신한테 화풀이한 것 같아서 미안했어. 당신은 늘 내 편이었는데. 고마워, 그리고 미안해.",
+   "topic": "late",
+   "order": 2
+  },
+  {
+   "id": "ph_thanks_spouse_08",
+   "occasion": "thanks",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 깜짝 선물\n너무 고마워.\n당신 센스 최고야.",
+   "topic": "gift",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_thanks_children_01",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 설거지 도와줘서\n고마워. 엄마가\n오늘 조금 쉬었어.",
+   "topic": "help",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_children_02",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 아침마다\n웃으며 인사해 줘서\n엄마는 하루가 즐거워.",
+   "topic": "everyday",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_thanks_children_03",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 네가 그려 준 그림\n엄마 책상에\n붙여 놨어. 고마워.",
+   "topic": "gift",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_thanks_children_04",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 엄마 힘들어 보인다고\n안아 줘서 고마워.\n다 나았어.",
+   "topic": "comfort",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_thanks_children_05",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 동생 잘 챙겨 줘서\n고마워. 너 덕분에\n엄마가 든든해.",
+   "topic": "help",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_thanks_children_06",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 첫 월급으로 사 준 내복, 아빠가 매일 입고 출근한다.\n네가 벌써 이렇게 커서 엄마 아빠를 챙기다니 믿기지 않아. 고맙다, 우리 아들. 너도 너 자신부터 꼭 챙겨.",
+   "topic": "gift",
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_children_07",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 할머니 아프셨을 때 주말마다 병원에 같이 가 줘서 정말 고마웠어.\n시험 기간인데도 할머니 손 잡아 드리던 네 모습 보면서 엄마가 많이 배웠어. 넌 정말 따뜻한 사람이야.",
+   "topic": "comfort",
+   "order": 2
+  },
+  {
+   "id": "ph_thanks_children_08",
+   "occasion": "thanks",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 사랑하는 우리 딸.\n요즘 엄마가 회사 일로 늦게 들어오는 날이 많았지. 그런데도 한 번도 불평하지 않고 동생 숙제까지 봐 주고 있었다는 걸 알았어. 엄마가 해야 할 일을 네가 대신하고 있었더라. 고맙고, 미안했어.\n이번 주말엔 엄마가 온전히 너랑 시간을 보낼게. 가고 싶다던 곳 다 가 보자. 넌 엄마의 자랑이야.",
+   "topic": "everyday",
+   "order": 3
   },
   {
    "id": "ph_thanks_friend_01",
@@ -24277,7 +24510,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 이번에 진짜 고마웠다.\n다음엔 내가 살게.",
+   "text": "{name} 이사\n하루 종일 도와줘서\n고맙다.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24291,7 +24525,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 네 덕분에 힘냈다.\n고마워, 친구야.",
+   "text": "{name} 힘들 때\n연락해 줘서\n고마웠다.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
@@ -24305,7 +24540,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 진짜\n고맙다.\n이 은혜 안 잊는다.",
+   "text": "{name} 선물\n잘 받았다.\n센스 있네.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
@@ -24319,7 +24555,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 네 덕분이다.\n고마워.\n밥 한번 살게.",
+   "text": "{name} 어제 술값\n다음엔\n내가 낸다.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
@@ -24333,7 +24570,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 다음엔\n내가 쏠게.\n오늘 고마웠다.",
+   "text": "{name} 너 같은 친구\n있다는 게\n내 복이다.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
@@ -24347,7 +24585,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 이번에 진짜 고마웠다.\n급하게 부탁했는데 싫은 소리 한마디 없이 바로 도와줘서 큰 힘이 됐어. 역시 힘들 때 생각나는 건 너밖에 없다. 다음에 밥 한번 크게 살게.",
+   "text": "{name} 아버지 장례 때 사흘 내내 와서 자리 지켜 줘서 정말 고마웠다.\n그때는 정신이 없어서 제대로 인사도 못 했다. 너 아니었으면 못 버텼을 거다. 평생 잊지 않을게.",
+   "topic": "help",
    "order": 1
   },
   {
@@ -24357,7 +24596,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 어제 이야기 들어 줘서 고마워.\n요즘 이것저것 쌓여서 속이 답답했는데 너랑 이야기하고 나니까 좀 풀렸어. 괜히 늦게까지 붙잡아서 미안하다. 다음엔 내가 네 얘기 들어 줄게.",
+   "text": "{name} 회사 그만두고 몇 달 쉬는 동안 다들 연락이 뜸했는데 너만 한 달에 한 번씩 밥 먹자고 불러 줬잖아.\n그게 얼마나 큰 힘이 됐는지 몰라. 고맙다, 친구야.",
+   "topic": "comfort",
    "order": 2
   },
   {
@@ -24366,9 +24606,14 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 보내 준 선물 잘 받았어.\n별것 아닌 날인데 이렇게 챙겨 주니까 괜히 뭉클하더라. 바쁜 와중에 생각해 줘서 고맙다. 조만간 얼굴 보자. 다음엔 내가 맛있는 거 살게.",
-   "order": 3
+   "length": "short",
+   "text": "{name} 소개해 준 거래처\n덕분에\n일 잘 풀렸다.",
+   "topic": "work",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 6
   },
   {
    "id": "ph_thanks_friend_09",
@@ -24376,9 +24621,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 이번에 진짜 고마웠다, 친구야.\n회사 그만두고 한동안 막막했을 때 네가 아는 사람 연결해 주고, 이력서까지 봐 주고, 면접 전날엔 전화로 응원까지 해 줬잖아. 그때는 경황이 없어서 제대로 고맙다는 말도 못 했던 것 같아.\n덕분에 새 회사에서 잘 적응하고 있어. 너 아니었으면 아직도 헤매고 있었을 거야. 살면서 이런 친구 하나 있다는 게 얼마나 큰 복인지 새삼 느낀다. 이번 주말에 내가 제대로 한턱낼게.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 오래전 일인데 갑자기 생각나서 연락한다.\n대학 때 등록금 모자라서 휴학하려고 할 때 네가 아르바이트비 털어서 빌려줬던 거 기억하냐. 갚긴 했지만 그 마음은 한 번도 제대로 고맙다고 못 했다. 늦었지만 정말 고맙다.",
+   "topic": "late",
+   "order": 3
   },
   {
    "id": "ph_thanks_friend_10",
@@ -24386,19 +24632,14 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 이사할 때 와서 도와줘서 진짜 고마웠다.\n주말에 쉬고 싶었을 텐데 아침 일찍 와서 하루 종일 짐 날라 줬잖아. 허리 괜찮냐? 집 정리 끝나면 집들이 겸 제대로 대접할게. 꼭 와라.",
-   "order": 4
-  },
-  {
-   "id": "ph_thanks_friend_11",
-   "occasion": "thanks",
-   "relation": "friend",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 아버지 입원하셨을 때 병문안 와 줘서 고마웠어.\n바쁜 거 뻔히 아는데 퇴근하고 먼 길 와 줘서 아버지도 엄청 좋아하셨어. 그날 네 얼굴 보니까 나도 마음이 좀 놓이더라. 조만간 밥 한번 사게 해 줘.",
-   "order": 5
+   "length": "short",
+   "text": "{name} 애들이 네 선물\n받고 삼촌 최고래.\n덕분이다.",
+   "topic": "gift",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 7
   },
   {
    "id": "ph_thanks_boss_01",
@@ -24407,12 +24648,13 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 세심하게\n챙겨 주셔서 감사합니다.\n더 열심히 하겠습니다.",
+   "text": "{name} 어려운 상황에서\n도와주셔서\n진심으로 감사드립니다.",
+   "topic": "work",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 5
+   "order": 2
   },
   {
    "id": "ph_thanks_boss_02",
@@ -24421,49 +24663,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 도와주신 덕분에 잘 마무리했습니다.\n진심으로 감사드립니다.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_thanks_boss_03",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 도와주셔서 정말 감사해요.\n덕분에 잘 끝냈어요.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_boss_04",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 늘 챙겨 주셔서\n감사해요. 덕분에\n힘내서 일하고 있어요.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_boss_05",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 도와주셔서 감사해요.\n덕분에 일이\n잘 마무리됐어요.",
+   "text": "{name} 급한 일정\n조정해 주셔서\n정말 감사했습니다.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24471,28 +24672,71 @@
    "order": 3
   },
   {
-   "id": "ph_thanks_boss_06",
+   "id": "ph_thanks_boss_03",
    "occasion": "thanks",
    "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 감사드립니다.\n믿고 맡겨 주신 만큼\n더 잘하겠습니다.",
+   "text": "{name} 어제 사 주신 저녁\n정말 잘 먹었습니다.\n감사합니다.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 7
+   "order": 4
   },
   {
-   "id": "ph_thanks_boss_07",
+   "id": "ph_thanks_boss_04",
+   "occasion": "thanks",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 집안일로 힘들 때\n배려해 주셔서\n감사드립니다.",
+   "topic": "comfort",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_thanks_boss_05",
    "occasion": "thanks",
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 이번 보고 때 도와주셔서 정말 감사했어요.\n자료가 부족해서 걱정이 많았는데 미리 짚어 주신 덕분에 잘 마무리할 수 있었어요. 다음엔 제가 더 꼼꼼하게 준비할게요.",
+   "text": "{name} 팀장님, 이번 발표 준비할 때 밤늦게까지 자료 검토해 주셔서 감사했어요.\n덕분에 발표가 무사히 끝났고 고객사 반응도 좋았어요. 다음엔 제가 더 꼼꼼히 준비할게요.",
+   "topic": "work",
    "order": 1
+  },
+  {
+   "id": "ph_thanks_boss_06",
+   "occasion": "thanks",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부장님, 아버지 수술 때 휴가를 내도록 배려해 주셔서 진심으로 감사드립니다.\n덕분에 곁을 지킬 수 있었고, 수술도 잘 끝났습니다. 돌아가서 그동안 밀린 일 빈틈없이 챙기겠습니다.",
+   "topic": "comfort",
+   "order": 2
+  },
+  {
+   "id": "ph_thanks_boss_07",
+   "occasion": "thanks",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 부족한 저를\n늘 믿고 맡겨 주셔서\n감사합니다.",
+   "topic": "everyday",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 6
   },
   {
    "id": "ph_thanks_boss_08",
@@ -24501,7 +24745,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 이번 일로 많은 도움을 주셔서 진심으로 감사드립니다.\n제 실수로 곤란한 상황이 생겼는데도 먼저 나서서 수습해 주시고, 다시 기회를 주셔서 감사했습니다. 같은 일이 반복되지 않도록 더 주의하겠습니다.",
+   "text": "{name} 상무님, 이번 인사 평가 때 저를 직접 추천해 주셨다는 이야기를 들었습니다.\n늘 묵묵히 지켜봐 주시는 줄은 알았지만, 이렇게 힘을 실어 주실 줄은 몰랐습니다. 그 믿음에 꼭 결과로 보답하겠습니다. 진심으로 감사드립니다.",
+   "topic": "help",
    "order": 3
   },
   {
@@ -24510,43 +24755,14 @@
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 이번에 휴가 쓸 수 있게 배려해 주셔서 정말 감사해요.\n아이 일로 갑자기 쉬어야 했는데 흔쾌히 허락해 주시고, 남은 일까지 챙겨 주셔서 마음 편하게 다녀올 수 있었어요. 복귀하면 더 열심히 할게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_boss_10",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 이번 프로젝트를 마치며 감사의 인사를 드립니다.\n처음 맡아 보는 규모의 일이라 막막한 순간이 많았는데, 그때마다 팀장님께서 먼저 방향을 잡아 주시고 끝까지 믿고 맡겨 주셔서 무사히 마칠 수 있었습니다. 특히 제가 판단을 잘못해 일정이 꼬였을 때, 질책보다 해결책을 먼저 함께 찾아 주셨던 일은 오래 잊지 못할 것 같습니다.\n이번 일을 통해 일하는 방법뿐 아니라 사람을 이끄는 법도 많이 배웠습니다. 앞으로도 더 성장하는 모습으로 보답하겠습니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_boss_11",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 팀장님, 이번에 정말 감사했어요.\n아버지가 갑자기 쓰러지셨다는 연락을 받고 정신이 하나도 없을 때, 일은 걱정 말고 바로 가 보라고 해 주신 말씀이 아직도 잊히지 않아요. 제가 자리를 비운 일주일 동안 팀원들과 제 일을 나눠 맡아 주신 것도 나중에 알았어요.\n덕분에 아버지 곁을 지킬 수 있었고, 지금은 많이 회복하셨어요. 복귀하면 그동안 못 한 몫까지 열심히 할게요. 진심으로 감사드려요.",
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_boss_12",
-   "occasion": "thanks",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 덕분에 잘 끝냈어요.\n도와주신 것\n잊지 않을게요.",
+   "text": "{name} 신입 때 해 주신 조언\n지금도\n제 기준이에요.",
+   "topic": "late",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 4
+   "order": 1
   },
   {
    "id": "ph_thanks_coworker_01",
@@ -24555,7 +24771,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 도와줘서 정말 고마워요.\n덕분에 잘 끝냈어요.",
+   "text": "{name} 급할 때\n도와줘서\n고마워요.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24569,7 +24786,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 고마워요.\n다음 커피는\n제가 살게요.",
+   "text": "{name} 덕분에\n마감 맞췄어요.\n고마워요.",
+   "topic": "work",
    "imageSub": [
     "thanks",
     "flower"
@@ -24580,15 +24798,16 @@
    "id": "ph_thanks_coworker_03",
    "occasion": "thanks",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 도와줘서 고마워.\n다음엔 내가 커피 살게.",
+   "text": "{name} 책상 위 커피\n덕분에\n오후가 살았어요.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 4
+   "order": 3
   },
   {
    "id": "ph_thanks_coworker_04",
@@ -24597,21 +24816,23 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘\n고마워요.\n덕분에 든든해요.",
+   "text": "{name} 옆자리에\n있어 줘서\n든든해요.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_thanks_coworker_05",
    "occasion": "thanks",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 덕분에\n살았다.\n커피는 내가 살게.",
+   "text": "{name} 힘든 날 건넨\n한마디가\n큰 위로였어요.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
@@ -24624,9 +24845,14 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 이번에 제 일까지 맡아 줘서 정말 고마워요.\n갑자기 아이가 아파서 조퇴해야 했는데 남은 일을 다 챙겨 줘서 마음 편하게 갈 수 있었어요. 다음엔 제가 꼭 갚을게요. 점심은 제가 살게요.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 점심\n잘 먹었어요.\n다음엔 제가!",
+   "topic": "meal",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 6
   },
   {
    "id": "ph_thanks_coworker_07",
@@ -24635,18 +24861,20 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 어제 같이 야근해 줘서 고마워요.\n혼자였으면 새벽까지 했을 텐데 덕분에 일찍 끝낼 수 있었어요. 피곤할 텐데 오늘은 무리하지 말아요. 커피는 제가 살게요.",
-   "order": 2
+   "text": "{name} 제가 휴가 간 동안 고객 문의 다 처리해 줘서 정말 고마워요.\n돌아와 보니 메일함이 깔끔하게 정리돼 있어서 감동받았어요. 이번 주 점심은 제가 살게요.",
+   "topic": "work",
+   "order": 1
   },
   {
    "id": "ph_thanks_coworker_08",
    "occasion": "thanks",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 이번에 도와줘서 진짜 고마워.\n처음 해 보는 거라 막막했는데 네가 하나하나 알려 줘서 금방 끝냈어. 다음에 네가 바쁠 때는 내가 꼭 도울게. 오늘 점심은 내가 쏜다.",
-   "order": 3
+   "text": "{name} 아이가 아파서 급하게 조퇴했을 때 제 일까지 맡아 줘서 고마웠어요.\n덕분에 아이 병원 잘 다녀왔어요. 다음에 비슷한 일 생기면 언제든 말해요. 제가 꼭 갚을게요.",
+   "topic": "help",
+   "order": 2
   },
   {
    "id": "ph_thanks_coworker_09",
@@ -24654,9 +24882,10 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 이번 일 끝나고 꼭 고맙다는 말을 전하고 싶었어요.\n마감이 겹쳐서 다들 정신없을 때 먼저 제 몫까지 나눠 가져가 주고, 제가 실수했을 때도 아무 말 없이 같이 수습해 줬잖아요. 그때는 너무 경황이 없어서 제대로 인사도 못 했는데, 돌아보니 정말 큰 힘이 됐어요.\n같은 팀에서 이렇게 믿고 의지할 수 있는 동료가 있다는 게 얼마나 큰 행운인지 몰라요. 다음엔 제가 꼭 갚을게요. 이번 주 저녁은 제가 살게요.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 회의 때 제가 실수했는데 옆에서 자연스럽게 정리해 줘서 정말 고마웠어요.\n그때 얼마나 당황했는지 몰라요. 덕분에 큰일 없이 넘어갔어요. 진짜 든든한 동료예요.",
+   "topic": "comfort",
+   "order": 3
   },
   {
    "id": "ph_thanks_coworker_10",
@@ -24664,9 +24893,14 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 이번에 정말 고마웠어요.\n제가 처음 이 팀에 왔을 때 모르는 것투성이였는데, 바쁜 와중에도 하나하나 알려 주고 점심도 같이 먹으면서 이것저것 챙겨 줘서 금방 적응할 수 있었어요. 지금 생각해도 그때 먼저 말 걸어 준 게 얼마나 큰 힘이 됐는지 몰라요.\n이제는 제가 새로 오는 사람들한테 그렇게 해 주려고 해요. 다 덕분이에요. 이번 주 저녁은 제가 살게요.\n앞으로도 잘 부탁해요.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 입사 첫날\n먼저 말 걸어 줘서\n고마웠어요.",
+   "topic": "late",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 7
   },
   {
    "id": "ph_thanks_client_01",
@@ -24675,7 +24909,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 믿고 맡겨 주셔서\n감사합니다.\n더 잘하겠습니다.",
+   "text": "{name} 급한 요청에도\n신속히 처리해 주셔서\n감사합니다.",
+   "topic": "work",
    "imageSub": [
     "thanks",
     "flower"
@@ -24689,7 +24924,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 이번에 도와주신 덕분에 잘 마무리했습니다.\n깊이 감사드립니다.",
+   "text": "{name} 정성껏 보내 주신 선물\n감사히\n잘 받았습니다.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
@@ -24700,15 +24936,16 @@
    "id": "ph_thanks_client_03",
    "occasion": "thanks",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 이번에 정말 감사했어요.\n앞으로도 잘 부탁드려요.",
+   "text": "{name} 어제 나눈 이야기가\n큰 배움이\n되었습니다.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 5
+   "order": 3
   },
   {
    "id": "ph_thanks_client_04",
@@ -24717,26 +24954,28 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 깊이 감사드립니다.\n보내 주신 마음\n오래 기억하겠습니다.",
+   "text": "{name} 늘 믿고 맡겨 주셔서\n진심으로\n감사드립니다.",
+   "topic": "everyday",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_thanks_client_05",
    "occasion": "thanks",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 믿어 주셔서\n감사해요.\n앞으로도 잘 부탁드려요.",
+   "text": "{name} 너그러운 이해 덕분에\n일정을 다시\n맞출 수 있었습니다.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 6
+   "order": 5
   },
   {
    "id": "ph_thanks_client_06",
@@ -24745,17 +24984,19 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 이번 일정 조율에 협조해 주셔서 진심으로 감사드립니다.\n저희 사정으로 일정이 늦어졌는데도 너그럽게 이해해 주셔서 큰 힘이 되었습니다. 남은 일정은 차질 없이 진행하겠습니다.",
+   "text": "{name} 이번 프로젝트를 무사히 마칠 수 있었던 것은 담당자님께서 매 단계마다 빠르게 피드백을 주신 덕분입니다.\n함께 일하며 많이 배웠습니다. 다음 기회에도 꼭 함께하고 싶습니다.",
+   "topic": "work",
    "order": 1
   },
   {
    "id": "ph_thanks_client_07",
    "occasion": "thanks",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "medium",
-   "text": "{name} 이번에 좋은 분 소개해 주셔서 정말 감사해요.\n덕분에 새로운 일을 시작할 수 있게 됐어요. 늘 먼저 챙겨 주셔서 함께 일하는 게 즐거워요. 다음에 꼭 식사 한번 대접할게요.",
+   "text": "{name} 대표님, 지난번 납기 지연 때 저희 사정을 먼저 헤아려 주셔서 진심으로 감사드립니다.\n그 배려 덕분에 문제를 수습하고 다시 일정을 맞출 수 있었습니다. 앞으로 이런 일이 없도록 더 철저히 관리하겠습니다.",
+   "topic": "help",
    "order": 2
   },
   {
@@ -24764,19 +25005,21 @@
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
-   "length": "long",
-   "text": "{name} 이번 프로젝트를 무사히 마치며 감사의 인사를 드립니다.\n처음 계획보다 범위가 커지고 일정도 빠듯해 쉽지 않은 과정이었지만, 그때마다 먼저 저희 입장을 헤아려 주시고 함께 해결책을 찾아 주셔서 끝까지 좋은 결과를 낼 수 있었습니다. 특히 문제가 생겼을 때 책임을 묻기보다 방법을 먼저 고민해 주셨던 일은 오래 기억에 남을 것 같습니다.\n보내 주신 신뢰에 보답할 수 있도록 다음 일도 더 세심하게 준비하겠습니다. 다시 한번 깊이 감사드립니다.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 보내 주신 명절 선물 감사히 잘 받았습니다.\n직원들과 함께 나누었는데 다들 맛있다고 입을 모았습니다. 늘 마음 써 주셔서 감사드리며, 저희도 좋은 결과로 보답하겠습니다.",
+   "topic": "gift",
+   "order": 3
   },
   {
    "id": "ph_thanks_client_09",
    "occasion": "thanks",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 이번에 급한 요청에도 빠르게 회신해 주셔서 정말 감사해요.\n덕분에 마감 전에 무사히 마무리할 수 있었어요. 늘 먼저 배려해 주셔서 함께 일하는 게 든든해요. 앞으로도 잘 부탁드려요.",
-   "order": 3
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "long",
+   "text": "{name} 대표님, 저희와 거래를 시작하신 지 벌써 십 년이 되었습니다.\n처음 작은 주문 한 건으로 시작한 인연이 이제는 서로의 어려움을 먼저 묻는 사이가 되었습니다. 그동안 경기가 좋지 않을 때도, 저희가 실수했을 때도 한결같이 믿어 주신 덕분에 지금의 저희 회사가 있습니다.\n그 십 년의 신뢰에 깊이 감사드리며, 앞으로의 십 년도 함께 걸어가고 싶습니다. 늘 건강하십시오.",
+   "topic": "everyday",
+   "order": 1
   },
   {
    "id": "ph_thanks_client_10",
@@ -24785,35 +25028,23 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 함께해 주셔서\n감사합니다.\n좋은 결과로 보답하겠습니다.",
+   "text": "{name} 소개해 주신 업체와\n좋은 인연을\n맺게 되었습니다.",
+   "topic": "work",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 4
+   "order": 6
   },
   {
    "id": "ph_thanks_kids_teacher_01",
    "occasion": "thanks",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아이를 세심하게\n살펴 주셔서 감사합니다.\n덕분에 잘 지내요.",
-   "imageSub": [
-    "thanks",
-    "flower"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_kids_teacher_02",
-   "occasion": "thanks",
-   "relation": "kids_teacher",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 상담 때 해 주신 말씀 덕분에 많이 배웠습니다.\n감사합니다.",
+   "text": "{name} 아이 상담\n꼼꼼히 해 주셔서\n감사합니다.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24821,18 +25052,30 @@
    "order": 3
   },
   {
-   "id": "ph_thanks_kids_teacher_03",
+   "id": "ph_thanks_kids_teacher_02",
    "occasion": "thanks",
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 감사드려요.\n아이가 요즘\n학교 가는 걸 좋아해요.",
+   "text": "{name} 요즘 아이 얼굴이\n한결 밝아졌어요.\n다 덕분입니다.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 2
+   "order": 1
+  },
+  {
+   "id": "ph_thanks_kids_teacher_03",
+   "occasion": "thanks",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 지난번 상담 때 아이 이야기를 꼼꼼하게 들어 주셔서 감사해요.\n집에서는 몰랐던 모습을 알게 되어 아이를 더 잘 이해할 수 있게 됐어요. 앞으로도 잘 부탁드려요.",
+   "topic": "help",
+   "order": 1
   },
   {
    "id": "ph_thanks_kids_teacher_04",
@@ -24841,38 +25084,24 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 선생님, 지난번 상담 때 아이 이야기를 꼼꼼하게 들어 주셔서 감사해요.\n집에서는 몰랐던 모습을 알게 돼서 많이 배웠어요. 선생님 말씀대로 아이와 더 많이 이야기 나눠 볼게요.",
-   "order": 1
+   "text": "{name} 현장 체험 학습 때 아이를 세심하게 챙겨 주셔서 진심으로 감사드립니다.\n처음 가는 먼 곳이라 걱정이 많았는데 아이가 즐거웠다며 이야기보따리를 풀어놓더라고요.",
+   "topic": "everyday",
+   "order": 2
   },
   {
    "id": "ph_thanks_kids_teacher_05",
    "occasion": "thanks",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 아이가 학교에서 다쳤을 때 빠르게 살펴 주시고 연락 주셔서 진심으로 감사드립니다.\n덕분에 크게 다치지 않고 잘 회복하고 있습니다. 늘 세심하게 살펴 주셔서 감사합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_thanks_kids_teacher_06",
-   "occasion": "thanks",
-   "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 선생님, 늘 감사한 마음을 전하고 싶었어요.\n올해 초 아이가 새 학년에 적응하지 못해 아침마다 학교 가기 싫다고 울던 때가 있었어요. 그때 선생님께서 아이 마음을 먼저 알아봐 주시고, 친구들과 어울릴 수 있게 여러모로 도와주신 덕분에 지금은 학교 가는 걸 누구보다 좋아해요.\n집에 오면 선생님이 칭찬해 주신 이야기를 몇 번이고 들려줘요. 바쁘신 가운데에도 아이 하나하나 마음 써 주셔서 진심으로 감사드려요.",
-   "order": 1
-  },
-  {
-   "id": "ph_thanks_kids_teacher_07",
-   "occasion": "thanks",
-   "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 선생님, 이번 현장 체험 학습 때 아이를 세심하게 챙겨 주셔서 진심으로 감사드립니다.\n처음 가는 먼 곳이라 걱정이 많았는데, 아이가 다녀와서 정말 즐거웠다고 이야기를 멈추지 않았습니다. 늘 감사합니다.",
-   "order": 3
+   "length": "short",
+   "text": "{name} 작년에 맡아 주신 덕분에\n아이가 올해도\n잘 지내요. 감사해요.",
+   "topic": "late",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 2
   },
   {
    "id": "ph_thanks_acquaintance_01",
@@ -24881,7 +25110,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 챙겨 주셔서\n정말 감사해요.\n다음엔 제가 대접할게요.",
+   "text": "{name} 아이 학원 알아봐 주셔서\n큰 도움이 됐어요.\n감사해요.",
+   "topic": "help",
    "imageSub": [
     "thanks",
     "flower"
@@ -24895,7 +25125,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 덕분에 즐거운 시간\n보냈어요. 고마워요.\n다음 모임에서 봬요.",
+   "text": "{name} 텃밭 채소\n나눠 주셔서\n잘 먹었어요. 감사해요.",
+   "topic": "gift",
    "imageSub": [
     "thanks",
     "flower"
@@ -24909,7 +25140,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 챙겨 주셔서 감사해요.\n보내 주신 마음 덕분에\n하루가 따뜻했어요.",
+   "text": "{name} 힘들 때 반찬 챙겨 주신\n마음 잊지 않을게요.\n고마워요.",
+   "topic": "comfort",
    "imageSub": [
     "thanks",
     "flower"
@@ -24923,7 +25155,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 덕분에 즐거웠어요.\n초대해 주셔서\n정말 고마워요.",
+   "text": "{name} 어제 모임 덕분에\n오랜만에\n실컷 웃었어요.",
+   "topic": "meal",
    "imageSub": [
     "thanks",
     "flower"
@@ -24936,9 +25169,14 @@
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 지난번에 아이 학원 정보 알려 주셔서 정말 감사해요.\n덕분에 고민을 금방 덜었어요. 아이도 새 학원에 잘 적응하고 있어요. 다음 모임 때 커피는 제가 살게요.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 궂은일 마다 않고\n늘 모임 챙겨 주셔서\n고마워요.",
+   "topic": "everyday",
+   "imageSub": [
+    "thanks",
+    "flower"
+   ],
+   "order": 5
   },
   {
    "id": "ph_thanks_acquaintance_06",
@@ -24947,8 +25185,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 이번에 보내 주신 과일 잘 받았어요.\n아이들이 너무 맛있다고 금방 다 먹었어요. 늘 이렇게 챙겨 주셔서 감사해요. 저도 다음에 맛있는 거 있으면 꼭 나눌게요.",
-   "order": 2
+   "text": "{name} 지난주에 아이가 갑자기 아파서 급하게 병원 갔을 때 둘째 하원까지 챙겨 주셔서 정말 감사했어요.\n이웃이 있다는 게 이렇게 든든한 줄 처음 알았어요. 꼭 갚을게요.",
+   "topic": "help",
+   "order": 1
   },
   {
    "id": "ph_thanks_acquaintance_07",
@@ -24956,9 +25195,10 @@
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 이번에 정말 감사했어요.\n이사 오고 아는 사람 하나 없어 막막할 때 먼저 말 걸어 주시고, 동네 병원이며 마트며 하나하나 알려 주셔서 금방 적응할 수 있었어요. 아이들도 덕분에 친구가 생겨서 이제는 여기가 제일 좋대요.\n별것 아니라고 하시겠지만 저에게는 정말 큰 도움이었어요. 이런 이웃을 만난 게 큰 복이라는 생각이 들어요. 다음에 꼭 식사 한번 대접할게요.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 어머니 보내 드리고 힘들 때 모임 분들이 번갈아 연락해 주셔서 많이 위로가 됐어요.\n덕분에 조금씩 일상으로 돌아오고 있어요. 다음 모임에는 꼭 나갈게요.",
+   "topic": "comfort",
+   "order": 2
   },
   {
    "id": "ph_thanks_acquaintance_08",
@@ -24966,13 +25206,25 @@
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
+   "length": "medium",
+   "text": "{name} 단톡방 여러분, 제 생일 축하해 주셔서 정말 감사해요.\n보내 주신 선물이며 메시지를 하나하나 읽다가 괜히 울컥했어요. 이렇게 챙겨 주는 분들이 있어서 올해도 힘내 볼게요.",
+   "topic": "gift",
+   "order": 3
+  },
+  {
+   "id": "ph_thanks_acquaintance_09",
+   "occasion": "thanks",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 감사해요.\n모임에서 먼저 챙겨 주셔서\n정말 든든해요.",
+   "text": "{name} 처음 이사 왔을 때\n먼저 인사해 주셔서\n고마웠어요.",
+   "topic": "late",
    "imageSub": [
     "thanks",
     "flower"
    ],
-   "order": 5
+   "order": 6
   },
   {
    "id": "ph_wedding_friend_01",
