@@ -42,4 +42,4 @@ occasions:
   - { id: suneung,       category: event,  name: "수능 응원",  group: care,    calendarKey: null,         textOnly: false, release: 2, imageSub: [cheer, sunrise] }
   - { id: anniversary,   category: event,  name: "결혼기념일", group: family_event, calendarKey: null,    textOnly: false, release: 1, imageSub: [flower, wedding] }
   - { id: hwangap,       category: family, name: "환갑·칠순",  group: family_event, calendarKey: null,    textOnly: false, release: 1, imageSub: [flower, cake] }
-  - { id: housewarming,  category: work,   name: "이사·집들이", group: care,   calendarKey: null,         textOnly: false, release: 1, imageSub: [flower, tea] }
+  - { id: housewarming,  category: event,  name: "이사·집들이", group: care,   calendarKey: null,         textOnly: false, release: 1, imageSub: [flower, tea] }
