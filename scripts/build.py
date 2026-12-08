@@ -100,9 +100,14 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
                 errors.append(f"{where}: 비율이 4:5나 3:4가 아님")
                 continue
             from io import BytesIO
-            buf = BytesIO()
-            im.convert("RGB").save(buf, "WEBP", quality=82, method=6)
-            data = buf.getvalue()
+            # 82부터 시작해 용량 한도에 들 때까지 품질을 조금씩 낮춘다 (결이 많은 사진 대비)
+            rgb = im.convert("RGB")
+            for q in (82, 76, 70, 64, 58, 52, 46):
+                buf = BytesIO()
+                rgb.save(buf, "WEBP", quality=q, method=6)
+                data = buf.getvalue()
+                if len(data) <= MAX_WEBP_BYTES:
+                    break
         if len(data) > MAX_WEBP_BYTES:
             errors.append(f"{where}: WebP {len(data)//1024}KB, {MAX_WEBP_BYTES//1024}KB 이하여야 함")
         name = f"{sha8(data)}.webp"
