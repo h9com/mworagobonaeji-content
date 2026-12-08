@@ -4,6 +4,7 @@
    "id": "new_year",
    "name": "새해",
    "group": "holiday",
+   "category": "season",
    "calendarKey": "1월1일",
    "textOnly": false
   },
@@ -11,13 +12,53 @@
    "id": "seollal",
    "name": "설",
    "group": "holiday",
+   "category": "season",
    "calendarKey": "설날",
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "road",
+     "name": "귀성길·고향"
+    },
+    {
+     "id": "sebae",
+     "name": "세배·세뱃돈"
+    },
+    {
+     "id": "food",
+     "name": "떡국·명절 음식"
+    },
+    {
+     "id": "health",
+     "name": "건강 기원"
+    },
+    {
+     "id": "sorry",
+     "name": "못 가는 마음"
+    },
+    {
+     "id": "wish",
+     "name": "새해 소망·복"
+    },
+    {
+     "id": "work",
+     "name": "일·한 해 시작"
+    },
+    {
+     "id": "family",
+     "name": "가족·아이들"
+    },
+    {
+     "id": "rest",
+     "name": "명절 피로·쉼"
+    }
+   ]
   },
   {
    "id": "parents_day",
    "name": "어버이날",
    "group": "holiday",
+   "category": "event",
    "calendarKey": "어버이날",
    "textOnly": false
   },
@@ -25,6 +66,7 @@
    "id": "teachers_day",
    "name": "스승의 날",
    "group": "holiday",
+   "category": "event",
    "calendarKey": "스승의날",
    "textOnly": false
   },
@@ -32,6 +74,7 @@
    "id": "chuseok",
    "name": "추석",
    "group": "holiday",
+   "category": "season",
    "calendarKey": "추석",
    "textOnly": false
   },
@@ -39,6 +82,7 @@
    "id": "christmas",
    "name": "성탄절",
    "group": "holiday",
+   "category": "event",
    "calendarKey": "기독탄신일",
    "textOnly": false
   },
@@ -46,6 +90,7 @@
    "id": "year_end",
    "name": "연말",
    "group": "holiday",
+   "category": "season",
    "calendarKey": null,
    "textOnly": false
   },
@@ -53,6 +98,7 @@
    "id": "birthday",
    "name": "생일·생신",
    "group": "family_event",
+   "category": "family",
    "calendarKey": null,
    "textOnly": false
   },
@@ -60,6 +106,7 @@
    "id": "wedding",
    "name": "결혼 축하",
    "group": "family_event",
+   "category": "family",
    "calendarKey": null,
    "textOnly": false
   },
@@ -67,6 +114,7 @@
    "id": "promotion",
    "name": "승진·축하",
    "group": "family_event",
+   "category": "work",
    "calendarKey": null,
    "textOnly": false
   },
@@ -74,6 +122,7 @@
    "id": "condolence",
    "name": "조문",
    "group": "family_event",
+   "category": "family",
    "calendarKey": null,
    "textOnly": true
   },
@@ -81,6 +130,7 @@
    "id": "condolence_reply",
    "name": "부고 답례",
    "group": "family_event",
+   "category": "family",
    "calendarKey": null,
    "textOnly": true
   },
@@ -88,6 +138,7 @@
    "id": "get_well",
    "name": "병문안",
    "group": "care",
+   "category": "care",
    "calendarKey": null,
    "textOnly": false
   },
@@ -95,6 +146,7 @@
    "id": "long_time",
    "name": "오랜만의 안부",
    "group": "care",
+   "category": "care",
    "calendarKey": null,
    "textOnly": false
   },
@@ -102,6 +154,7 @@
    "id": "thanks",
    "name": "감사",
    "group": "care",
+   "category": "care",
    "calendarKey": null,
    "textOnly": false
   },
@@ -109,8 +162,31 @@
    "id": "cheer",
    "name": "응원·격려",
    "group": "care",
+   "category": "care",
    "calendarKey": null,
    "textOnly": false
+  }
+ ],
+ "categories": [
+  {
+   "id": "season",
+   "name": "명절·절기"
+  },
+  {
+   "id": "event",
+   "name": "기념일·행사"
+  },
+  {
+   "id": "family",
+   "name": "가족 경조사"
+  },
+  {
+   "id": "work",
+   "name": "일·관계"
+  },
+  {
+   "id": "care",
+   "name": "마음 전하기"
   }
  ],
  "relations": [
@@ -182,6 +258,20 @@
    "name": "지인·모임",
    "honorific": "mid",
    "defaultTone": "polite",
+   "theme": "warm"
+  },
+  {
+   "id": "spouse",
+   "name": "배우자",
+   "honorific": "low",
+   "defaultTone": "casual",
+   "theme": "warm"
+  },
+  {
+   "id": "children",
+   "name": "자녀",
+   "honorific": "low",
+   "defaultTone": "casual",
    "theme": "warm"
   }
  ],
@@ -429,6 +519,16 @@
   {
    "occasion": "seollal",
    "relation": "acquaintance",
+   "text": "설 인사는 연휴 전날 저녁이나 설날 아침에 보내기 좋아요."
+  },
+  {
+   "occasion": "seollal",
+   "relation": "spouse",
+   "text": "설 인사는 연휴 전날 저녁이나 설날 아침에 보내기 좋아요."
+  },
+  {
+   "occasion": "seollal",
+   "relation": "children",
    "text": "설 인사는 연휴 전날 저녁이나 설날 아침에 보내기 좋아요."
   },
   {
@@ -13555,7 +13655,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n곧 내려갈게요. 새해 복 많이 받으세요.",
+   "text": "{name} 아침 일찍 출발해요.\n휴게소에서 엄마 좋아하는\n호두과자 사 갈게요.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13570,7 +13671,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 이번 설엔 못 가서 죄송해요.\n떡국 꼭 챙겨 드시고 따뜻하게 지내세요.",
+   "text": "{name} 전은 제가 가서\n부칠게요. 엄마는\n앉아서 간만 봐 주세요.",
+   "topic": "food",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13585,7 +13687,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 음식 너무 많이 하지 마세요.\n가서 같이 할게요.",
+   "text": "{name} 올해도 두 분이\n손잡고 산책하시는 모습\n오래 보고 싶어요.",
+   "topic": "health",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13600,7 +13703,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 건강하게 오래오래 곁에 계셔 주세요.",
+   "text": "{name} 올해는 손주들이\n세배하고 용돈을 드린대요.\n기대하세요.",
+   "topic": "sebae",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13612,10 +13716,11 @@
    "id": "ph_seollal_parents_05",
    "occasion": "seollal",
    "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 설 잘 보내.\n곧 갈게, 음식 너무 많이 하지 말고.",
+   "text": "{name} 설에 못 가서 죄송해요.\n영상통화로 아이들\n세배 먼저 받으세요.",
+   "topic": "sorry",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13629,58 +13734,9 @@
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 설 연휴에 내려갈게요.\n음식은 조금만 하시고, 저희 가면 같이 해요. 엄마 혼자 며칠 전부터 준비하시느라 고생하시는 거 다 알아요.\n오가는 길 조심히 다녀갈게요. 가서 맛있는 거 같이 먹어요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_parents_07",
-   "occasion": "seollal",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 이번 설엔 일이 겹쳐서 못 내려가게 됐어요. 정말 죄송해요.\n대신 다음 주말에 아이들 데리고 꼭 찾아뵐게요. 떡국 잘 챙겨 드시고, 두 분 따뜻하게 지내세요. 새해 복 많이 받으세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_parents_08",
-   "occasion": "seollal",
-   "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 엄마, 설에 가면 뭐 사 갈까?\n해마다 필요한 거 없다고만 하지 말고 이번엔 꼭 말해 줘. 아빠 좋아하는 것도 같이 챙겨 갈게.\n음식 많이 하지 말고 기다리고 있어.",
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_parents_09",
-   "occasion": "seollal",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 엄마 아빠, 새해 복 많이 받으세요.\n어릴 때는 설날이 세뱃돈 받는 날이었는데, 이제는 두 분 얼굴 한 번 더 보는 날이라 더 소중해요. 해마다 조금씩 작아지시는 것 같은 두 분 모습을 보면 마음이 짠해요.\n이번 설에는 일 생각 다 내려놓고 두 분 곁에서 푹 쉬다 올게요. 아이들도 할머니 할아버지 보러 간다고 벌써부터 들떠 있어요.\n오래오래 건강하게 저희 곁에 계셔 주세요. 사랑해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_parents_10",
-   "occasion": "seollal",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 설 명절 잘 보내세요.\n올해는 아이들 학원 일정 때문에 연휴 내내 있지는 못하고 하루만 머물다 와야 할 것 같아요. 늘 짧게 왔다 가서 서운하실 텐데 죄송해요.\n그래도 그 하루만큼은 엄마 아빠 이야기 많이 들어 드리고, 같이 산책도 하고 올게요. 지난번에 말씀하신 안마 의자도 이번에 같이 보러 가요.\n두 분 건강이 제일이에요. 새해에도 늘 웃는 일 많으세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_parents_11",
-   "occasion": "seollal",
-   "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
    "length": "short",
-   "text": "{name} 설날 아침 떡국 꼭\n챙겨 먹어. 이번엔 못 가서\n미안해. 곧 갈게.",
+   "text": "{name} 새해 복 많이 받으세요.\n올해는 아빠 무릎이\n꼭 나으시길 바라요.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13689,13 +13745,69 @@
    "order": 6
   },
   {
+   "id": "ph_seollal_parents_07",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마, 이번 설엔 저희가 장을 다 봐서 갈게요.\n해마다 며칠 전부터 시장을 몇 번씩 오가시는 거 알아요. 목록만 보내 주시면 아이들이랑 같이 골라 볼게요.\n엄마는 그날 따뜻한 방에서 기다리시면 돼요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_parents_08",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 저희 지금 출발했어요.\n길이 막혀서 점심 지나야 도착할 것 같아요. 기다리시느라 밥 거르지 마시고 먼저 드세요.\n아이들은 뒷자리에서 할머니 집 언제 도착하냐고 벌써 세 번째 묻고 있어요.",
+   "topic": "road",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_parents_09",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 엄마, 설 음식 하다가 또 허리 아프다고 하지 말고 이번엔 진짜 조금만 해.\n우리 식구 먹는 양 이제 많이 줄었어. 남으면 결국 엄마 혼자 며칠 동안 데워 먹잖아.\n도착하면 같이 하자. 사랑해.",
+   "topic": "health",
+   "order": 3
+  },
+  {
+   "id": "ph_seollal_parents_10",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 새해 복 많이 받으세요.\n어릴 땐 설날 아침이면 한복 입고 두 분께 절하고 세뱃돈 봉투를 받는 게 그렇게 신났는데, 이제는 제가 봉투를 드리는 나이가 됐네요. 봉투가 두꺼워진 만큼 두 분 머리는 하얘지셔서 마음 한쪽이 찡해요.\n올해 소원은 하나예요. 두 분이 아프신 데 없이 지금처럼 웃으며 지내시는 것. 저희도 더 자주 내려가고 더 자주 전화드릴게요.\n늘 고맙고 사랑해요.",
+   "topic": "sebae",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_parents_11",
+   "occasion": "seollal",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 아빠, 이번 설에는 회사 일정 때문에 내려가지 못하게 됐어요.\n명절마다 대문 앞까지 나와 기다리시던 모습이 자꾸 떠올라서 마음이 무거워요. 아이들도 할아버지 집 마당에서 연 날리자고 했는데 약속을 못 지키게 됐어요.\n대신 설 지나고 첫 주말에 꼭 내려갈게요. 그때 아빠 좋아하시는 갈비찜 집에 모시고 갈게요.\n엄마랑 떡국 꼭 챙겨 드시고, 감기 조심하세요. 새해 복 많이 받으세요.",
+   "topic": "sorry",
+   "order": 2
+  },
+  {
    "id": "ph_seollal_wife_parents_01",
    "occasion": "seollal",
    "relation": "wife_parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n찾아뵙고 세배드리겠습니다.",
+   "text": "{name} 올해는 아이들이\n세배를 제대로 배워서\n갑니다. 기대하세요.",
+   "topic": "sebae",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13707,105 +13819,11 @@
    "id": "ph_seollal_wife_parents_02",
    "occasion": "seollal",
    "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n늘 반갑게 맞아 주셔서 감사합니다.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_wife_parents_03",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 이번 설엔 찾아뵙지 못해 죄송합니다.\n즐거운 명절 보내세요.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_wife_parents_04",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 명절 준비로 무리하지 마시고\n편안한 설 보내세요.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_seollal_wife_parents_05",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 설 연휴에 찾아뵐게요.\n해마다 저희 온다고 음식 준비 많이 하시는데, 이번엔 장모님 힘드시지 않게 조금만 하세요. 가서 제가 도울게요.\n두 분 건강하시고 새해 복 많이 받으세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_wife_parents_06",
-   "occasion": "seollal",
-   "relation": "wife_parents",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 설 명절 잘 보내십시오.\n올해는 본가에 먼저 들렀다가 연휴 셋째 날 찾아뵙겠습니다. 늘 순서 때문에 마음 쓰게 해 드려 죄송합니다.\n가서 그동안 못 드린 이야기 많이 나누겠습니다. 새해 복 많이 받으십시오.",
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_wife_parents_07",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n이번 설엔 아이들이 직접 세배 연습을 한다고 거실에서 몇 번이나 절을 해 보더라고요. 할머니 할아버지께 예쁘게 보여 드리고 싶대요.\n가서 맛있는 것 같이 먹어요. 곧 뵐게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_wife_parents_08",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 장인어른 장모님, 새해 복 많이 받으십시오.\n결혼하고 맞는 설이 벌써 여러 번째인데, 해마다 저를 친아들처럼 반겨 주시는 두 분께 늘 감사한 마음입니다. 처음 인사드리러 갔던 날 긴장해서 말 한마디 제대로 못 하던 저를 웃으며 편하게 해 주시던 모습이 아직도 기억납니다.\n지난 한 해 아이들 돌봐 주시느라 고생 많으셨습니다. 올해는 저희가 더 자주 찾아뵙고, 작은 것이라도 보답하겠습니다.\n늘 건강하시고 평안한 설 보내십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_wife_parents_09",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으세요.\n명절마다 양가를 오가느라 장인어른 장모님 댁에는 늘 짧게 머물다 와서 마음에 걸렸어요. 그런데도 한 번도 서운한 내색 없이 반겨 주셔서 더 죄송하고 감사해요.\n이번 설에는 하루 더 머물면서 같이 윷놀이도 하고 산책도 하려고요. 아이들도 외갓집에서 자는 걸 제일 좋아해요.\n두 분 늘 건강하시고 좋은 일만 가득한 한 해 되세요.\n곧 아이들 데리고 찾아뵐게요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_wife_parents_10",
-   "occasion": "seollal",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 설 잘 보내세요.\n연휴 끝나기 전에\n아이들이랑 찾아뵐게요.",
+   "text": "{name} 본가 들렀다가\n셋째 날 오전에\n찾아뵙겠습니다.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13814,13 +13832,95 @@
    "order": 5
   },
   {
+   "id": "ph_seollal_wife_parents_03",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님 식혜가\n벌써 생각나요.\n곧 뵙겠습니다.",
+   "topic": "food",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_wife_parents_04",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새해에는 장인어른\n혈압 걱정 없이\n편히 지내시길 바라요.",
+   "topic": "health",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_seollal_wife_parents_05",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 아이들 등하원까지 챙겨 주셔서 저희 부부가 마음 놓고 일할 수 있었습니다. 그 고마움을 말로 다 못 드려 늘 죄송합니다.\n올해는 두 분 모시고 가까운 온천이라도 다녀오겠습니다.",
+   "topic": "wish",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_wife_parents_06",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 이번 설엔 아이가 감기에 걸려 찾아뵙지 못하게 됐어요.\n두 분께 옮을까 봐 아내와 고민하다 내린 결정이니 너그럽게 봐 주세요. 아이 낫는 대로 바로 내려가겠습니다.\n떡국 꼭 드시고 따뜻하게 보내세요.",
+   "topic": "sorry",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_wife_parents_07",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 장인어른 장모님, 새해 복 많이 받으세요.\n처음 인사드리러 가던 날, 무슨 말을 해야 할지 몰라 땀만 흘리던 제게 장인어른이 먼저 술 한잔 따라 주셨던 게 아직도 생생합니다. 그날 이후로 한 번도 저를 손님처럼 대하지 않으셔서 처가가 늘 편했어요.\n벌써 아이 둘의 아빠가 됐는데도 여전히 제 밥그릇부터 챙겨 주시는 장모님 덕분에 명절이 기다려집니다.\n올해도 두 분 건강하시고, 저희가 더 자주 찾아뵙겠습니다.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_wife_parents_08",
+   "occasion": "seollal",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 명절 준비로\n무리하지 마세요.\n이번엔 제가 거들게요.",
+   "topic": "rest",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 4
+  },
+  {
    "id": "ph_seollal_husband_parents_01",
    "occasion": "seollal",
    "relation": "husband_parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n음식 너무 많이 하지 마시고\n가서 세배드릴게요.",
+   "text": "{name} 어머님, 이번엔\n제가 전 재료를 다\n손질해서 갈게요.",
+   "topic": "food",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13835,7 +13935,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 명절 준비하시느라 고생 많으세요.\n가서 같이 도울게요.",
+   "text": "{name} 아이들이 할아버지께\n세배하고 노래도\n불러 드린대요.",
+   "topic": "sebae",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13850,7 +13951,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 이번 설엔 못 찾아봬서 죄송해요.\n새해 복 많이 받으세요.",
+   "text": "{name} 새벽에 출발해서\n아침 전에 도착할게요.\n천천히 준비하세요.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13865,7 +13967,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 저희 가족 잘 부탁드려요.",
+   "text": "{name} 올해는 어머님\n무릎 수술 잘 회복하셔서\n같이 꽃구경 가요.",
+   "topic": "health",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13877,10 +13980,44 @@
    "id": "ph_seollal_husband_parents_05",
    "occasion": "seollal",
    "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 명절 음식 준비 너무 오래 서 계시지 마세요.\n올해는 시장 보는 것부터 제가 같이 할게요. 어머님 손맛은 간 보시는 걸로 충분해요.\n도착하면 커피 한잔 같이 해요.",
+   "topic": "rest",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_husband_parents_06",
+   "occasion": "seollal",
+   "relation": "husband_parents",
    "tone": "formal",
    "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 올해는 친정아버지 병원 일정 때문에 연휴 첫날에는 찾아뵙지 못하게 되었습니다.\n늘 너그럽게 이해해 주셔서 감사하면서도 죄송한 마음입니다. 둘째 날 아침 일찍 아이들과 함께 가겠습니다.\n평안한 설 보내십시오.",
+   "topic": "sorry",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_husband_parents_07",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 어머님 아버님, 새해 복 많이 받으세요.\n시집와서 처음 맞은 설날, 부엌에서 무엇부터 해야 할지 몰라 서 있던 저에게 어머님이 '처음엔 다 그렇다, 천천히 배우면 된다'고 하셨던 말씀이 아직도 마음에 남아 있어요.\n그 말씀 덕분에 지금은 어머님 옆에서 전 부치는 시간이 제일 편해졌어요. 아이들도 할머니 집에서 먹는 떡국이 세상에서 제일 맛있대요.\n올해도 두 분 건강하시고, 웃을 일 많은 한 해 되세요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_husband_parents_08",
+   "occasion": "seollal",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 평안히 보내십시오.\n찾아뵙고 세배드리겠습니다.",
+   "text": "{name} 새해 복 많이 받으세요.\n올해도 어머님 웃음이\n집안에 가득하길 바라요.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13889,63 +14026,14 @@
    "order": 5
   },
   {
-   "id": "ph_seollal_husband_parents_06",
-   "occasion": "seollal",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 어머님, 설 음식 준비하시느라 힘드시죠.\n올해는 제가 하루 일찍 가서 전 부치는 거 도울게요. 너무 많이 하지 마시고 몸 아끼세요.\n새해 복 많이 받으세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_husband_parents_07",
-   "occasion": "seollal",
-   "relation": "husband_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 어머님 아버님, 설 명절 잘 보내십시오.\n올해는 친정 사정으로 연휴 첫날에는 찾아뵙기 어렵게 되었습니다. 너그럽게 이해해 주셔서 감사합니다.\n둘째 날 아침 일찍 가겠습니다. 새해 복 많이 받으십시오.",
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_husband_parents_08",
-   "occasion": "seollal",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n아이들이 할아버지께 드린다고 직접 편지를 썼어요. 맞춤법은 엉망이지만 마음은 진짜예요.\n가서 꼭 읽어 드리라고 하더라고요. 곧 뵐게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_husband_parents_09",
-   "occasion": "seollal",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 어머님 아버님, 새해 복 많이 받으세요.\n해마다 설이 되면 처음 시댁에서 명절을 보내던 날이 생각나요. 모든 게 낯설어서 부엌에서 우왕좌왕하던 저에게 어머님이 천천히 하라고, 틀려도 괜찮다고 해 주신 말씀이 지금까지 큰 힘이 돼요.\n그때부터 지금까지 늘 딸처럼 아껴 주셔서 감사해요. 올해는 저도 더 많이 돕고, 더 자주 연락드릴게요.\n두 분 건강하시고 평안한 설 보내세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_husband_parents_10",
-   "occasion": "seollal",
-   "relation": "husband_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 저희 가족을 늘 걱정해 주시고, 바쁜 저희 대신 아이들까지 살펴 주셔서 진심으로 감사드립니다. 명절이면 먼 길 오는 저희를 위해 며칠 전부터 준비하시는 걸 알기에 더 죄송한 마음입니다.\n이번 설에는 어머님께서 조금이라도 쉬실 수 있도록 제가 더 많이 거들겠습니다.\n올 한 해도 두 분 강건하시고, 집안에 웃음이 가득하시길 바랍니다.",
-   "order": 2
-  },
-  {
    "id": "ph_seollal_siblings_01",
    "occasion": "seollal",
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 잘 보내요.\n내려가는 길 조심하고 거기서 봐요.",
+   "text": "{name} 휴게소에서 만나\n같이 내려갈래요?\n커피는 내가 살게요.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13957,40 +14045,11 @@
    "id": "ph_seollal_siblings_02",
    "occasion": "seollal",
    "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
-   "text": "{name} 명절 준비하느라 고생 많아요.\n올해도 서로 도우면서 해요.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_siblings_03",
-   "occasion": "seollal",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 이번엔 못 보지만 마음은 같이 있어요.\n즐거운 설 보내요.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_siblings_04",
-   "occasion": "seollal",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 새해 복 많이 받아요.\n연휴 동안 푹 쉬고\n명절에 반갑게 봐요.",
+   "text": "{name} 조카들 세뱃돈\n올해는 내가 좀\n넉넉히 챙겨 갈게.",
+   "topic": "sebae",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -13999,13 +14058,30 @@
    "order": 4
   },
   {
-   "id": "ph_seollal_siblings_05",
+   "id": "ph_seollal_siblings_03",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해 장보기는 내가\n맡을게요. 필요한 거\n목록만 보내요.",
+   "topic": "food",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_siblings_04",
    "occasion": "seollal",
    "relation": "siblings",
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 떡국은 엄마 집에서\n같이 먹자. 세뱃돈은\n조카들 몫으로 챙겨 놨어.",
+   "text": "{name} 엄마 아빠 계신 데서\n우리 가족사진\n올해는 꼭 찍자.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14014,13 +14090,25 @@
    "order": 5
   },
   {
+   "id": "ph_seollal_siblings_05",
+   "occasion": "seollal",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 이번 설은 내가 못 가서 부모님 챙기는 거 너한테 다 맡기게 됐네. 미안하고 고마워.\n다음 달에 내가 내려가서 병원 모시고 가는 거 할게. 연휴엔 너도 좀 쉬어.",
+   "topic": "sorry",
+   "order": 2
+  },
+  {
    "id": "ph_seollal_siblings_06",
    "occasion": "seollal",
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 설에 부모님 댁에서 봐요.\n장 보는 건 이번엔 내가 할게요. 필요한 거 목록 보내 줘요.\n오가는 길 막히니까 너무 일찍 출발하지 말고 천천히 와요. 조카들 보고 싶다.",
+   "text": "{name} 명절마다 설거지는 늘 언니가 제일 많이 했잖아요.\n올해는 제가 고무장갑 낄게요. 언니는 엄마랑 앉아서 이야기 나누고 귤이나 까요.\n새해 복 많이 받아요.",
+   "topic": "rest",
    "order": 1
   },
   {
@@ -14030,7 +14118,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 이번 설에 못 가서 미안해.\n부모님 혼자 챙기느라 고생하겠다. 다음 달에 내가 내려가서 한 번 모시고 나갈게.\n연휴에 너도 좀 쉬어. 새해 복 많이 받아.",
+   "text": "{name} 새해 복 많이 받아.\n어릴 땐 세뱃돈 누가 더 받았는지로 싸우던 우리가 이제는 부모님 용돈 봉투를 반반 나누는 사이가 됐다. 가끔 그 시절이 너무 그리워.\n부모님 연세가 드실수록 형제가 있다는 게 얼마나 든든한지 몰라. 내가 멀리 있어서 늘 네가 더 많이 챙기는 것도 알고 있어.\n올해는 연락 더 자주 하고, 여름에는 두 집 식구 다 같이 여행 한번 가자.",
+   "topic": "family",
    "order": 3
   },
   {
@@ -14039,29 +14128,198 @@
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받아요.\n명절마다 음식이며 설거지며 제일 많이 고생하는 거 다 알아요. 이번엔 내가 설거지 맡을게요.\n부모님 앞에서 우리 사이좋게 지내는 모습 보여 드려요.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 새해 복 많이 받아요.\n올해는 형네 가족\n다 건강하기만 해요.",
+   "topic": "wish",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 3
   },
   {
-   "id": "ph_seollal_siblings_09",
+   "id": "ph_seollal_spouse_01",
    "occasion": "seollal",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받아요.\n어릴 때는 설날마다 세뱃돈 더 받겠다고 다투던 우리가, 이제는 부모님 용돈 봉투를 같이 준비하는 나이가 됐네요. 가끔은 그 시절이 그리워요.\n부모님 연세가 드실수록 형제가 있다는 게 얼마나 든든한지 몰라요. 늘 먼저 챙겨 줘서 고마워요.\n이번 설에는 부모님 모시고 다 같이 가족사진 한 장 찍어요. 해마다 하자고만 하고 못 했잖아요. 우리 가족 모두 건강하고 행복한 한 해 되길 바라요.",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 이번 명절엔\n운전은 내가 다 할게.\n당신은 푹 자.",
+   "topic": "rest",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
    "order": 1
   },
   {
-   "id": "ph_seollal_siblings_10",
+   "id": "ph_seollal_spouse_02",
    "occasion": "seollal",
-   "relation": "siblings",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 어머니 댁 가기 전에\n전 재료 손질은\n내가 해 놓을게.",
+   "topic": "food",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_spouse_03",
+   "occasion": "seollal",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 막히는 길\n같이 버텨 줘서 고마워.\n휴게소 우동 먹자.",
+   "topic": "road",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_seollal_spouse_04",
+   "occasion": "seollal",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 명절마다 양쪽 집 다 챙기느라 제일 고생하는 거 알아.\n올해는 처가에 하루 더 있다 오자. 장모님이 늘 아쉬워하시잖아.\n돌아오면 하루는 우리 둘이 아무것도 안 하고 쉬자.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_spouse_05",
+   "occasion": "seollal",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 새해 복 많이 받아.\n작년 한 해 아이들 학교 일에, 회사 일에, 양가 부모님 병원 일까지 당신이 혼자 챙긴 게 너무 많았어. 고맙다는 말을 제대로 못 한 것 같아서 설을 핑계로 적어 봐.\n올해는 내가 더 많이 나눠 질게. 당신이 하고 싶다던 운동도 꼭 시작해. 아이들 저녁은 내가 맡을게.\n우리 올해도 지금처럼 같은 편으로 잘 살아 보자.",
+   "topic": "wish",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_spouse_06",
+   "occasion": "seollal",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새해에는 당신\n두통 좀 덜 하고\n잠 푹 자는 해였으면 해요.",
+   "topic": "health",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_seollal_children_01",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 세뱃돈은 절반만\n저금하고 나머지는\n갖고 싶던 거 사.",
+   "topic": "sebae",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_children_02",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 할머니께 세배할 때\n'건강하세요' 한마디\n꼭 해 드려.",
+   "topic": "sebae",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_children_03",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 가는 길 멀어도\n할아버지가 마당에서\n기다리고 계셔.",
+   "topic": "road",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_seollal_children_04",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 떡국 한 그릇 먹으면\n한 살 더 먹는 거야.\n두 그릇은 안 돼.",
+   "topic": "food",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_seollal_children_05",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 우리 딸, 새해 복 많이 받아.\n올해는 중학생이 되니까 낯선 것도 많고 긴장되는 일도 많을 거야. 그래도 엄마 아빠는 네가 지금처럼 웃으면서 학교 다니는 게 제일 좋아.\n공부보다 좋은 친구 한 명 사귀는 한 해가 되길 바라.",
+   "topic": "wish",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_children_06",
+   "occasion": "seollal",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 아들, 기숙사에서 혼자 맞는 설이라 쓸쓸하지는 않을까 엄마가 계속 마음이 쓰인다.\n떡국은 못 끓여 줘도 택배로 반찬 몇 가지랑 떡 조금 보냈어. 룸메이트랑 나눠 먹어.\n시험 끝나면 집에 와서 엄마가 해 주는 떡국 실컷 먹자. 새해 복 많이 받아.",
+   "topic": "family",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_children_07",
+   "occasion": "seollal",
+   "relation": "children",
    "tone": "casual",
    "mood": "friendly",
    "length": "long",
-   "text": "{name} 새해 복 많이 받아.\n작년에 너 이직 준비하느라 마음고생 많았던 거 알아. 명절에 친척들이 이것저것 물어보면 내가 옆에서 말 돌려 줄 테니까 너무 신경 쓰지 마.\n결과가 어떻든 넌 충분히 잘하고 있어. 누구보다 열심히 사는 거 내가 제일 잘 알아.\n연휴 동안은 맛있는 거 먹고 푹 쉬자. 올해는 너한테 좋은 일만 생기길 진심으로 바란다.\n이번 설에 다 같이 맛있는 거 먹자.",
-   "order": 2
+   "text": "{name} 사랑하는 아이들에게.\n설날 아침마다 너희가 한복 입고 엄마 아빠한테 절하던 모습이 해마다 조금씩 의젓해지는 걸 보면서 시간이 참 빠르다는 생각을 해. 한 살 더 먹는 게 너희에게는 신나는 일이겠지만, 엄마 아빠에게는 너희와 함께할 날이 하나씩 줄어드는 것 같아 아쉽기도 해.\n올해도 많이 웃고, 많이 먹고, 하고 싶은 일은 겁내지 말고 해 봐. 넘어지면 언제든 돌아와. 우리는 늘 여기 있어.\n새해 복 많이 받아. 사랑해.",
+   "topic": "wish",
+   "order": 1
   },
   {
    "id": "ph_seollal_friend_01",
@@ -14070,7 +14328,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 설 잘 보내.\n연휴 끝나면 한번 보자.",
+   "text": "{name} 고향 가는 길\n졸리면 꼭\n쉬었다 가.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14085,7 +14344,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 새해 복 많이 받아.\n명절에 너무 무리하지 말고.",
+   "text": "{name} 떡국 먹고\n나이 또 먹네.\n그래도 복은 받자.",
+   "topic": "food",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14100,7 +14360,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 귀성길 막혀도 조심히 다녀와.\n즐거운 설 보내.",
+   "text": "{name} 명절 끝나면\n우리끼리\n사우나 가자.",
+   "topic": "rest",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14115,7 +14376,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 떡국 더 먹어도\n우린 아직 젊다.\n새해 복 많이 받아.",
+   "text": "{name} 친척들 질문\n웃으며 넘기고\n잘 버텨라.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14129,9 +14391,15 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 설 잘 보내.\n명절이라고 이것저것 신경 쓰다가 너무 지치지 말고, 틈날 때 커피라도 한잔하면서 숨 좀 돌려.\n연휴 끝나고 한번 보자. 새해 복 많이 받아.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 올해부터\n조카 세뱃돈\n물가 반영이래.",
+   "topic": "sebae",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 5
   },
   {
    "id": "ph_seollal_friend_06",
@@ -14139,9 +14407,15 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받아.\n고향 가는 길 차 엄청 막힐 텐데 운전 조심해. 졸리면 꼭 쉬었다 가고.\n가서 부모님께 안부 전해 드려. 다녀와서 연락해. 연휴 끝나면 밥 한번 먹자.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 새해엔\n우리 둘 다\n덜 아프자.",
+   "topic": "wish",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 6
   },
   {
    "id": "ph_seollal_friend_07",
@@ -14150,8 +14424,9 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 설 연휴에 동창들 몇 명 모이기로 했는데 너도 시간 되면 와.\n못 오면 다음에 따로 보자. 명절 스트레스 받지 말고 맛있는 거 많이 먹어. 새해 복 많이 받아라.",
-   "order": 3
+   "text": "{name} 설 잘 보내.\n고향 내려가면 우리 다니던 학교 앞 분식집 아직 있는지 좀 봐 줘. 있으면 사진 한 장 보내라.\n그 집 떡볶이 생각하면 아직도 침 고인다. 연휴 끝나고 밥 한번 먹자.",
+   "topic": "road",
+   "order": 1
   },
   {
    "id": "ph_seollal_friend_08",
@@ -14159,9 +14434,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받아.\n명절만 되면 생각나는 게, 대학 때 고향 못 내려간 우리끼리 자취방에서 라면 끓여 먹으면서 설을 보냈던 거야. 그때는 그게 서러웠는데 지금 생각하면 제일 재밌었던 설 같다.\n이제는 각자 가족 챙기느라 명절이 더 바쁘지만, 그래도 이렇게 연락할 친구가 있어서 다행이다.\n연휴 동안 너무 무리하지 말고, 부모님께 효도 많이 하고 와. 다녀와서 꼭 한번 보자.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 명절만 되면 몸보다 마음이 더 피곤하지.\n시댁이든 처가든 다녀오면 하루는 아무것도 하지 말고 누워 있어. 그게 진짜 명절 마무리다.\n새해 복 많이 받아.",
+   "topic": "rest",
+   "order": 2
   },
   {
    "id": "ph_seollal_friend_09",
@@ -14169,14 +14445,21 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "short",
-   "text": "{name} 설에\n푹 쉬어라.\n복 많이 받고.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 5
+   "length": "long",
+   "text": "{name} 새해 복 많이 받아.\n작년 이맘때 우리 둘 다 회사 일로 한숨만 쉬었던 거 기억나지. 그래도 한 해를 어떻게든 버텨 냈다. 그것만으로도 잘한 거야.\n이제 마흔 넘으니까 친구들 소식이 축하보다 병원 얘기가 더 많아지더라. 그래서 올해 소원은 거창한 거 말고, 너랑 나랑 건강 검진 결과 무사히 받고 봄에 등산 한번 가는 거다.\n명절에 가족들이랑 맛있는 거 많이 먹고 와. 연락할게.",
+   "topic": "wish",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_friend_10",
+   "occasion": "seollal",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 설 잘 보내라.\n애들 데리고 장거리 운전하는 거 보통 일 아닌데 조심히 다녀와. 부모님께 안부 꼭 전해 드리고, 올라오면 연락해. 오랜만에 둘이 한잔하자.",
+   "topic": "family",
+   "order": 3
   },
   {
    "id": "ph_seollal_boss_01",
@@ -14185,37 +14468,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내십시오.\n새해 복 많이 받으십시오.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_boss_02",
-   "occasion": "seollal",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 가족분들과 즐겁고 편안한 설 보내시기 바랍니다.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_seollal_boss_03",
-   "occasion": "seollal",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 연휴 동안 푹 쉬시고\n건강한 모습으로 뵙겠습니다.",
+   "text": "{name} 연휴 동안\n업무 생각은 잠시\n내려놓으십시오.",
+   "topic": "rest",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14224,13 +14478,46 @@
    "order": 5
   },
   {
+   "id": "ph_seollal_boss_02",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해도 곁에서\n많이 배우겠습니다.\n새해 복 많이 받으세요.",
+   "topic": "work",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_boss_03",
+   "occasion": "seollal",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 귀성길\n안전 운전하시고\n편히 다녀오세요.",
+   "topic": "road",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 2
+  },
+  {
    "id": "ph_seollal_boss_04",
    "occasion": "seollal",
    "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 설을 맞아 감사 인사드립니다.\n올해도 잘 부탁드립니다.",
+   "text": "{name} 가족분들과\n따뜻한 설\n보내시길 바랍니다.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14245,13 +14532,14 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n연휴 동안 가족분들과\n푹 쉬시길 바랍니다.",
+   "text": "{name} 새해에는\n건강 잘 챙기시고\n웃는 일 많으세요.",
+   "topic": "health",
    "imageSub": [
     "seollal",
     "tteokguk",
     "bow"
    ],
-   "order": 1
+   "order": 3
   },
   {
    "id": "ph_seollal_boss_06",
@@ -14259,24 +14547,21 @@
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
-   "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 잘 부탁드려요.",
-   "imageSub": [
-    "seollal",
-    "tteokguk",
-    "bow"
-   ],
-   "order": 2
+   "length": "medium",
+   "text": "{name} 팀장님, 새해 복 많이 받으세요.\n작년 하반기 프로젝트가 몰렸을 때 팀원들 먼저 퇴근시키고 혼자 남아 마무리하시던 모습을 기억합니다. 올해는 저희가 그 짐을 더 나눠 지겠습니다.\n연휴 동안 푹 쉬고 오세요.",
+   "topic": "work",
+   "order": 1
   },
   {
    "id": "ph_seollal_boss_07",
    "occasion": "seollal",
    "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "medium",
-   "text": "{name} 설 명절 잘 보내세요.\n연휴 동안은 업무 생각 내려놓으시고 가족분들과 편안한 시간 보내셨으면 좋겠어요.\n먼 길 다녀오신다면 오가는 길 조심하세요. 새해 복 많이 받으세요.",
-   "order": 1
+   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 부족한 저를 믿고 일을 맡겨 주셔서 감사했습니다. 덕분에 한 단계 성장할 수 있었습니다.\n올해도 기대에 어긋나지 않도록 노력하겠습니다. 즐거운 설 보내십시오.",
+   "topic": "wish",
+   "order": 2
   },
   {
    "id": "ph_seollal_boss_08",
@@ -14284,9 +14569,10 @@
    "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 늘 믿고 이끌어 주셔서 감사했습니다.\n연휴 동안 가족분들과 넉넉하고 편안한 시간 보내시고, 건강한 모습으로 뵙겠습니다. 새해 복 많이 받으십시오.",
-   "order": 3
+   "length": "long",
+   "text": "{name} 부장님, 새해 복 많이 받으십시오.\n입사 첫해 보고서 하나 제대로 못 쓰던 제게 빨간 펜으로 한 줄 한 줄 고쳐 주시던 날들이 있었기에 지금 후배들에게도 같은 방식으로 알려 줄 수 있게 되었습니다. 받은 만큼 돌려주는 것이 제 몫이라고 생각합니다.\n올해는 회사 안팎으로 쉽지 않은 해가 될 것 같지만, 부장님 곁에서라면 잘 헤쳐 나갈 수 있으리라 믿습니다.\n연휴 동안 가족분들과 편안한 시간 보내시고, 건강한 모습으로 다시 뵙겠습니다.",
+   "topic": "work",
+   "order": 1
   },
   {
    "id": "ph_seollal_boss_09",
@@ -14294,29 +14580,15 @@
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n연휴 전에 급한 건은 다 정리해 두었어요. 혹시 연락드릴 일 생기면 제가 먼저 챙길 테니 편히 쉬세요.\n가족분들과 즐거운 설 보내세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_boss_10",
-   "occasion": "seollal",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 부족한 점이 많았는데도 늘 기회를 주시고 기다려 주셔서 진심으로 감사드립니다. 어려운 순간마다 먼저 방향을 잡아 주신 덕분에 팀 모두가 끝까지 함께할 수 있었습니다.\n올해는 맡겨 주신 일을 더 책임감 있게 해내고, 팀에 힘이 되는 사람이 되도록 하겠습니다.\n연휴 동안 가족분들과 넉넉하고 평안한 시간 보내시고, 새해에도 늘 건강하십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_boss_11",
-   "occasion": "seollal",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으세요.\n작년에 처음 이 팀에 왔을 때 낯설고 모르는 것투성이였는데, 바쁘신 와중에도 하나하나 알려 주시고 믿고 맡겨 주셔서 정말 감사했어요. 덕분에 한 해를 무사히 보낼 수 있었어요.\n명절에는 업무 걱정은 잠시 내려두시고 가족분들과 맛있는 음식 드시면서 푹 쉬셨으면 좋겠어요.\n올해도 잘 부탁드려요. 늘 건강하세요.\n올해도 많이 배우겠습니다.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 명절 연휴가 짧아\n아쉬우시겠지만\n충분히 쉬고 오세요.",
+   "topic": "rest",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 4
   },
   {
    "id": "ph_seollal_coworker_01",
@@ -14325,7 +14597,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 잘 보내세요.\n연휴 동안 푹 쉬고 와요.",
+   "text": "{name} 고향 길\n막혀도\n조심히 가요.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14340,7 +14613,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해 복 많이\n받으세요.\n오가는 길 조심해요.",
+   "text": "{name} 떡국\n두 그릇씩\n먹고 와요.",
+   "topic": "food",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14355,7 +14629,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 명절에 일 생각은 잠시 내려놓고\n즐겁게 보내세요.",
+   "text": "{name} 연휴엔\n메신저 알림\n꺼 둬요.",
+   "topic": "rest",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14370,7 +14645,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 즐거운 설 보내시고\n연휴 끝나고 반갑게 봬요.",
+   "text": "{name} 올해도\n손발 맞춰\n잘 해 봐요.",
+   "topic": "work",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14385,7 +14661,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 고향 가는 길\n막히지 않길.\n떡국 많이 먹고 와.",
+   "text": "{name} 새해엔\n칼퇴하는 날이\n더 많기를.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14400,7 +14677,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 설 잘 보내세요.\n연휴 전날까지 같이 마감하느라 고생 많았어요. 덕분에 마음 편하게 쉴 수 있겠어요.\n고향 가는 길 조심하고, 연휴 끝나고 반갑게 봐요. 새해 복 많이 받아요.",
+   "text": "{name} 연휴 전날까지 마감 맞추느라 고생 많았어요.\n덕분에 저도 편하게 설 보내러 가요. 다녀와서 맛있는 점심 살게요. 새해 복 많이 받아요. 올해도 잘 부탁해요.",
+   "topic": "work",
    "order": 1
   },
   {
@@ -14410,28 +14688,20 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n명절에 친척 어른들 잔소리 들어도 너무 마음에 담아 두지 말아요. 다 잘되라고 하시는 말씀이니까요.\n맛있는 거 많이 먹고 푹 쉬다 와요.",
+   "text": "{name} 명절에 친척들이 연봉이며 결혼이며 물어보면 그냥 웃고 넘겨요.\n우리 회사에서 제일 열심히 하는 사람인 거 내가 알아요. 푹 쉬고, 맛있는 거 잔뜩 먹고 와요.",
+   "topic": "rest",
    "order": 2
   },
   {
    "id": "ph_seollal_coworker_08",
    "occasion": "seollal",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 설 잘 보내.\n연휴 때 회사 메신저는 꺼 두자. 급한 거 있으면 내가 볼게.\n떡국 많이 먹고 와. 올해도 잘 부탁해. 우리 팀 다 같이 좋은 일만 있길.",
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_coworker_09",
-   "occasion": "seollal",
-   "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으세요.\n돌아보면 작년 한 해는 정말 정신없이 지나간 것 같아요. 그래도 힘든 순간마다 옆에서 같이 웃어 주고, 먼저 일을 나눠 가져가 줘서 끝까지 버틸 수 있었어요. 좋은 동료가 있다는 게 얼마나 큰 힘인지 새삼 느낀 한 해였어요.\n이번 연휴만큼은 일 생각 하지 말고 가족들과 푹 쉬다 와요. 올해도 같이 잘해 봐요. 잘 부탁해요.\n연휴 끝나고 반갑게 봐요.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받아요.\n작년에 같은 팀 되고 처음엔 서로 일하는 방식이 달라서 어색했는데, 지금은 회의 들어가기 전에 눈빛만 봐도 알 정도가 됐네요. 야근하던 날 편의점 컵라면 나눠 먹던 것도 다 추억이에요.\n올해는 둘 다 하고 싶던 교육도 듣고, 연차도 눈치 보지 말고 써요. 그래야 오래 같이 일하죠.\n가족들이랑 즐거운 설 보내고 와요.",
+   "topic": "wish",
+   "order": 3
   },
   {
    "id": "ph_seollal_client_01",
@@ -14440,7 +14710,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내십시오.\n새해에도 잘 부탁드립니다.",
+   "text": "{name} 새해 복 많이 받으십시오.\n올 한 해 귀사에\n좋은 일이 가득하길.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14455,7 +14726,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 가족과 함께 넉넉하고 따뜻한 설 보내시기 바랍니다.",
+   "text": "{name} 올해도 변함없이\n함께하겠습니다.\n평안한 설 보내십시오.",
+   "topic": "work",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14470,7 +14742,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 늘 함께해 주셔서 감사합니다.\n즐거운 명절 되십시오.",
+   "text": "{name} 가족분들과\n넉넉하고 따뜻한\n명절 보내십시오.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14485,7 +14758,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 오가시는 길 편안하시고\n복 많이 받으시는 설 되십시오.",
+   "text": "{name} 오가시는 길\n안전하시고\n즐거운 설 되십시오.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14497,10 +14771,11 @@
    "id": "ph_seollal_client_05",
    "occasion": "seollal",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 올해 첫 명절,\n가족분들과 웃음 가득한\n시간 보내세요.",
+   "text": "{name} 새해에도\n늘 건강하시고\n하시는 일 번창하십시오.",
+   "topic": "health",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14514,9 +14789,15 @@
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 설 명절을 맞아 인사드립니다.\n지난 한 해 저희와 함께해 주셔서 진심으로 감사드립니다.\n가족분들과 풍성하고 편안한 설 보내시고, 새해에도 변함없이 잘 부탁드립니다.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 바쁜 연초를 앞두고\n연휴 동안\n충분히 쉬십시오.",
+   "topic": "rest",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 6
   },
   {
    "id": "ph_seollal_client_07",
@@ -14525,18 +14806,20 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 새해 복 많이 받으십시오.\n명절을 앞두고 바쁘신 줄 알기에 짧게 인사 올립니다.\n연휴 동안 편히 쉬시고 건강한 모습으로 다시 뵙겠습니다. 귀사의 무궁한 발전을 기원합니다.",
-   "order": 2
+   "text": "{name} 새해 복 많이 받으십시오.\n지난해 어려운 여건 속에서도 저희를 믿고 거래를 이어 주셔서 진심으로 감사드립니다. 올해는 납기와 품질 모두 한층 더 나은 모습으로 보답하겠습니다.\n가족분들과 평안한 설 보내십시오.",
+   "topic": "work",
+   "order": 1
   },
   {
    "id": "ph_seollal_client_08",
    "occasion": "seollal",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "medium",
-   "text": "{name} 설 잘 보내세요.\n작년에 여러모로 배려해 주셔서 감사했어요. 덕분에 일이 순조롭게 마무리됐어요.\n가족분들과 즐거운 명절 보내시고, 새해에도 잘 부탁드려요.",
-   "order": 4
+   "text": "{name} 대표님, 설 명절을 맞아 인사드립니다.\n작년 한 해 귀사와 함께 진행한 일들이 저희에게도 큰 배움이었습니다. 올해도 서로에게 든든한 동반자가 되기를 바랍니다.\n새해 복 많이 받으십시오.",
+   "topic": "wish",
+   "order": 2
   },
   {
    "id": "ph_seollal_client_09",
@@ -14545,7 +14828,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "long",
-   "text": "{name} 설 명절을 맞아 감사의 인사를 드립니다.\n지난 한 해 저희를 믿고 함께해 주신 덕분에 어려운 과제도 무사히 마칠 수 있었습니다. 일정이 빠듯할 때 먼저 배려해 주시고, 문제가 생겼을 때도 함께 해결 방법을 찾아 주셔서 늘 든든했습니다.\n올해는 저희가 더 먼저 살피고 더 꼼꼼하게 준비하여 기대에 보답하겠습니다.\n연휴 동안 가족분들과 넉넉하고 평안한 시간 보내시길 바라며, 새해에도 귀사의 무궁한 발전을 기원합니다.",
+   "text": "{name} 새해 복 많이 받으십시오.\n돌아보면 지난해는 원자재 가격과 일정 변동으로 귀사께 여러 차례 양해를 구해야 했던 해였습니다. 그때마다 사정을 먼저 헤아려 주시고 함께 방법을 찾아 주신 덕분에 무사히 한 해를 마무리할 수 있었습니다.\n그 신뢰에 보답하는 길은 결국 더 정확한 일정과 더 꼼꼼한 결과물이라고 생각합니다. 올해 첫 프로젝트부터 그 다짐을 보여 드리겠습니다.\n설 연휴 동안 가족분들과 넉넉한 시간 보내시고, 새해에도 귀사의 발전을 기원합니다.",
+   "topic": "work",
    "order": 1
   },
   {
@@ -14554,9 +14838,10 @@
    "relation": "client",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으세요.\n처음 함께 일하게 됐을 때는 서로 맞춰 가느라 시간이 좀 걸렸는데, 이제는 말하지 않아도 먼저 챙겨 주실 만큼 손발이 잘 맞게 된 것 같아요. 그만큼 믿고 맡겨 주셔서 감사해요.\n올해도 좋은 일 함께 많이 만들어 가요. 명절에는 업무 걱정 잠시 내려놓으시고 가족분들과 즐겁고 편안한 시간 보내세요.\n늘 건강하시고, 하시는 일 모두 잘되시길 바랄게요.",
-   "order": 2
+   "length": "medium",
+   "text": "{name} 설 명절 잘 보내세요.\n작은 정성으로 명절 선물을 보내 드렸습니다. 가족분들과 맛있게 나눠 드셨으면 합니다. 올해도 변함없이 잘 부탁드립니다. 감사합니다.",
+   "topic": "family",
+   "order": 4
   },
   {
    "id": "ph_seollal_client_11",
@@ -14565,7 +14850,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 새해 복 많이 받으십시오.\n정미년 새해에는 귀사에 좋은 소식이 이어지길 바랍니다. 저희도 더 꼼꼼한 준비로 기대에 보답하겠습니다. 연휴 동안 편히 쉬시고 건강한 모습으로 다시 뵙겠습니다.",
+   "text": "{name} 새해 복 많이 받으십시오.\n늘 현장을 직접 챙기시느라 바쁘신 줄 압니다. 올해는 건강도 함께 챙기시는 한 해가 되시길 바랍니다. 평안한 설 보내십시오.",
+   "topic": "health",
    "order": 3
   },
   {
@@ -14575,7 +14861,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n새해 복 많이 받으세요.",
+   "text": "{name} 새해 복 많이 받으세요.\n올해도 우리 아이\n잘 부탁드립니다.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14590,7 +14877,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 연휴 동안 편히 쉬시고\n즐거운 설 보내세요.\n새해에도 잘 부탁드려요.",
+   "text": "{name} 연휴 동안\n편히 쉬시고\n즐거운 설 보내세요.",
+   "topic": "rest",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14602,20 +14890,11 @@
    "id": "ph_seollal_kids_teacher_03",
    "occasion": "seollal",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 선생님, 설 명절 잘 보내세요.\n방학 동안에도 아이가 선생님 이야기를 자주 해요. 개학하면 선생님 뵐 생각에 들떠 있어요.\n가족분들과 따뜻하고 편안한 연휴 보내세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_kids_teacher_04",
-   "occasion": "seollal",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 즐거운 설 보내세요.\n늘 아이를 살펴 주셔서\n감사드려요.",
+   "text": "{name} 선생님 가족분들과\n따뜻한 명절\n보내시길 바랍니다.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14624,13 +14903,25 @@
    "order": 3
   },
   {
+   "id": "ph_seollal_kids_teacher_04",
+   "occasion": "seollal",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n지난 학기 아이가 친구 문제로 힘들어할 때 세심하게 살펴 주셔서 큰 힘이 되었습니다. 아이가 요즘 학교 가는 걸 즐거워해요.\n연휴 동안 편히 쉬시고, 남은 학기도 잘 부탁드립니다.",
+   "topic": "wish",
+   "order": 1
+  },
+  {
    "id": "ph_seollal_acquaintance_01",
    "occasion": "seollal",
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n새해 복 많이 받으세요.",
+   "text": "{name} 모임 식구들\n모두 새해 복\n많이 받으세요.",
+   "topic": "wish",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14645,7 +14936,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 아이들 세뱃돈\n두둑이 받는 설 되길.\n가족분들께도 안부 전해요.",
+   "text": "{name} 귀성길 막혀도\n마음은 가볍게.\n조심히 다녀오세요.",
+   "topic": "road",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14660,7 +14952,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 귀성길 조심하시고\n즐거운 명절 보내세요.\n연휴 끝나고 반갑게 봬요.",
+   "text": "{name} 떡국 맛있게 드시고\n연휴 끝나면\n모임에서 봬요.",
+   "topic": "food",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14675,7 +14968,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 연휴 끝나면\n모임에서 떡국 대신\n차 한잔해요. 복 많이 받으세요.",
+   "text": "{name} 아이들 세뱃돈\n두둑이 받는 설 되고\n가족 모두 평안하세요.",
+   "topic": "family",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14689,48 +14983,9 @@
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 설 잘 보내세요.\n작년 한 해 모임에서 함께해 주셔서 즐거웠어요. 명절 준비로 바쁘시겠지만 틈틈이 쉬세요.\n연휴 끝나고 반갑게 봬요. 새해 복 많이 받으세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_acquaintance_06",
-   "occasion": "seollal",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n명절에 고향 가시는 길 차 많이 막힐 텐데 조심히 다녀오세요.\n가족분들과 맛있는 음식 드시면서 즐거운 시간 보내세요. 다녀오셔서 또 봬요.",
-   "order": 2
-  },
-  {
-   "id": "ph_seollal_acquaintance_07",
-   "occasion": "seollal",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 즐거운 설 보내세요.\n늘 먼저 연락 주시고 챙겨 주셔서 감사해요.\n올해도 좋은 인연 이어 가요. 가족 모두 건강하시고 웃음 가득한 명절 되세요. 연휴 끝나고 반갑게 봬요.",
-   "order": 3
-  },
-  {
-   "id": "ph_seollal_acquaintance_08",
-   "occasion": "seollal",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 새해 복 많이 받으세요.\n작년 이맘때 처음 모임에 나갔을 때는 아는 사람이 하나도 없어서 어색했는데, 먼저 말 걸어 주시고 챙겨 주신 덕분에 금방 편해졌어요. 그 뒤로 한 해 동안 같이 웃고 이야기 나눈 시간들이 참 고마웠어요.\n명절에 가족분들과 넉넉하고 따뜻한 시간 보내시고, 올해도 지금처럼 좋은 인연 이어 가요. 늘 건강하시고 좋은 일만 가득하세요.\n연휴 끝나고 모임에서 반갑게 봬요.",
-   "order": 1
-  },
-  {
-   "id": "ph_seollal_acquaintance_09",
-   "occasion": "seollal",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 설 잘 쇠세요.\n가족분들과 웃음 가득한\n명절 보내세요.",
+   "text": "{name} 올해도 아프지 말고\n등산 모임에서\n오래 같이 걸어요.",
+   "topic": "health",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14739,14 +14994,69 @@
    "order": 5
   },
   {
-   "id": "ph_seollal_acquaintance_10",
+   "id": "ph_seollal_acquaintance_06",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 명절 준비로\n다들 지치지 마시고\n쉬엄쉬엄 하세요.",
+   "topic": "rest",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_seollal_acquaintance_07",
    "occasion": "seollal",
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 새해 복 많이 받으세요.\n지난해 모임에서 늘 따뜻하게 챙겨 주셔서 감사했어요. 설 연휴에 가족분들과 맛있는 음식 드시면서 푹 쉬세요. 올해도 자주 얼굴 봐요.",
-   "order": 4
+   "text": "{name} 단톡방 여러분, 새해 복 많이 받으세요.\n작년 한 해 아이들 학교 일로 서로 정보도 나누고 힘든 일 있을 때 반찬까지 챙겨 주셔서 정말 든든했어요.\n올해도 지금처럼 오래 함께해요.",
+   "topic": "wish",
+   "order": 1
+  },
+  {
+   "id": "ph_seollal_acquaintance_08",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 설 명절 잘 보내세요.\n지난번에 아이 학원 알아봐 주신 덕분에 고민을 많이 덜었어요. 연휴 끝나면 커피 한잔 대접할게요. 가족분들과 즐거운 명절 보내세요.",
+   "topic": "family",
+   "order": 2
+  },
+  {
+   "id": "ph_seollal_acquaintance_09",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 새해 복 많이 받으세요.\n동호회에서 처음 만났을 때만 해도 이렇게 가족 이야기까지 나누는 사이가 될 줄 몰랐어요. 나이 들수록 새로운 사람을 사귀기가 쉽지 않은데, 좋은 분들을 만나 한 해가 훨씬 풍성했습니다.\n올해는 다 같이 봄꽃 보러 한번 가요. 가족분들과 즐거운 설 보내세요.",
+   "topic": "wish",
+   "order": 3
+  },
+  {
+   "id": "ph_seollal_acquaintance_10",
+   "occasion": "seollal",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새해에는\n모두 건강 검진\n무사 통과하세요.",
+   "topic": "health",
+   "imageSub": [
+    "seollal",
+    "tteokguk",
+    "bow"
+   ],
+   "order": 7
   },
   {
    "id": "ph_teachers_day_kids_teacher_01",
@@ -18851,7 +19161,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -18879,7 +19191,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -18931,7 +19245,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -18958,7 +19274,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19005,7 +19323,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19118,7 +19438,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19165,7 +19487,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19193,7 +19517,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19241,7 +19567,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19268,7 +19596,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19295,7 +19625,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -19322,7 +19654,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19520,7 +19854,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19547,7 +19883,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19573,7 +19911,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19600,7 +19940,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19820,7 +20162,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19848,7 +20192,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19875,7 +20221,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19901,7 +20249,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -19988,7 +20338,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20013,7 +20365,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20040,7 +20394,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20086,7 +20442,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20130,7 +20488,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20155,7 +20515,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20256,7 +20618,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20298,7 +20662,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -20437,7 +20803,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20485,7 +20853,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20532,7 +20902,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20559,7 +20931,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20623,7 +20997,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20670,7 +21046,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20698,7 +21076,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20725,7 +21105,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20794,7 +21176,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20903,7 +21287,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20954,7 +21340,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -20981,7 +21369,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -21031,7 +21421,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -21079,7 +21471,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -21107,7 +21501,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",
@@ -21176,7 +21572,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "polite",
@@ -21202,7 +21600,9 @@
     "coworker",
     "client",
     "kids_teacher",
-    "acquaintance"
+    "acquaintance",
+    "spouse",
+    "children"
    ],
    "tones": [
     "formal",

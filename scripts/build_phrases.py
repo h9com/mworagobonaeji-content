@@ -78,13 +78,27 @@ def main(check_only=False):
         if oid not in occ_by:
             errors.append(f"{f.name}: 알 수 없는 occasion '{oid}'"); continue
         o = occ_by[oid]
-        for rid, items in doc["phrases"].items():
+        topics = doc.get("topics") or {}
+        o["_topics"] = topics
+        items_by_rel = doc["phrases"]
+        if isinstance(items_by_rel, list):
+            # v2 형식(2026-12-08): 주제별 목록. 한 줄 = { r: 관계, t: 주제, s: "문구" (+ tone, mood) }
+            # " | " 는 줄바꿈, {name} 은 자동으로 맨 앞에 붙는다. 번호는 관계마다 나온 순서대로 01, 02...
+            conv, cnt = {}, {}
+            for k, it in enumerate(items_by_rel):
+                rid = it.get("r"); cnt[rid] = cnt.get(rid, 0) + 1
+                body = it["s"].replace(" | ", "\n").replace("|", "\n").strip()
+                if it.get("t") not in topics: errors.append(f"{f.name} #{k+1}: 주제 '{it.get('t')}'가 topics에 없음")
+                conv.setdefault(rid, {})[f"{cnt[rid]:02d}"] = {"tone": it.get("tone"), "mood": it.get("mood"),
+                                                              "topic": it.get("t"), "text": "{name} " + body}
+            items_by_rel = conv
+        for rid, items in items_by_rel.items():
             if rid not in rel_ids:
                 errors.append(f"{f.name}: 알 수 없는 relation '{rid}'"); continue
             for num, item in items.items():
-                tone = mood = None
+                tone = mood = topic = None
                 if isinstance(item, dict):
-                    tone, text, mood = item.get("tone"), item.get("text"), item.get("mood")
+                    tone, text, mood, topic = item.get("tone"), item.get("text"), item.get("mood"), item.get("topic")
                 else:
                     text = item
                 pid = f"ph_{oid}_{rid}_{num}"
@@ -118,6 +132,7 @@ def main(check_only=False):
                 mood = mood or mood_of(tone, rel_by[rid]["theme"])
                 if mood not in MOODS: errors.append(f"{where}: mood는 {MOODS} 중 하나")
                 entry = {"id": pid, "occasion": oid, "relation": rid, "tone": tone, "mood": mood, "length": length, "text": text}
+                if topic: entry["topic"] = topic
                 if not o["textOnly"] and length == "short": entry["imageSub"] = o.get("imageSub", [])
                 phrases.append(entry)
 
@@ -178,7 +193,10 @@ def main(check_only=False):
         for rank, (_, p) in enumerate(g, 1): p["order"] = rank
 
     out = {
-        "occasions": [{k: o[k] for k in ("id", "name", "group", "calendarKey", "textOnly")} for o in occ if o["release"] == 1],
+        "occasions": [{k: o[k] for k in ("id", "name", "group", "category", "calendarKey", "textOnly") if k in o}
+                      | ({"topics": [{"id": t, "name": n} for t, n in o["_topics"].items()]} if o.get("_topics") else {})
+                      for o in occ if o["release"] == 1],
+        "categories": load(SRC / "_occasions.yaml").get("categories", []),
         "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
         "tips": tips,
         "phrases": phrases,
