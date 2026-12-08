@@ -177,6 +177,27 @@ def main(check_only=False):
             sayings.append({k: sy[k] for k in ("id", "kind", "text", "hanja", "original", "meaning", "source") if sy.get(k)}
                            | {"use": use, "relations": rel_ids if rels == ["*"] else rels, "tones": tones})
 
+    # 띠별 문구(_zodiac.yaml): 설 날의 주제 칩 '띠별 인사'(기획방 2026-12-08). 단문은 따뜻함 카드에 맞춤
+    zodiac = []
+    zf = SRC / "_zodiac.yaml"
+    if zf.exists():
+        width, min_px = THEME_FIT["warm"]
+        for z in load(zf)["zodiac"]:
+            items = []
+            for k, it in enumerate(z["phrases"], 1):
+                where = f"zodiac {z['id']}/{k:02d}"
+                body = it["s"].replace(" | ", "\n").strip()
+                for u in it["use"]:
+                    if u not in occ_by: errors.append(f"{where}: 알 수 없는 use {u}")
+                if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
+                if len(body) > 80: errors.append(f"{where}: 띠별 문구는 단문(80자 이하)")
+                if len(body) < SHORT_MIN["warm"]: errors.append(f"{where}: {len(body)}자, 최소 {SHORT_MIN['warm']}자")
+                if card_lines(body, width, min_px) > MAX_LINES: errors.append(f"{where}: 카드 3줄 넘음 '{body}'")
+                tone = it.get("tone") or guess_tone(body)
+                items.append({"id": f"zd_{z['id']}_{k:02d}", "use": it["use"], "tone": tone, "mood": mood_of(tone, "warm"),
+                              "text": "{name} " + body})
+            zodiac.append({k: z[k] for k in ("id", "name", "hanja", "years", "image")} | {"phrases": items})
+
     # 추천 순서: 유형(날·관계·길이) 안에서 1부터. 기본은 관계의 기본 말투 문구 먼저, 그다음 원래 번호 순.
     # 매달 사용 통계로 고칠 때는 _order.yaml의 boost 목록만 고친다(목록 순서대로 유형 맨 앞에 옴).
     order_doc = load(SRC / "_order.yaml") if (SRC / "_order.yaml").exists() else {}
@@ -200,6 +221,7 @@ def main(check_only=False):
         "relations": [{k: r[k] for k in ("id", "name", "honorific", "defaultTone", "theme")} for r in sorted(rel, key=lambda r: r["order"])],
         "tips": tips,
         "phrases": phrases,
+        "zodiac": zodiac,
         "sayings": sayings,  # 선택 필드(PM 결정). 앱은 ignoreUnknownKeys
     }
     from collections import Counter
@@ -212,7 +234,7 @@ def main(check_only=False):
         print(f"  {r:16s}", " ".join(f"{t}={tc[(r,t)]}" for t in TONES))
     for w in warnings: print("경고:", w)
     for e in errors: print("오류:", e)
-    print(f"문구 {len(phrases)}개, 사자성어·구절 {len(sayings)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
+    print(f"문구 {len(phrases)}개, 띠별 {sum(len(z['phrases']) for z in zodiac)}개, 사자성어·구절 {len(sayings)}개, 팁 {len(tips)}개, 관계 {len(rel)}개, 날 {len(out['occasions'])}개 / 오류 {len(errors)} 경고 {len(warnings)}")
     if errors: sys.exit(1)
     if not check_only:
         OUT.parent.mkdir(parents=True, exist_ok=True)

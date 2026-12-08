@@ -1,0 +1,173 @@
+# 띠별 문구 (2026-12-08 현식 요청). 12띠 × 8개.
+# 받는 사람의 띠에 맞춘 새해·설·생일 덕담. 띠 성격은 민간에서 두루 쓰는 이미지만 가볍게 씀(운세·궁합 단정 금지).
+# years: 그해 띠(양력 해 기준 대략값. 1~2월생은 음력 설 전이면 앞 띠일 수 있어 앱에서 "대략" 안내 권장)
+# 2027년은 정미년(丁未年) 양띠 해. use: 쓸 수 있는 날. 단문은 따뜻함 카드(한 줄 약 13자, 3줄)에 맞춤
+zodiac:
+  - id: rat
+    name: 쥐띠
+    hanja: 子
+    years: [1960, 1972, 1984, 1996, 2008, 2020]
+    image: "부지런함·눈치 빠름·알뜰함"
+    phrases:
+      - { use: [new_year, seollal], s: "부지런한 쥐띠답게 | 올해도 알차게 | 복을 모으세요." }
+      - { use: [new_year, seollal], s: "곳간에 곡식 쌓듯 | 새해엔 좋은 일만 | 차곡차곡 쌓이길." }
+      - { use: [birthday], s: "눈치 빠르고 정 많은 | 우리 쥐띠 생일, | 진심으로 축하해요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 먼저 움직이시는 | 부지런함을 본받겠습니다. | 강건하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "쥐띠는 원래 | 잘 사는 띠래. | 올해 대박 나자." }
+      - { use: [birthday], tone: casual, s: "작고 빠른 쥐처럼 | 올해도 쏙쏙 | 기회 잡아라. 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 열심히 모은 만큼 | 넉넉히 쓰고 | 마음껏 쉬는 해 되세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 집 쥐띠 아가, | 올해도 건강하게 | 쑥쑥 자라." }
+  - id: ox
+    name: 소띠
+    hanja: 丑
+    years: [1961, 1973, 1985, 1997, 2009, 2021]
+    image: "성실함·우직함·묵묵함"
+    phrases:
+      - { use: [new_year, seollal], s: "묵묵히 걸어온 길이 | 올해는 넉넉한 | 열매로 돌아오길." }
+      - { use: [new_year, seollal], s: "늘 우직하게 | 가족을 지켜 주셔서 | 감사해요. 복 받으세요." }
+      - { use: [birthday], s: "성실한 소띠 생일, | 오늘만큼은 일 말고 | 푹 쉬세요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "한결같은 성실함에 | 늘 존경을 드립니다. | 새해 강건하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "소처럼 일만 하지 말고 | 올해는 좀 | 놀면서 살자." }
+      - { use: [birthday], tone: casual, s: "느려도 꾸준한 게 | 제일 무섭다. | 생일 축하해, 소띠야." }
+      - { use: [new_year, seollal], s: "올해는 짊어진 짐 | 조금 내려놓고 | 가볍게 걸으세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 집 소띠 꼬마, | 밥 잘 먹고 | 튼튼하게 자라자." }
+  - id: tiger
+    name: 범띠
+    hanja: 寅
+    years: [1962, 1974, 1986, 1998, 2010, 2022]
+    image: "용기·추진력·당당함"
+    phrases:
+      - { use: [new_year, seollal], s: "범띠의 당당함으로 | 새해 계획 모두 | 힘차게 이루세요." }
+      - { use: [new_year, seollal], s: "올해도 호랑이처럼 | 씩씩하게, 그러나 | 아프지 말고요." }
+      - { use: [birthday], s: "용감한 범띠 생일 | 축하해요. 하고 싶은 일 | 겁내지 마세요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 앞장서 주시는 | 든든함에 감사드립니다. | 새해 복 많이 받으십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "호랑이 기운 | 아직 남았지? | 올해도 밀고 가자." }
+      - { use: [birthday], tone: casual, s: "어흥 한 번 하고 | 촛불 끄자. | 범띠 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 앞만 보지 말고 | 가끔 쉬어 가며 | 멀리 가세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "아기 호랑이야, | 올해도 씩씩하게 | 유치원 잘 다니자." }
+  - id: rabbit
+    name: 토끼띠
+    hanja: 卯
+    years: [1963, 1975, 1987, 1999, 2011, 2023]
+    image: "다정함·영리함·재치"
+    phrases:
+      - { use: [new_year, seollal], s: "토끼처럼 가볍게 | 좋은 일 쪽으로 | 껑충 뛰는 해 되세요." }
+      - { use: [new_year, seollal], s: "다정한 토끼띠 덕분에 | 주변이 늘 | 따뜻해요. 복 받으세요." }
+      - { use: [birthday], s: "재치 있는 토끼띠 | 생일 축하해요. | 오늘 많이 웃으세요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 세심하게 | 살펴 주셔서 감사합니다. | 평안한 한 해 되십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "올해는 우리 | 토끼처럼 높이 | 깡충 뛰어올라 보자." }
+      - { use: [birthday], tone: casual, s: "귀 쫑긋 세우고 | 좋은 소식만 들어라. | 생일 축하해." }
+      - { use: [new_year, seollal], s: "보름달 속 토끼처럼 | 넉넉하고 둥근 | 한 해 보내세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 아기 토끼, | 올해도 깡충깡충 | 건강하게 크자." }
+  - id: dragon
+    name: 용띠
+    hanja: 辰
+    years: [1964, 1976, 1988, 2000, 2012, 2024]
+    image: "기개·꿈·큰 뜻"
+    phrases:
+      - { use: [new_year, seollal], s: "용이 하늘로 오르듯 | 올해 품은 꿈이 | 높이 날아오르길." }
+      - { use: [new_year, seollal], s: "큰 꿈 품은 | 용띠의 새해를 | 힘껏 응원해요." }
+      - { use: [birthday], s: "기운 넘치는 | 용띠 생일 축하해요. | 올해도 멋지게 가요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 큰 그림을 | 보여 주셔서 감사합니다. | 새해 더 크게 이루십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "용띠는 | 올해도 승천이다. | 복 많이 받아." }
+      - { use: [birthday], tone: casual, s: "여의주는 못 줘도 | 케이크는 줄게. | 용띠 생일 축하해." }
+      - { use: [new_year, seollal], s: "구름 뒤에도 | 늘 해는 있어요. | 올해 꼭 빛 보세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "꼬마 용아, | 올해도 꿈 크게 | 꾸면서 자라자." }
+  - id: snake
+    name: 뱀띠
+    hanja: 巳
+    years: [1965, 1977, 1989, 2001, 2013, 2025]
+    image: "지혜·침착함·새 출발(허물 벗기)"
+    phrases:
+      - { use: [new_year, seollal], s: "묵은 허물 벗듯 | 걱정은 털어 내고 | 새롭게 시작하세요." }
+      - { use: [new_year, seollal], s: "지혜로운 뱀띠답게 | 올해도 차분히 | 좋은 길 찾으세요." }
+      - { use: [birthday], s: "침착하고 속 깊은 | 뱀띠 생일 축하해요. | 늘 고마워요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 지혜롭게 | 이끌어 주셔서 감사합니다. | 새해 강녕하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "뱀띠는 | 조용히 다 이룬다. | 올해도 그렇게 가자." }
+      - { use: [birthday], tone: casual, s: "한 해 묵은 껍질 | 오늘 싹 벗고 | 새로 시작해. 축하해." }
+      - { use: [new_year, seollal], s: "서두르지 않아도 | 원하는 곳에 닿는 | 한 해 되시길 바라요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 집 막내 뱀띠, | 올해도 똑똑하게 | 건강하게 크자." }
+  - id: horse
+    name: 말띠
+    hanja: 午
+    years: [1966, 1978, 1990, 2002, 2014, 2026]
+    image: "활력·자유·달리는 기운"
+    phrases:
+      - { use: [new_year, seollal], s: "말이 들판을 달리듯 | 올해 하시는 일 | 시원하게 풀리길." }
+      - { use: [new_year, seollal], s: "활기찬 말띠 덕분에 | 우리 집이 늘 | 환해요. 복 받으세요." }
+      - { use: [birthday], s: "에너지 넘치는 | 말띠 생일 축하해요. | 오늘은 쉬어 가요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 앞서 달려 주셔서 | 든든했습니다. | 새해 건승하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "달리는 말에 | 채찍질은 그만. | 올해는 좀 쉬어." }
+      - { use: [birthday], tone: casual, s: "말띠답게 | 오늘은 신나게 | 달려라. 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 멀리 | 여행도 다니시며 | 바람처럼 자유롭게 지내세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "아기 망아지야, | 올해도 신나게 | 뛰어놀며 크자." }
+  - id: goat
+    name: 양띠
+    hanja: 未
+    years: [1967, 1979, 1991, 2003, 2015, 2027]
+    image: "온화함·배려·평화 (2027 정미년 양띠 해)"
+    phrases:
+      - { use: [new_year, seollal], s: "양띠 해를 맞은 | 양띠께 두 배의 복을 | 보내 드려요." }
+      - { use: [new_year, seollal], s: "온화한 양띠처럼 | 올해는 마음 편한 일만 | 가득하세요." }
+      - { use: [birthday], s: "늘 남 먼저 챙기는 | 양띠 생일이에요. | 오늘은 본인 먼저요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "정미년 자기 띠 해를 | 진심으로 축하드립니다. | 만사형통하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "올해 네 띠 해다. | 복이 줄 서서 | 기다린다." }
+      - { use: [birthday], tone: casual, s: "순한 양 같은 | 내 친구 생일 축하해. | 오늘은 큰소리 좀 쳐." }
+      - { use: [new_year, seollal], s: "푸른 들판의 양처럼 | 넉넉하고 평화로운 | 한 해 보내세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "자기 띠 해에 | 태어난 우리 아가, | 첫 설 축하해." }
+  - id: monkey
+    name: 원숭이띠
+    hanja: 申
+    years: [1968, 1980, 1992, 2004, 2016, 2028]
+    image: "재주·유머·영리함"
+    phrases:
+      - { use: [new_year, seollal], s: "재주 많은 원숭이띠, | 올해는 그 재주 | 마음껏 펼치세요." }
+      - { use: [new_year, seollal], s: "늘 분위기 살리는 | 웃음 덕분에 고마웠어요. | 복 많이 받으세요." }
+      - { use: [birthday], s: "센스 넘치는 | 원숭이띠 생일 | 진심으로 축하해요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 지혜로운 해법을 | 주셔서 감사합니다. | 새해 건승하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "나무에서 떨어져도 | 다시 오르는 게 | 원숭이띠다. 파이팅." }
+      - { use: [birthday], tone: casual, s: "바나나 한 송이 | 대신 케이크다. | 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 가지마다 | 좋은 열매 | 주렁주렁 열리길 바라요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "장난꾸러기 원숭이야, | 올해도 신나게 | 웃으며 크자." }
+  - id: rooster
+    name: 닭띠
+    hanja: 酉
+    years: [1969, 1981, 1993, 2005, 2017, 2029]
+    image: "부지런함·새벽·시작"
+    phrases:
+      - { use: [new_year, seollal], s: "새벽을 여는 닭처럼 | 올해 첫 소식은 | 좋은 소식이길." }
+      - { use: [new_year, seollal], s: "늘 제일 먼저 일어나는 | 부지런함, 올해는 | 복으로 돌아오길." }
+      - { use: [birthday], s: "꼼꼼한 닭띠 생일 | 축하해요. 오늘은 | 늦잠도 괜찮아요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "한결같이 아침을 여시는 | 모습 본받겠습니다. | 강건하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "닭띠라고 | 새벽마다 일어나지 말고 | 올해는 좀 자." }
+      - { use: [birthday], tone: casual, s: "꼬끼오 하고 | 축하 인사 보낸다. | 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 울음 대신 | 웃음소리로 | 아침을 여세요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 병아리, | 올해도 삐약삐약 | 건강하게 크자." }
+  - id: dog
+    name: 개띠
+    hanja: 戌
+    years: [1970, 1982, 1994, 2006, 2018, 2030]
+    image: "의리·충직함·정"
+    phrases:
+      - { use: [new_year, seollal], s: "의리 있는 개띠 덕분에 | 늘 든든했어요. | 새해 복 많이 받으세요." }
+      - { use: [new_year, seollal], s: "한결같은 마음처럼 | 올해도 좋은 사람들과 | 함께하세요." }
+      - { use: [birthday], s: "정 많은 개띠 생일, | 받은 만큼 오늘은 | 많이 받으세요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 변함없이 | 곁을 지켜 주셔서 감사합니다. | 평안하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "개띠는 | 의리로 산다. | 올해도 같이 가자." }
+      - { use: [birthday], tone: casual, s: "꼬리 흔들며 | 축하한다. | 생일 축하해, 개띠야." }
+      - { use: [new_year, seollal], s: "올해는 좋은 일이 | 먼저 꼬리 치며 | 찾아오길 바라요." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 강아지띠 아가, | 올해도 꼬물꼬물 | 건강하게 크자." }
+  - id: pig
+    name: 돼지띠
+    hanja: 亥
+    years: [1971, 1983, 1995, 2007, 2019, 2031]
+    image: "복·넉넉함·재물"
+    phrases:
+      - { use: [new_year, seollal], s: "복을 부르는 돼지띠, | 올해는 그 복이 | 두 배로 오길." }
+      - { use: [new_year, seollal], s: "넉넉한 마음만큼 | 곳간도 넉넉한 | 한 해 되세요." }
+      - { use: [birthday], s: "복덩이 돼지띠 | 생일 축하해요. | 오늘 맛있는 거 드세요." }
+      - { use: [new_year, seollal, birthday], tone: formal, s: "늘 너그럽게 품어 | 주셔서 감사합니다. | 새해 복 가득하십시오." }
+      - { use: [new_year, seollal], tone: casual, s: "돼지띠는 | 원래 복 많다. | 올해 로또 가자." }
+      - { use: [birthday], tone: casual, s: "오늘은 다이어트 | 잊고 실컷 먹어. | 생일 축하해." }
+      - { use: [new_year, seollal], s: "올해는 돼지 저금통처럼 | 좋은 일이 | 묵직하게 차오르길." }
+      - { use: [new_year, seollal, birthday], tone: casual, s: "우리 복덩이 아가, | 올해도 잘 먹고 | 잘 자고 잘 크자." }
