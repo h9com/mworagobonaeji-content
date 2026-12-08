@@ -140,7 +140,45 @@
    "group": "holiday",
    "category": "event",
    "calendarKey": "스승의날",
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "thanks",
+     "name": "감사 인사"
+    },
+    {
+     "id": "growth",
+     "name": "아이가 달라졌어요"
+    },
+    {
+     "id": "hardwork",
+     "name": "늘 고생 많으세요"
+    },
+    {
+     "id": "mentor",
+     "name": "내 인생의 스승"
+    },
+    {
+     "id": "memory",
+     "name": "그 시절 선생님"
+    },
+    {
+     "id": "teacher",
+     "name": "선생님인 가족·친구에게"
+    },
+    {
+     "id": "health",
+     "name": "건강 기원"
+    },
+    {
+     "id": "letter",
+     "name": "아이와 함께 쓰는 편지"
+    },
+    {
+     "id": "respect",
+     "name": "존경의 마음"
+    }
+   ]
   },
   {
    "id": "chuseok",
@@ -716,6 +754,11 @@
   {
    "occasion": "seollal",
    "relation": "client",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "teachers_day",
+   "relation": "boss",
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
   },
   {
@@ -22142,29 +22185,31 @@
    "id": "ph_teachers_day_kids_teacher_01",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 아이를 늘 따뜻하게\n살펴 주셔서 감사합니다.\n늘 건강하세요.",
+   "text": "{name} 아이를 늘 따뜻하게\n살펴 주셔서\n진심으로 감사합니다.",
+   "topic": "thanks",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 1
+   "order": 21
   },
   {
    "id": "ph_teachers_day_kids_teacher_02",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 아이가 학교 이야기를 할 때마다 즐거워해요.\n진심으로 감사드립니다.",
+   "text": "{name} 덕분에 아이가\n매일 웃으며\n학교에 갑니다.",
+   "topic": "thanks",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 2
+   "order": 22
   },
   {
    "id": "ph_teachers_day_kids_teacher_03",
@@ -22173,26 +22218,28 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 스승의 날 축하드립니다.\n늘 건강하시고 행복하세요.",
+   "text": "{name} 발표를 무서워하던 아이가\n요즘은 손을 먼저 든대요.\n감사합니다.",
+   "topic": "growth",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 3
+   "order": 1
   },
   {
    "id": "ph_teachers_day_kids_teacher_04",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 한 해 동안 아이를 잘 이끌어 주셔서 감사합니다.\n늘 응원하겠습니다.",
+   "text": "{name} 책 싫어하던 아이가\n요즘 도서관에\n매일 들러요.",
+   "topic": "growth",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 18
+   "order": 2
   },
   {
    "id": "ph_teachers_day_kids_teacher_05",
@@ -22201,7 +22248,23 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 감사드려요.\n덕분에 아이가 매일\n즐겁게 학교에 가요.",
+   "text": "{name} 삐뚤빼뚤하던 아이 글씨가\n몰라보게\n반듯해졌어요.",
+   "topic": "growth",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_06",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 수많은 아이들\n하나하나 살피시느라\n늘 고생 많으세요.",
+   "topic": "hardwork",
    "imageSub": [
     "carnation",
     "card"
@@ -22209,32 +22272,19 @@
    "order": 4
   },
   {
-   "id": "ph_teachers_day_kids_teacher_06",
+   "id": "ph_teachers_day_kids_teacher_07",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 스승의 날을 맞아\n감사 인사드립니다.\n늘 건강하시길 바랍니다.",
+   "text": "{name} 요즘 교실 안팎으로\n힘드실 일 많으시죠.\n늘 응원합니다.",
+   "topic": "hardwork",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 19
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_07",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아이가 매일 학교 가는 걸\n즐거워해요.\n정말 감사드려요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 5
+   "order": 23
   },
   {
    "id": "ph_teachers_day_kids_teacher_08",
@@ -22243,26 +22293,28 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 아이 마음을 먼저\n봐 주셔서 감사해요.\n늘 건강하세요.",
+   "text": "{name} 스승의 날\n진심으로 축하드려요.\n늘 건강하세요.",
+   "topic": "health",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 6
+   "order": 5
   },
   {
    "id": "ph_teachers_day_kids_teacher_09",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 늘 건강하시고\n평안하시길 바랍니다.\n스승의 날 감사드립니다.",
+   "text": "{name} 목 많이 쓰시는데\n따뜻한 물 자주 드시고\n건강 챙기세요.",
+   "topic": "health",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 20
+   "order": 6
   },
   {
    "id": "ph_teachers_day_kids_teacher_10",
@@ -22271,7 +22323,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 덕분에 아이가\n많이 밝아졌어요.\n진심으로 감사드려요.",
+   "text": "{name} 아이가 며칠 동안\n몰래 감사 편지를\n썼대요.",
+   "topic": "letter",
    "imageSub": [
     "carnation",
     "card"
@@ -22285,7 +22338,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 아이가 학교에서 제일\n좋아하는 분이세요.\n늘 감사드려요.",
+   "text": "{name} 아이가 직접 쓴\n감사 인사,\n예쁘게 받아 주세요.",
+   "topic": "letter",
    "imageSub": [
     "carnation",
     "card"
@@ -22299,133 +22353,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 한결같은 가르침에\n감사드립니다.\n늘 건강하십시오.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 21
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_13",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 늘 아이 편이 되어 주셔서\n고맙습니다.\n스승의 날 축하드려요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 9
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_14",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 스승의 날 축하드려요.\n늘 아이들 곁을\n지켜 주셔서 감사해요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 10
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_15",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 아이를 믿어 주셔서\n감사합니다.\n덕분에 자신감이 생겼어요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 22
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_16",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아이가 오늘도 학교 이야기로\n저녁 내내 신났어요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 11
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_17",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 작은 변화도 알아봐\n주셔서 감사해요.\n아이가 많이 자랐어요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 12
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_18",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 늘 애써 주시는 마음\n잊지 않겠습니다.\n늘 건강하십시오.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 23
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_19",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 늘 웃는 얼굴로\n맞아 주셔서 감사해요.\n아이가 참 좋아해요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 13
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_20",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아이와 함께\n감사 인사 전해요.\n늘 건강하고 행복하세요.",
-   "imageSub": [
-    "carnation",
-    "card"
-   ],
-   "order": 14
-  },
-  {
-   "id": "ph_teachers_day_kids_teacher_21",
-   "occasion": "teachers_day",
-   "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 깊은 감사의 마음을\n전합니다. 늘 평안하시고\n건강하시길 바랍니다.",
+   "text": "{name} 스승의 날을 맞아\n깊은 감사의 마음을\n전합니다.",
+   "topic": "thanks",
    "imageSub": [
     "carnation",
     "card"
@@ -22433,18 +22362,118 @@
    "order": 24
   },
   {
-   "id": "ph_teachers_day_kids_teacher_22",
+   "id": "ph_teachers_day_kids_teacher_13",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날을 맞아 감사 인사드려요.\n올해 처음 학교에 들어간 아이가 낯설어 아침마다 울었는데, 교실 앞까지 나와 손잡아 주신 덕분에 지금은 혼자 씩씩하게 들어가요. 그 손이 아이에게 얼마나 큰 힘이었는지 몰라요.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_14",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하드려요.\n친구 관계로 힘들어하던 아이가 상담 이후 많이 밝아졌어요. 아이 이야기를 끝까지 들어 주시고 친구들과 다시 어울릴 수 있게 살펴 주셔서 정말 감사드립니다.",
+   "topic": "growth",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_15",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 늘 감사드려요.\n얼마 전 아이가 학교에서 돌아와 커서 자기도 선생님 같은 사람이 되고 싶다고 하더라고요. 아이 마음에 그런 꿈을 심어 주셔서 감사합니다.",
+   "topic": "growth",
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_16",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 스승의 날을 맞아 감사의 마음을 담아 인사드립니다.\n요즘 교실 안팎으로 감당하셔야 할 일이 많다는 이야기를 자주 듣습니다. 그 가운데서도 아이들 한 명 한 명을 놓치지 않으려 애쓰시는 모습에 학부모로서 깊이 감사드립니다.",
+   "topic": "hardwork",
+   "order": 16
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_17",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하드려요.\n아이가 드린다고 며칠 동안 몰래 편지를 썼어요. 맞춤법은 조금 틀렸지만 한 글자 한 글자 정성껏 썼으니 예쁘게 봐 주세요. 아이 마음이 그대로 담겨 있어요.",
+   "topic": "letter",
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_18",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 진심으로 감사드립니다.\n작년 이맘때만 해도 아이가 수학을 제일 싫어했는데, 요즘은 문제를 풀고 나서 '엄마, 이거 재밌어'라고 해요. 아이에게 할 수 있다는 자신감을 심어 주셔서 감사해요.",
+   "topic": "thanks",
+   "order": 5
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_19",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하드려요.\n환절기에 아이들 감기가 돌아서 교실 챙기시느라 더 힘드실 것 같아요. 부디 본인 건강도 꼭 챙기세요. 늘 감사드려요. 남은 학기도 잘 부탁드립니다.",
+   "topic": "health",
+   "order": 6
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_20",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날을 맞아 감사 인사드립니다.\n학기 초 상담 때 아이가 집중을 잘 못 한다고 걱정을 말씀드렸던 거 기억하시죠. 그 뒤로 자리도 바꿔 주시고 작은 칭찬도 자주 해 주셔서 요즘은 숙제도 스스로 해요. 아이가 달라지는 걸 보면서 교육의 힘을 새삼 느껴요.",
+   "topic": "growth",
+   "order": 7
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_21",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 스승의 날을 맞아 감사의 마음을 전합니다.\n교실에서 아이들과 보내시는 하루가 얼마나 고된지, 저희 아이 하나 키우면서도 매일 느끼니 짐작이 됩니다. 스무 명이 넘는 아이들의 마음을 하나하나 들여다보시는 일이 어떻게 가능한지 늘 존경스럽습니다.\n저희 아이가 올해 학교를 좋아하게 된 건 모두 그 따뜻한 관심 덕분입니다. 아이가 '우리 선생님은 내 말을 끝까지 들어 줘'라고 자랑하던 날, 저도 모르게 눈물이 났어요.\n늘 건강하시고, 선생님의 하루에도 작은 기쁨들이 가득하길 바랍니다. 진심으로 감사드립니다.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_kids_teacher_22",
+   "occasion": "teachers_day",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 남은 한 해도\n잘 부탁드려요.\n늘 감사드립니다.",
+   "text": "{name} 학부모 상담 주간까지\n겹쳐 많이 바쁘시죠.\n늘 감사드립니다.",
+   "topic": "hardwork",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 15
+   "order": 25
   },
   {
    "id": "ph_teachers_day_kids_teacher_23",
@@ -22453,26 +22482,28 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 아이가 쓴 편지에\n마음을 함께 담아요.\n늘 감사드려요.",
+   "text": "{name} 작년 담임 맡아 주신\n은혜 잊지 않고 있어요.\n스승의 날 축하드려요.",
+   "topic": "thanks",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 16
+   "order": 9
   },
   {
    "id": "ph_teachers_day_kids_teacher_24",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 아이들을 향한 정성에\n고개 숙여 감사드립니다.\n늘 건강하십시오.",
+   "text": "{name} 편식 심하던 아이가\n급식 다 먹었다고\n자랑해요. 감사해요.",
+   "topic": "growth",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 25
+   "order": 10
   },
   {
    "id": "ph_teachers_day_kids_teacher_25",
@@ -22481,32 +22512,39 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 언제나 응원할게요.\n아이들 곁에 계셔 주셔서\n감사해요.",
+   "text": "{name} 아이가 손편지에\n'우리 선생님 최고'라고\n크게 썼어요.",
+   "topic": "letter",
    "imageSub": [
     "carnation",
     "card"
    ],
-   "order": 17
+   "order": 11
   },
   {
    "id": "ph_teachers_day_kids_teacher_26",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 스승의 날 축하드려요.\n아이가 요즘 집에 오면 가장 먼저 꺼내는 이야기가 학교에서 있었던 일이에요. 그만큼 학교 생활이 즐겁다는 뜻이겠지요. 늘 따뜻하게 살펴 주셔서 감사해요.",
-   "order": 1
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 늘 건강하시고\n교단에서 오래\n아이들 곁에 계셔 주십시오.",
+   "topic": "health",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 26
   },
   {
    "id": "ph_teachers_day_kids_teacher_27",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 스승의 날을 맞아 감사 인사드립니다.\n학기 초에 낯을 많이 가리던 아이가 요즘은 친구들과 어울려 노는 이야기를 자주 합니다. 아이의 속도에 맞춰 기다려 주신 덕분이라고 생각합니다.",
-   "order": 11
+   "text": "{name} 졸업한 지 일 년이 지났는데도 아이가 아직 담임 선생님 이야기를 자주 해요.\n중학교에 가서도 힘들 때마다 '그때 선생님이 이렇게 말씀하셨어'라며 버티더라고요. 그 가르침이 아이 안에 계속 살아 있어요. 스승의 날 감사드려요.",
+   "topic": "thanks",
+   "order": 8
   },
   {
    "id": "ph_teachers_day_kids_teacher_28",
@@ -22515,8 +22553,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 늘 감사드려요.\n얼마 전 상담 때 아이의 좋은 점을 하나하나 짚어 주셔서 정말 큰 힘이 됐어요. 집에서는 미처 보지 못했던 모습이라 저도 많이 배웠어요.",
-   "order": 2
+   "text": "{name} 스승의 날 축하드려요.\n현장 체험 학습 때 아이들 스무 명 넘게 인솔하시느라 하루 종일 쉬지도 못하셨다고 들었어요. 덕분에 아이가 평생 기억할 추억이 생겼어요. 감사합니다.",
+   "topic": "hardwork",
+   "order": 9
   },
   {
    "id": "ph_teachers_day_kids_teacher_29",
@@ -22525,17 +22564,23 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 스승의 날 축하드려요.\n아이가 선생님께 드린다고 며칠 동안 몰래 편지를 썼어요. 맞춤법은 조금 틀렸어도 마음은 진심이에요. 늘 아이들 곁을 지켜 주셔서 감사해요.",
-   "order": 3
+   "text": "{name} 스승의 날 진심으로 감사드려요.\n전학 와서 친구 하나 없던 아이에게 짝꿍을 세심하게 정해 주시고 반 아이들과 어울릴 수 있게 도와주셔서 지금은 친구 집에 놀러 가느라 바빠요. 그 배려를 잊지 않을게요.",
+   "topic": "growth",
+   "order": 10
   },
   {
    "id": "ph_teachers_day_kids_teacher_30",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 스승의 날을 맞아 진심으로 감사드립니다.\n많은 아이들을 돌보시느라 늘 바쁘실 텐데도 아이 하나하나에게 관심을 기울여 주시는 모습에 깊이 감동했습니다. 늘 건강하시길 바랍니다.",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 유치원 때부터\n아이를 아껴 주신 마음,\n늘 고맙게 간직할게요.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
    "order": 12
   },
   {
@@ -22544,9 +22589,14 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 늘 감사드려요.\n수학을 그렇게 싫어하던 아이가 요즘은 문제 푸는 게 재미있다고 해요. 칭찬 한마디에 아이가 이렇게 달라질 수 있다는 걸 덕분에 알았어요.",
-   "order": 4
+   "length": "short",
+   "text": "{name} 스승의 날 축하드려요.\n방학까지 아프지 마시고\n힘내세요.",
+   "topic": "health",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 13
   },
   {
    "id": "ph_teachers_day_kids_teacher_32",
@@ -22555,8 +22605,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 스승의 날 축하드려요.\n아이가 친구 문제로 힘들어할 때 따로 불러서 이야기를 들어 주셨다고 들었어요. 그날 집에 와서 한결 편해진 얼굴로 웃더라고요. 정말 감사했어요.",
-   "order": 5
+   "text": "{name} 스승의 날을 맞아 아이와 함께 인사드려요.\n아이가 '선생님 덕분에 받아쓰기 백 점 받았어요'라고 꼭 적어 달래요. 그 백 점 시험지가 지금 우리 집 냉장고에 붙어 있어요. 감사합니다.",
+   "topic": "letter",
+   "order": 11
   },
   {
    "id": "ph_teachers_day_kids_teacher_33",
@@ -22565,8 +22616,9 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 한 해 동안 아이를 따뜻하게 이끌어 주셔서 감사합니다.\n학년이 바뀌어도 아이는 늘 이 반에서 보낸 시간을 소중하게 기억할 것 같습니다. 앞으로도 늘 건강하시고 평안하시길 바랍니다.",
-   "order": 13
+   "text": "{name} 스승의 날을 맞아 감사의 인사를 올립니다.\n아이들을 가르치는 일이 해마다 더 어려워지고 있다는 이야기를 들을 때마다 마음이 무겁습니다. 그럼에도 교실을 지켜 주시는 선생님들 덕분에 저희 아이들이 배우고 자랍니다. 늘 감사드리며 응원하겠습니다.",
+   "topic": "hardwork",
+   "order": 17
   },
   {
    "id": "ph_teachers_day_kids_teacher_34",
@@ -22574,9 +22626,14 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 스승의 날 감사드려요.\n아이가 요즘 책을 부쩍 많이 읽어요. 수업 시간에 들려주신 이야기가 너무 재미있어서 직접 찾아 읽게 됐대요. 아이에게 좋은 습관을 만들어 주셔서 감사해요.",
-   "order": 6
+   "length": "short",
+   "text": "{name} 올해 우리 아이\n담임이 되어 주셔서\n정말 다행이에요.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 14
   },
   {
    "id": "ph_teachers_day_kids_teacher_35",
@@ -22584,9 +22641,14 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 늘 아이를 믿어 주셔서 감사해요.\n실수가 잦은 아이라 걱정이 많았는데, 괜찮다고, 다시 해 보면 된다고 다독여 주신다는 이야기를 듣고 마음이 놓였어요. 아이도 그 말을 참 좋아해요.",
-   "order": 7
+   "length": "short",
+   "text": "{name} 부끄럼 많던 아이가\n학예회 무대에서\n노래했어요. 감사해요.",
+   "topic": "growth",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 15
   },
   {
    "id": "ph_teachers_day_kids_teacher_36",
@@ -22594,9 +22656,14 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 스승의 날을 맞아 감사의 마음을 전합니다.\n아이들의 이야기에 귀 기울이시고 하나하나 정성껏 답해 주시는 모습에 늘 감사하고 있습니다. 남은 한 해도 잘 부탁드립니다.",
-   "order": 14
+   "length": "short",
+   "text": "{name} 아이에게 배움의 즐거움을\n알려 주셔서\n깊이 감사드립니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 27
   },
   {
    "id": "ph_teachers_day_kids_teacher_37",
@@ -22605,8 +22672,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 스승의 날 축하드려요.\n전학 와서 아는 친구가 하나도 없던 아이가 처음 학교에서 웃으면서 나왔던 날을 잊지 못해요. 첫날부터 짝꿍을 정해 주시고 살펴 주신 덕분이에요.",
-   "order": 8
+   "text": "{name} 스승의 날 감사드려요.\n아이가 요즘 저녁마다 오늘 배운 걸 저한테 가르쳐 준다며 칠판 놀이를 해요. 수업 시간 말투까지 그대로 따라 하는 걸 보면 얼마나 좋아하는지 알 것 같아요.",
+   "topic": "growth",
+   "order": 12
   },
   {
    "id": "ph_teachers_day_kids_teacher_38",
@@ -22614,19 +22682,29 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 늘 감사해요.\n아이가 요즘 발표를 해 보고 싶다고 해서 깜짝 놀랐어요. 수줍음이 많아서 손도 못 들던 아이였거든요. 기회를 주시고 기다려 주셔서 감사해요.",
-   "order": 9
+   "length": "short",
+   "text": "{name} 방과 후까지 남아\n아이들 챙기시는 모습\n늘 감사해요.",
+   "topic": "hardwork",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 16
   },
   {
    "id": "ph_teachers_day_kids_teacher_39",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 늘 아이를 세심하게 살펴 주셔서 감사합니다.\n아이가 아파서 결석했을 때 따로 안부를 물어 주셨던 일을 아직도 고맙게 기억하고 있습니다. 그 따뜻한 관심이 아이에게 큰 힘이 되었습니다.",
-   "order": 15
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이가 그린 그림\n한 장 보내 드려요.\n담임 선생님 얼굴이래요.",
+   "topic": "letter",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 17
   },
   {
    "id": "ph_teachers_day_kids_teacher_40",
@@ -22634,19 +22712,25 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 스승의 날 축하드려요.\n학기 초에 아이가 학교 가기 싫다고 울던 때가 엊그제 같은데, 요즘은 아침마다 먼저 일어나서 가방을 챙겨요. 그 변화가 하루아침에 생긴 게 아니라는 걸 알아요. 매일 아이 이름을 불러 주시고, 잘한 일을 찾아 칭찬해 주시고, 힘든 날에는 조용히 기다려 주셨던 그 시간들이 쌓여서 지금의 아이가 된 것 같아요.\n늘 많은 아이들을 돌보시느라 지치실 때도 많으실 텐데, 그런 내색 없이 웃는 얼굴로 맞아 주셔서 정말 감사해요. 건강 꼭 챙기세요.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 스승의 날 축하드려요.\n요즘 감기 걸리셔서 목소리가 쉬셨다고 아이가 걱정을 많이 하더라고요. 아이들이 조용히 하겠다고 약속했대요. 얼른 나으시고 건강하세요.",
+   "topic": "health",
+   "order": 13
   },
   {
    "id": "ph_teachers_day_kids_teacher_41",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 스승의 날을 맞아 진심으로 감사 인사드립니다.\n올해 아이에게는 유난히 힘든 일이 많았습니다. 집안 사정으로 마음이 많이 흔들렸던 시기에 아이가 학교에서만큼은 웃을 수 있었던 것은 늘 곁에서 지켜봐 주시고 다독여 주신 덕분이라고 생각합니다.\n부모로서 미처 다 채워 주지 못한 부분을 대신 채워 주셨습니다. 그 고마움을 어떻게 다 표현해야 할지 모르겠습니다. 아이도 이 시간을 오래도록 기억할 것입니다. 늘 건강하시고 평안하시길 바랍니다.",
-   "order": 6
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이가 커서도\n오래 기억할\n한 해를 만들어 주셨어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 18
   },
   {
    "id": "ph_teachers_day_kids_teacher_42",
@@ -22654,9 +22738,10 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 늘 감사드려요.\n얼마 전 아이가 학교에서 돌아와 커서 선생님 같은 사람이 되고 싶다고 하더라고요. 이유를 물었더니 친구가 울 때 선생님이 꼭 안아 주시는 걸 봤대요. 그 말을 듣고 한참 동안 마음이 따뜻했어요.\n공부를 가르쳐 주시는 것도 감사하지만, 사람을 대하는 마음을 몸소 보여 주셔서 더 감사해요. 아이가 이렇게 좋은 어른을 곁에서 보며 자랄 수 있다는 게 저희에게는 큰 복이에요. 스승의 날 진심으로 축하드려요.",
-   "order": 2
+   "length": "medium",
+   "text": "{name} 스승의 날 축하드려요.\n학기 초에 아이가 고집이 세서 걱정했는데, 친구들과 의견이 다를 때 먼저 들어 보는 법을 배웠다고 해요. 공부보다 더 중요한 걸 가르쳐 주셔서 감사합니다.",
+   "topic": "growth",
+   "order": 14
   },
   {
    "id": "ph_teachers_day_kids_teacher_43",
@@ -22664,19 +22749,25 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 스승의 날을 맞아 감사한 마음 전해요.\n아이가 유치원 때부터 글씨 쓰는 걸 유난히 힘들어했어요. 집에서 아무리 연습시켜도 늘 울면서 끝나곤 했는데, 올해 들어서 받아쓰기 공책을 자랑스럽게 보여 주더라고요. 알고 보니 매일 짧게라도 따로 봐 주셨다고 하더라고요.\n바쁘신 와중에 아이 한 명 한 명에게 그렇게 마음을 써 주신다는 게 얼마나 어려운 일인지 알기에 더 감사해요. 아이가 처음으로 잘한다는 기분을 느끼게 해 주셔서 고맙습니다.",
-   "order": 3
+   "length": "short",
+   "text": "{name} 고3 1년 동안\n아이 진로 함께 고민해 주셔서\n감사드려요.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 19
   },
   {
    "id": "ph_teachers_day_kids_teacher_44",
    "occasion": "teachers_day",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 한 해를 마무리하며 깊은 감사의 마음을 전합니다.\n처음 이 반에 배정되었을 때 아이는 새 친구들과 낯선 교실 때문에 많이 긴장했습니다. 그런 아이에게 먼저 말을 걸어 주시고, 작은 역할을 맡겨 자신감을 키워 주신 덕분에 아이가 한 해 동안 몰라보게 성장했습니다.\n이제 다음 학년으로 올라가지만, 아이는 이 교실에서 보낸 시간을 오래도록 소중하게 간직할 것입니다. 저희 가족도 그 고마움을 잊지 않겠습니다. 앞으로도 늘 건강하시고 행복하시길 진심으로 바랍니다.",
-   "order": 7
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 감사드립니다.\n고3 내내 아이 성적이 흔들릴 때마다 늦은 시간까지 상담해 주시고, 결과보다 과정을 믿어 주셔서 아이가 끝까지 버틸 수 있었어요. 아이도 평생 잊지 못할 거예요.",
+   "topic": "thanks",
+   "order": 15
   },
   {
    "id": "ph_teachers_day_kids_teacher_45",
@@ -22684,9 +22775,14 @@
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 스승의 날 진심으로 축하드려요.\n아이가 지난달에 친구와 크게 다투고 한동안 학교에 가기 싫어했던 일이 있었어요. 부모로서 어떻게 도와줘야 할지 몰라 막막했는데, 두 아이를 따로 불러 천천히 이야기를 들어 주시고 화해할 수 있게 도와주셨다고 들었어요.\n그 뒤로 아이가 그 친구와 더 가까워졌다며 웃는 걸 보면서 정말 감사했어요. 누가 옳고 그른지를 가리기보다 서로의 마음을 알게 해 주셨던 거죠. 아이에게 평생 남을 배움을 주셔서 고맙습니다.",
-   "order": 4
+   "length": "short",
+   "text": "{name} 운동회 준비로\n땀 흘리시던 모습\n아이가 다 봤대요.",
+   "topic": "hardwork",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 20
   },
   {
    "id": "ph_teachers_day_kids_teacher_46",
@@ -22694,29 +22790,759 @@
    "relation": "kids_teacher",
    "tone": "formal",
    "mood": "respectful",
-   "length": "long",
-   "text": "{name} 스승의 날을 맞아 감사의 마음을 담아 인사드립니다.\n요즘 교실 안팎으로 선생님들께서 감당하셔야 할 일이 얼마나 많은지 뉴스로 접할 때마다 마음이 무겁습니다. 그런 어려움 속에서도 늘 아이들 앞에서 밝은 모습을 잃지 않으시는 것을 보며 깊이 존경하게 되었습니다.\n저희 아이가 학교를 좋아하고 배우는 즐거움을 알아 가는 것은 모두 정성 어린 가르침 덕분입니다. 부모로서 늘 감사하고 있다는 것을 꼭 전해 드리고 싶었습니다. 늘 건강하시고 평안하시길 바랍니다.",
-   "order": 8
+   "length": "short",
+   "text": "{name} 아이와 함께\n감사한 마음 담아\n인사드립니다.",
+   "topic": "letter",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 28
   },
   {
-   "id": "ph_teachers_day_kids_teacher_47",
+   "id": "ph_teachers_day_children_01",
    "occasion": "teachers_day",
-   "relation": "kids_teacher",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘은 스승의 날이야.\n선생님께 감사 편지\n같이 써 볼까?",
+   "topic": "letter",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_children_02",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 선생님께\n'감사합니다' 한마디\n꼭 해 드려.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_children_03",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 작년 담임 선생님께도\n안부 인사\n드려 보자.",
+   "topic": "memory",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_children_04",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 좋은 선생님 만난 건\n큰 복이야.\n고마운 마음 잊지 마.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_children_05",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 편지에 맞춤법\n틀려도 괜찮아.\n마음이 중요해.",
+   "topic": "letter",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_teachers_day_children_06",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 아들, 오늘 스승의 날이니까 고등학교 때 담임 선생님께 연락 한번 드려 봐.\n너 방황할 때 끝까지 붙잡아 주셨던 분이잖아. 대학 잘 다니고 있다고 하면 정말 좋아하실 거야.",
+   "topic": "memory",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_children_07",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘 스승의 날이라고 선생님께 편지 드렸다며?\n엄마는 네가 그런 마음을 표현할 줄 아는 게 제일 자랑스러워. 고마운 걸 고맙다고 말하는 사람이 결국 좋은 사람이 되는 거야.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_children_08",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 우리 딸, 회사에서 처음 맞는 스승의 날이네.\n너한테 일을 하나하나 알려 주는 선배님 있다고 했지? 오늘 커피 한 잔이라도 사 드리면서 감사하다고 말해 봐. 그런 인연이 오래가.",
+   "topic": "mentor",
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_children_09",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 선생님 얼굴\n그려서 편지에\n붙여 드리자.",
+   "topic": "letter",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_teachers_day_children_10",
+   "occasion": "teachers_day",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 엄마도 오늘\n초등학교 때 선생님이\n생각나네.",
+   "topic": "memory",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_teachers_day_boss_01",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 스승의 날이라\n제 인생의 스승께\n감사 인사드립니다.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_boss_02",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 일보다 사람을\n먼저 가르쳐 주셔서\n감사합니다.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_boss_03",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 신입 때부터\n하나하나 가르쳐 주신 은혜\n잊지 않겠습니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_boss_04",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 팀장님 뒷모습 보며\n일하는 법을\n배웠습니다.",
+   "topic": "respect",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_boss_05",
+   "occasion": "teachers_day",
+   "relation": "boss",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 늘 감사해요.\n아이가 요즘 집에서도 정리 정돈을 스스로 해요. 교실에서 다 같이 정리하는 시간이 재미있었대요. 학교에서 배운 작은 습관이 집까지 이어지는 걸 보니 정말 고마워요.",
-   "order": 10
+   "text": "{name} 부장님, 스승의 날이라 꼭 인사드리고 싶었어요.\n신입 시절 보고서에 빨간 펜으로 한 줄 한 줄 고쳐 주시던 그 시간이 지금의 저를 만들었어요. 이제 저도 후배들에게 똑같이 해 주고 있어요.",
+   "topic": "mentor",
+   "order": 1
   },
   {
-   "id": "ph_teachers_day_kids_teacher_48",
+   "id": "ph_teachers_day_boss_06",
    "occasion": "teachers_day",
-   "relation": "kids_teacher",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 상무님, 스승의 날을 맞아 감사의 인사를 드립니다.\n학교를 떠난 뒤로 스승이라 부를 분을 다시 만나기 어렵다고 생각했는데, 상무님을 만나 그 생각이 틀렸다는 걸 알았습니다. 일을 대하는 태도와 사람을 대하는 마음을 상무님께 배웠습니다.\n저도 언젠가 누군가에게 그런 선배가 되겠습니다. 늘 건강하십시오.",
+   "topic": "mentor",
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_boss_07",
+   "occasion": "teachers_day",
+   "relation": "boss",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 스승의 날 진심으로 감사드려요.\n아이가 올해 처음으로 반장 선거에 나갔다가 떨어졌을 때, 집에 와서 한참을 울었어요. 그런데 다음 날 학교에 다녀와서는 언제 그랬냐는 듯 밝은 얼굴이더라고요. 떨어져도 용기 낸 게 더 멋진 거라고 반 친구들 앞에서 칭찬해 주셨다고요.\n그 한마디가 아이에게 얼마나 큰 힘이 되었는지 몰라요. 결과보다 과정을 봐 주시는 분을 만나서 아이가 실패를 두려워하지 않는 법을 배운 것 같아요. 정말 감사합니다.",
+   "length": "medium",
+   "text": "{name} 팀장님, 스승의 날이에요.\n처음 큰 실수를 했던 날, 혼내시는 대신 '이제 이건 절대 안 잊겠네'라고 웃으시던 게 생각나요. 그날 이후로 실수가 두렵지 않게 됐어요. 감사합니다.",
+   "topic": "memory",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_boss_08",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 스승의 날을 맞아\n늘 건강하시길\n바랍니다.",
+   "topic": "health",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
    "order": 5
+  },
+  {
+   "id": "ph_teachers_day_boss_09",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 회사를 떠나셨어도\n여전히 제 마음속\n스승이십니다.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_teachers_day_boss_10",
+   "occasion": "teachers_day",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 스승의 날을 맞아 존경의 마음을 전합니다.\n퇴임하신 지 몇 해가 지났지만, 회의 때마다 '근거부터 보자'고 하시던 말씀이 여전히 제 업무의 기준입니다. 건강하시고 평안하십시오.",
+   "topic": "respect",
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_coworker_01",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 제 사수가\n되어 줘서\n고마워요.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_coworker_02",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 선배 덕분에\n일이\n즐거워졌어요.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_coworker_03",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 선생님\n동기들 모두\n축하해요.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_coworker_04",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모르는 거\n물을 때마다\n고마웠어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_coworker_05",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날이라 꼭 말하고 싶었어요.\n입사하고 아무것도 모를 때 엑셀 함수부터 보고서 쓰는 법까지 다 알려 준 게 선배예요. 오늘 점심은 제가 살게요.",
+   "topic": "mentor",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_coworker_06",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하해요.\n교사 그만두고 우리 회사 와서 교육 업무 맡은 지 벌써 3년이네요. 신입들이 선배 수업이 제일 귀에 쏙쏙 들어온대요. 역시 선생님은 선생님이에요.",
+   "topic": "teacher",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_coworker_07",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 스승의 날 기념\n커피는\n제가 쏩니다.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_teachers_day_coworker_08",
+   "occasion": "teachers_day",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날이라 생각해 보니 제 회사 생활의 첫 스승은 선배였어요.\n힘들 때마다 '처음엔 다 그래'라고 해 주던 말이 큰 위로였어요. 늘 고마워요.",
+   "topic": "thanks",
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_friend_01",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 스승의 날\n축하한다,\n김 선생.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_friend_02",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 애들 가르치느라\n목 다 쉬었지?\n고생 많다.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_friend_03",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 고3 담임\n아직도\n생각나냐?",
+   "topic": "memory",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_friend_04",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘은\n네가 주인공이다.\n축하해.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_teachers_day_friend_05",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하한다.\n요즘 학교 일 힘들다는 뉴스 볼 때마다 네 생각 난다. 그래도 학생들 이야기할 때 네 얼굴은 늘 밝더라. 오늘은 맛있는 거 먹어라. 내가 쏜다.",
+   "topic": "teacher",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_friend_06",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 스승의 날이라 우리 고등학교 담임 선생님 생각이 나서 연락처 수소문해 봤는데 퇴직하셨더라.\n다음 달에 우리 반 애들 몇 명이랑 같이 찾아뵙기로 했어. 너도 같이 가자.",
+   "topic": "memory",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_friend_07",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하해, 친구야.\n이십 년 가까이 교단에 서면서 힘든 날도 많았을 텐데 아직도 아이들 이야기만 나오면 눈이 반짝이는 네가 진짜 대단하다. 너 같은 선생님 만난 애들은 복 받은 거다.",
+   "topic": "teacher",
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_friend_08",
+   "occasion": "teachers_day",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 스승의 날이다.\n몸 상하지 말고\n오래 교단에 서라.",
+   "topic": "health",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_teachers_day_siblings_01",
+   "occasion": "teachers_day",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 스승의 날 축하해요.\n우리 집 자랑\n선생님.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_siblings_02",
+   "occasion": "teachers_day",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 애들한테 시달려도\n오늘만큼은\n웃는 하루 되길.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_siblings_03",
+   "occasion": "teachers_day",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 누나, 스승의 날 축하해.\n어릴 때 나 숙제 봐 준다고 매일 저녁 식탁에서 선생님 놀이 하던 누나가 진짜 선생님이 될 줄 알았어. 누나 반 애들은 복 받았다.",
+   "topic": "teacher",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_siblings_04",
+   "occasion": "teachers_day",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 스승의 날 축하해요.\n요즘 학년 말이라 업무가 많아 늦게까지 학교에 있다고 들었어요. 목 아끼고 건강 챙겨요. 주말에 맛있는 거 해 줄게요. 오늘 하루는 꼭 일찍 퇴근해요.",
+   "topic": "health",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_siblings_05",
+   "occasion": "teachers_day",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 나 수학 과외\n해 주던 형이\n이제 진짜 선생님이네.",
+   "topic": "memory",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_spouse_01",
+   "occasion": "teachers_day",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 스승의 날 축하해.\n당신 같은 선생님 만난\n애들은 행운이야.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_spouse_02",
+   "occasion": "teachers_day",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘은\n저녁 내가 할게.\n푹 쉬어, 선생님.",
+   "topic": "hardwork",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_spouse_03",
+   "occasion": "teachers_day",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 스승의 날 축하해.\n밤마다 학생들 상담 기록 정리하고 다음 날 수업 준비하는 거 옆에서 보면서 늘 존경스러웠어. 당신 같은 사람이 교실에 있다는 게 다행이야.",
+   "topic": "teacher",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_spouse_04",
+   "occasion": "teachers_day",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 스승의 날 축하해요.\n오늘은 학생 말고\n당신만 생각해요.",
+   "topic": "hardwork",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_spouse_05",
+   "occasion": "teachers_day",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 졸업한 제자가 당신한테 연락했다며.\n스승의 날에 그런 연락 받는 거, 선생님한테는 제일 큰 상이잖아. 축하해. 오늘 저녁 맛있는 거 먹자. 그 제자 이야기도 들려주고.",
+   "topic": "teacher",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_acquaintance_01",
+   "occasion": "teachers_day",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모임의 선생님들,\n스승의 날\n축하드려요.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_acquaintance_02",
+   "occasion": "teachers_day",
+   "relation": "acquaintance",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 모임에서 늘 좋은 말씀\n나눠 주셔서\n감사합니다.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_teachers_day_acquaintance_03",
+   "occasion": "teachers_day",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 단톡방에 계신 선생님들, 스승의 날 축하드려요.\n학교에서 아이들 챙기시느라 바쁘신 와중에도 모임까지 챙겨 주셔서 늘 감사해요. 오늘은 편히 쉬세요.",
+   "topic": "teacher",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_acquaintance_04",
+   "occasion": "teachers_day",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 회장님, 스승의 날이라 감사 인사 전해요.\n처음 동호회 들어왔을 때 아무것도 모르던 저한테 하나하나 알려 주셔서 지금은 제가 신입 회원들을 챙기고 있어요. 늘 감사합니다.",
+   "topic": "mentor",
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_acquaintance_05",
+   "occasion": "teachers_day",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 스승의 날\n진심으로 축하드려요.\n늘 건강하세요.",
+   "topic": "health",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_parents_01",
+   "occasion": "teachers_day",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 평생 교단에 서신\n아빠, 스승의 날\n축하드려요.",
+   "topic": "teacher",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_parents_02",
+   "occasion": "teachers_day",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아빠 제자분들이\n아직 찾아온다니\n정말 자랑스러워요.",
+   "topic": "memory",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_teachers_day_parents_03",
+   "occasion": "teachers_day",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마, 스승의 날 축하드려요.\n퇴직하신 지 오래됐는데도 해마다 제자분들한테 연락이 오는 걸 보면 엄마가 얼마나 좋은 선생님이셨는지 알 것 같아요. 저도 엄마 같은 어른이 되고 싶어요.",
+   "topic": "teacher",
+   "order": 1
+  },
+  {
+   "id": "ph_teachers_day_parents_04",
+   "occasion": "teachers_day",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 제 인생 첫 선생님은\n엄마 아빠였어요.\n감사해요.",
+   "topic": "mentor",
+   "imageSub": [
+    "carnation",
+    "card"
+   ],
+   "order": 3
   },
   {
    "id": "ph_thanks_parents_01",
