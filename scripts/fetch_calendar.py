@@ -83,6 +83,8 @@ def fetch_year(key: str, year: int) -> dict:
 
 def main() -> int:
     key = os.environ.get("DATA_GO_KR_KEY", "").strip()
+    if "%" in key:
+        key = urllib.parse.unquote(key)
     if not key:
         print("DATA_GO_KR_KEY 환경변수가 없습니다 (GitHub Secrets).", file=sys.stderr)
         return 2
