@@ -245,8 +245,27 @@ def main() -> int:
             if f.is_file():
                 shutil.copyfile(f, root / f.name)
 
+    # 콘텐츠 버전·변경 내역(2026-12-08 현식 요청): 앱이 버전으로 새 데이터를 알아채고, 설정에서 무엇이 바뀌었는지 보여 준다
+    content_version, changelog = 0, []
+    if (src / "changelog.yaml").is_file():
+        entries = load_yaml(src / "changelog.yaml").get("changelog") or []
+        prev = None
+        for i, e in enumerate(entries):
+            where = f"changelog[{i}]"
+            if not isinstance(e.get("version"), int): raise BuildError(f"{where}: version은 정수")
+            if prev is not None and e["version"] >= prev: raise BuildError(f"{where}: version은 위로 갈수록 커야 함")
+            if not e.get("items"): raise BuildError(f"{where}: items 비어 있음")
+            prev = e["version"]
+            changelog.append({"version": e["version"], "date": str(e["date"]), "title": e.get("title", ""),
+                              "items": [str(x) for x in e["items"]]})
+        if changelog:
+            content_version = changelog[0]["version"]
+        changelog = changelog[:20]
+
     manifest = {
         "schema": SCHEMA,
+        "contentVersion": content_version,
+        "changelog": changelog,
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "minAppVersion": 1,
         "assetBaseUrl": args.base_url.rstrip("/") + "/v1/img/" if args.base_url else "img/",
