@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "src" / "images"
 STYLES = {"jeongmul", "drawn", "flower", "hanji"}
 HOLIDAYS = {"seol", "chuseok", "xmas", "yearend", "newyear", "dongji"}
-LISTS = ["final-image-list.csv", "winter-season-images.csv"]
+LISTS = ["final-image-list.csv", "winter-season-images.csv", "occasion-images.csv"]
 HOLIDAY_TAGS = {"seol": "seollal", "chuseok": "chuseok", "xmas": "christmas", "yearend": "year_end", "newyear": "new_year", "dongji": "dongji"}
 # today-<키>-... 파일의 태그 (오늘의 카드 기본 문구 고르기용)
 KEY_TAGS = {"mon": ["monday"], "tue": ["tuesday"], "wed": ["wednesday"], "thu": ["thursday"], "fri": ["friday"],
@@ -44,10 +44,16 @@ OBJECT_TAGS = {
     "bokjumeoni": ["lucky_pouch"], "tteokguk": ["tteokguk"], "songpyeon": ["songpyeon"],
     "moonwindow": ["full_moon"], "lantern": ["full_moon"], "candle": ["candle"], "dawn": ["sunrise"],
     "snowmaru": ["snow", "fruit"], "patjuk": ["patjuk"],
+    # 날 전용 배경(occasion-images.csv, 2026-12-08)
+    "carnation": ["carnation", "flower", "thanks"], "cake": ["cake", "birthday", "celebrate"],
+    "ricecake": ["cake", "birthday", "celebrate"], "bouquet": ["bouquet", "flower", "celebrate"],
+    "letter": ["letter", "thanks"], "window": ["comfort", "tea"], "sprout": ["sprout", "sunrise", "plant"],
+    "twocoffee": ["welcome", "coffee", "flower"], "home": ["home"],
 }
 
 def object_tags(file):
-    parts = file.removesuffix("-01").split("-")[2:]  # <묶음>-<계열|요일>-<소재...>
+    parts = file.removesuffix("-01").split("-")[2:]
+    if file.startswith("home-"): parts = parts + ["home"]  # <묶음>-<계열|요일>-<소재...>
     out = []
     for p in parts:
         for tag in OBJECT_TAGS.get(p, []):
@@ -162,7 +168,7 @@ def main():
     for r in rows:
         r["mood"] = mood.get(r["file"]); r["season"] = season_for(r); r["comfort"] = r["file"] in cond
         r["sub"] = r["sub"] + [t for t in object_tags(r["file"]) if t not in r["sub"]]
-        if r["comfort"]: r["sub"].append("comfort")
+        if r["comfort"] and "comfort" not in r["sub"]: r["sub"].append("comfort")
         dt = default_text(r["file"], r["use"], r["sub"], texts, used)
         if dt: r["defaultText"] = dt
         if r["comfort"] and r["season"]: errors.append(f"{r['file']}: 위로용은 계절·명절이 없어야 함")
