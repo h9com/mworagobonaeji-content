@@ -38,7 +38,7 @@ phrases:
   # 동료 12
   - { r: coworker, t: job, s: "이직 | 축하드려요. | 잘하실 거예요." }
   - { r: coworker, t: firstday, s: "첫 출근 | 축하해요. | 잘 부탁드려요!" }
-  - { r: coworker, t: open, s: "가게 오픈 | 소식 듣고 | 팀 단톡방 난리 났어요." }
+  - { r: coworker, t: open, s: "가게 오픈 | 소식에 | 팀 단톡방 난리예요." }
   - { r: coworker, t: startup, s: "사장님 명함 | 처음 받는 날 | 저 꼭 불러 주세요." }
   - { r: coworker, t: job, s: "새 회사 | 적응은 | 잘하고 계시죠?" }
   - { r: coworker, t: visit, s: "팀 회식 | 사장님 가게로 | 잡을게요." }
