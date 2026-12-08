@@ -930,7 +930,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생신 축하드려요.\n오늘은 아무것도 하지 마시고 편히 쉬세요.",
+   "text": "{name} 엄마 생신이라고\n아이들이 케이크를\n직접 고르겠대요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1086,22 +1086,22 @@
     "flower",
     "smile"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_birthday_wife_parents_02",
    "occasion": "birthday",
    "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 생신 축하드립니다.\n늘 따뜻하게 대해 주셔서 감사합니다.",
+   "text": "{name} 장인어른 좋아하시는\n횟집으로 저녁 예약했어요.\n생신 축하드립니다.",
    "imageSub": [
     "cake",
     "flower",
     "smile"
    ],
-   "order": 4
+   "order": 1
   },
   {
    "id": "ph_birthday_wife_parents_03",
@@ -1116,7 +1116,7 @@
     "flower",
     "smile"
    ],
-   "order": 1
+   "order": 2
   },
   {
    "id": "ph_birthday_wife_parents_04",
@@ -1125,7 +1125,7 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 생신 축하드립니다.\n곧 찾아뵙고 축하드리겠습니다.",
+   "text": "{name} 올해도 건강하게\n생신 맞으셔서 감사합니다.\n작은 선물 보내 드렸습니다.",
    "imageSub": [
     "cake",
     "flower",
@@ -1196,7 +1196,7 @@
     "flower",
     "smile"
    ],
-   "order": 2
+   "order": 3
   },
   {
    "id": "ph_birthday_wife_parents_11",
@@ -1260,7 +1260,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생신 축하드려요.\n주말에 아이들이랑 같이 갈게요.",
+   "text": "{name} 아이들이 할머니 생신\n노래를 연습하고 있어요.\n주말에 들려 드릴게요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1330,7 +1330,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 어머님, 생신 축하드려요.\n늘 저희 챙겨 주셔서\n감사해요. 건강하세요.",
+   "text": "{name} 미역국은 제가\n끓여 갈게요. 어머님은\n오늘 아무것도 하지 마세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1345,7 +1345,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 아버님, 생신 축하드려요.\n늘 묵묵히 가족을 챙겨 주셔서 감사해요. 이번 주말에 아이들이랑 찾아뵐게요. 아버님 좋아하시는 음식으로 저녁 준비해 갈게요. 늘 건강하시고 오래오래 저희 곁에 계셔 주세요.",
+   "text": "{name} 아버님, 생신 축하드려요.\n지난번에 허리 아프다고 하셨던 게 계속 마음에 걸렸어요. 이번 생신 선물은 아버님 좋아하시는 등산화 대신 편한 운동화로 골랐어요. 같이 산책 다니시라고요. 오래오래 건강하세요.",
    "order": 3
   },
   {
@@ -1370,7 +1370,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n오늘만큼은 하고 싶은 거 다 해요.",
+   "text": "{name} 언니 생일이라\n어릴 때 사진 꺼내 봤어.\n그때도 지금도 예뻐요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1470,7 +1470,7 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 생일 축하해.\n작은 선물 보냈어.\n오늘 하루 꼭 행복해.",
+   "text": "{name} 생일 축하해.\n엄마가 미역국 끓여 놓고\n기다리신대.",
    "imageSub": [
     "cake",
     "flower",
@@ -1595,7 +1595,7 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 생일 축하해\n좋은 하루 보내.",
+   "text": "{name} 벌써 우리\n이 나이다.\n생일 축하한다.",
    "imageSub": [
     "cake",
     "flower",
@@ -1750,7 +1750,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하드려요.\n가족분들과 함께\n좋은 하루 보내세요.",
+   "text": "{name} 생일 축하드려요.\n팀원들이 작은 케이크를\n준비했어요. 맛있게 드세요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1780,7 +1780,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n늘 고마운 동료예요.",
+   "text": "{name} 생일 축하해요.\n책상에 커피\n올려 뒀어요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1795,7 +1795,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n좋은 사람들이랑 즐거운 하루 보내요.",
+   "text": "{name} 점심은\n제가 살게요.\n생일 축하해요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1810,7 +1810,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하해요.\n올 한 해도 좋은 일만 가득하길!",
+   "text": "{name} 생일인데\n야근은 금지.\n축하해요.",
    "imageSub": [
     "cake",
     "flower",
@@ -1920,7 +1920,7 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 생일 축하드립니다.\n늘 함께해 주셔서 감사합니다.",
+   "text": "{name} 작은 꽃다발을\n사무실로 보내 드렸습니다.\n생일 축하드립니다.",
    "imageSub": [
     "cake",
     "flower",
@@ -1965,7 +1965,7 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 생일을 진심으로\n축하드립니다.\n늘 건강하시길 바랍니다.",
+   "text": "{name} 뜻깊은 생일 맞으신 것을\n축하드립니다.\n하시는 일마다 잘되시길.",
    "imageSub": [
     "cake",
     "flower",
@@ -2020,7 +2020,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 생일 축하드려요.\n다음 모임 때 같이 축하해요.",
+   "text": "{name} 모임 단톡방에\n축하 인사 줄 섰어요.\n생일 축하드려요.",
    "imageSub": [
     "cake",
     "flower",
@@ -2095,7 +2095,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 생일 축하드려요.\n늘 모임에서 먼저 챙겨 주시고 따뜻하게 대해 주셔서 감사해요. 오늘 하루는 가족분들께 축하 많이 받으시고 맛있는 것 드시면서 푹 쉬세요. 다음 모임 때 다 같이 축하해요.",
+   "text": "{name} 생일 축하드려요.\n지난달 이사 준비로 정신없으셨을 텐데, 새집에서 맞는 첫 생일이네요. 새 동네에서도 좋은 일만 가득하시길 바라요. 집들이 겸 생일 축하는 다음 모임에서 다 같이 해요.",
    "order": 3
   },
   {
@@ -2105,7 +2105,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 생일 진심으로 축하드려요.\n모임에서 늘 밝은 웃음으로 분위기를 만들어 주셔서 감사해요. 오늘 하루만큼은 가족분들께 마음껏 축하받으시고 행복한 시간 보내세요.",
+   "text": "{name} 생일 진심으로 축하드려요.\n요즘 아이 입시 때문에 마음 쓸 일이 많으시죠. 오늘 하루만큼은 걱정 내려놓고 좋아하시는 음식 드시면서 본인을 위해 보내셨으면 좋겠어요. 늘 응원하고 있어요.",
    "order": 4
   },
   {
@@ -4725,7 +4725,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 추석 잘 보내세요.\n곧 찾아뵐게요.\n오시는 길 조심하세요.",
+   "text": "{name} 장모님 송편이 벌써\n그리워요. 연휴 첫날\n일찍 출발할게요.",
    "imageSub": [
     "chuseok",
     "full_moon",
@@ -10725,7 +10725,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 잘 부탁드려요.",
+   "text": "{name} 새해에는 더 든든한\n팀원이 되겠습니다.\n올해도 많이 가르쳐 주세요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -11240,7 +11240,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해 복 많이 받으세요.\n올해도 모임에서 자주 봬요.\n건강하세요.",
+   "text": "{name} 올해는 모임에서\n더 자주 웃어요.\n새해 복 많이 받으세요.",
    "imageSub": [
     "new_year",
     "sunrise",
@@ -14005,7 +14005,7 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 설 잘 보내.\n내려가는 길 조심하고 거기서 보자.",
+   "text": "{name} 떡국은 엄마 집에서\n같이 먹자. 세뱃돈은\n조카들 몫으로 챙겨 놨어.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14385,7 +14385,7 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 설 잘 보내.\n연휴 동안 푹 쉬고 와.",
+   "text": "{name} 고향 가는 길\n막히지 않길.\n떡국 많이 먹고 와.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14500,7 +14500,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 설 명절 잘 보내세요.\n새해에도 잘 부탁드려요.",
+   "text": "{name} 올해 첫 명절,\n가족분들과 웃음 가득한\n시간 보내세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14565,7 +14565,7 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 새해 복 많이 받으십시오.\n지난 한 해 저희를 믿고 함께해 주셔서 진심으로 감사드립니다. 설 연휴 동안 가족분들과 편안한 시간 보내시고, 올해도 좋은 인연 이어 가기를 바랍니다.",
+   "text": "{name} 새해 복 많이 받으십시오.\n정미년 새해에는 귀사에 좋은 소식이 이어지길 바랍니다. 저희도 더 꼼꼼한 준비로 기대에 보답하겠습니다. 연휴 동안 편히 쉬시고 건강한 모습으로 다시 뵙겠습니다.",
    "order": 3
   },
   {
@@ -14645,7 +14645,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 가족과 함께\n따뜻하고 넉넉한 설 보내세요.\n새해 복 많이 받으세요.",
+   "text": "{name} 아이들 세뱃돈\n두둑이 받는 설 되길.\n가족분들께도 안부 전해요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -14675,7 +14675,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 연휴 푹 쉬시고\n명절 지나 반갑게 만나요.\n새해 복 많이 받으세요.",
+   "text": "{name} 연휴 끝나면\n모임에서 떡국 대신\n차 한잔해요. 복 많이 받으세요.",
    "imageSub": [
     "seollal",
     "tteokguk",
@@ -17665,7 +17665,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해도 건강하게\n함께해 주셔서 감사해요.\n새해에도 오래 곁에 계세요.",
+   "text": "{name} 올해 아빠 수술 잘 끝나서\n제일 감사한 한 해였어요.\n내년엔 더 건강하세요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18015,7 +18015,7 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 올해도\n고생 많았다.\n내년엔 덜 바쁘자.",
+   "text": "{name} 올해\n버틴 거\n잘했다, 친구야.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18185,7 +18185,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 한 해 동안 감사했어요.\n덕분에 많이 배웠어요.\n새해에도 잘 부탁드려요.",
+   "text": "{name} 한 해 동안 감사했어요.\n힘들 때 먼저 물어봐 주셔서\n큰 힘이 됐어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18295,7 +18295,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 한 해 동안 수고 많았어요.\n연말엔 푹 쉬어요.",
+   "text": "{name} 연말 정산까지\n같이 버텨서\n든든했어요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18310,7 +18310,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해도\n고생 많았어요.\n내년에도 같이 해요.",
+   "text": "{name} 내년엔 우리\n야근 반만\n하기로 해요.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18455,7 +18455,7 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 송구영신,\n한 해 동안 감사했습니다.\n새해에도 잘 부탁드립니다.",
+   "text": "{name} 올해 함께한 일들이\n좋은 결실을 맺어\n감사했습니다.",
    "imageSub": [
     "year_end",
     "snow",
@@ -18675,7 +18675,7 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해\n함께해서 즐거웠어요.\n새해에도 자주 봬요.",
+   "text": "{name} 올해 모임에서\n제일 많이 웃었어요.\n내년에도 함께해요.",
    "imageSub": [
     "year_end",
     "snow",
