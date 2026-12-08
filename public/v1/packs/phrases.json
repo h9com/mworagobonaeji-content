@@ -130,7 +130,45 @@
    "group": "holiday",
    "category": "season",
    "calendarKey": null,
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "thanks",
+     "name": "한 해 고마움"
+    },
+    {
+     "id": "review",
+     "name": "올해 돌아보기"
+    },
+    {
+     "id": "rest",
+     "name": "수고했어요"
+    },
+    {
+     "id": "health",
+     "name": "건강 챙기기"
+    },
+    {
+     "id": "next",
+     "name": "내년 바람"
+    },
+    {
+     "id": "party",
+     "name": "송년회·모임"
+    },
+    {
+     "id": "family",
+     "name": "가족·아이들"
+    },
+    {
+     "id": "sorry",
+     "name": "못 챙긴 미안함"
+    },
+    {
+     "id": "work",
+     "name": "일 마무리"
+    }
+   ]
   },
   {
    "id": "birthday",
@@ -23823,7 +23861,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해도 고생 많으셨어요.\n따뜻한 연말 보내세요.",
+   "text": "{name} 올해도 두 분이\n건강하게 계셔 준 게\n제일 감사해요.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -23838,7 +23877,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해도 저희 챙겨 주셔서 감사했어요.\n새해에도 건강하세요.",
+   "text": "{name} 올해 아빠 수술\n잘 넘긴 게 저희 집\n제일 큰 복이었어요.",
+   "topic": "review",
    "imageSub": [
     "year_end",
     "snow",
@@ -23853,7 +23893,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해 아빠 수술 잘 끝나서\n제일 감사한 한 해였어요.\n내년엔 더 건강하세요.",
+   "text": "{name} 바쁘다는 핑계로\n전화 자주 못 드려서\n죄송했어요.",
+   "topic": "sorry",
    "imageSub": [
     "year_end",
     "snow",
@@ -23868,7 +23909,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 추운 날씨에\n감기 조심하세요.\n연말에 따뜻하게 찾아뵐게요.",
+   "text": "{name} 내년엔 한 달에\n한 번은 꼭\n내려갈게요. 약속해요.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -23880,85 +23922,11 @@
    "id": "ph_year_end_parents_05",
    "occasion": "year_end",
    "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 올해도 고마웠어.\n연말 따뜻하게 보내.\n새해에도 건강하자.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_year_end_parents_06",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 올 한 해도 저희 걱정 많이 하셨죠.\n덕분에 아이들도 저희도 무탈하게 한 해를 보냈어요. 연말에 다 같이 모여서 맛있는 저녁 먹어요. 날이 많이 추우니 두 분 감기 조심하시고 따뜻하게 지내세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_parents_07",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 한 해가 이렇게 또 지나가네요.\n올해는 바쁘다는 핑계로 자주 못 찾아뵌 것 같아 마음에 걸려요. 새해에는 더 자주 연락드리고 찾아뵐게요. 남은 며칠 따뜻하게 보내세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_parents_08",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 엄마 아빠, 올 한 해도 진짜 고마웠어.\n힘든 일 있을 때마다 전화로 괜찮다고 말해 준 거 큰 힘이 됐어. 연말에 애들 데리고 갈게. 둘 다 따뜻하게 하고 있어.",
-   "order": 4
-  },
-  {
-   "id": "ph_year_end_parents_09",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 올 한 해도 정말 고생 많으셨어요.\n돌아보니 올해도 두 분께 받기만 한 것 같아요. 아이들 봐 주시고, 반찬 챙겨 주시고, 힘들 때마다 먼저 전화 주셔서 괜찮다고 말씀해 주셨죠. 그 따뜻한 말 한마디가 얼마나 큰 힘이 됐는지 몰라요.\n새해에는 제가 더 자주 찾아뵙고, 더 많이 웃게 해 드릴게요.\n남은 며칠 따뜻하게 보내시고, 새해에도 늘 건강하세요. 사랑해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_parents_10",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 한 해의 끝자락에 인사드려요.\n올해 아빠 수술하시고 엄마 혼자 병원 다니시느라 얼마나 힘드셨을지 생각하면 지금도 마음이 아파요. 멀리 있다는 이유로 곁을 제대로 지켜 드리지 못해 죄송했어요.\n그래도 두 분 다 건강을 되찾으셔서 이렇게 한 해를 마무리할 수 있어 정말 감사해요.\n새해에는 무엇보다 두 분 건강이 제일이에요. 연말에 찾아뵐게요. 따뜻하게 지내세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_parents_11",
-   "occasion": "year_end",
-   "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "long",
-   "text": "{name} 엄마 아빠, 올 한 해도 진짜 고마웠어.\n올해 내가 회사 옮기면서 마음고생할 때 매일같이 전화해서 밥은 먹었냐고 물어봐 준 거, 그때는 귀찮은 척했지만 사실 그게 제일 큰 힘이었어. 나이 들어도 부모님한테는 늘 애 같은가 봐.\n새해엔 내가 더 자주 전화할게. 연말에 애들 데리고 갈 테니까 맛있는 거 같이 먹자.\n둘 다 감기 조심하고, 새해에도 아프지 말고 건강하게 지내. 사랑해.",
-   "order": 3
-  },
-  {
-   "id": "ph_year_end_parents_12",
-   "occasion": "year_end",
-   "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해에도 건강하세요.\n올해 못다 한 효도\n내년에 더 할게요.",
+   "text": "{name} 연말이라\n모임 많으셔도\n무리하지 마세요.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -23967,38 +23935,63 @@
    "order": 5
   },
   {
-   "id": "ph_year_end_parents_13",
+   "id": "ph_year_end_parents_06",
    "occasion": "year_end",
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 올해도 저희 가족 늘 걱정해 주셔서 감사해요.\n연말에 다 같이 모여 맛있는 저녁 먹어요. 아이들이 할머니 할아버지 드린다고 직접 연하장도 만들고 있어요. 따뜻하게 지내세요.",
-   "order": 3
+   "text": "{name} 엄마 아빠, 올 한 해 정말 고마웠어요.\n아이들 방학 때마다 봐 주시고, 김장까지 해서 보내 주셔서 올해도 우리 집 냉장고가 든든했어요. 연말에 아이들 데리고 가서 하루 푹 자고 올게요.",
+   "topic": "family",
+   "order": 1
   },
   {
-   "id": "ph_year_end_wife_parents_01",
+   "id": "ph_year_end_parents_07",
    "occasion": "year_end",
-   "relation": "wife_parents",
+   "relation": "parents",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 엄마, 올해 돌아보니까 엄마한테 받기만 한 것 같아.\n내가 힘들 때마다 아무것도 묻지 않고 반찬 보내 준 거, 그게 얼마나 큰 위로였는지 몰라. 내년엔 내가 더 자주 갈게. 고마워, 엄마.",
+   "topic": "review",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_parents_08",
+   "occasion": "year_end",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 한 해가 또 저물어 가네요.\n올해는 유난히 일이 많았어요. 회사를 옮기고, 아이가 중학교에 들어가고, 집도 이사하느라 정신없는 한 해였어요. 그 와중에 제가 지치지 않게 두 분이 늘 뒤에서 버텨 주셨어요. 전화할 때마다 '밥은 먹었냐'고 물어봐 주시는 게 그렇게 힘이 되더라고요.\n내년에는 저희가 두 분 곁을 더 자주 찾을게요. 올 한 해 정말 감사했어요. 늘 건강하세요.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_parents_09",
+   "occasion": "year_end",
+   "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 베풀어 주신 사랑에 감사드립니다.\n따뜻한 연말 보내세요.",
+   "text": "{name} 올해 마지막 주말엔\n온 가족이 모여\n송년 저녁 먹어요.",
+   "topic": "party",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 1
+   "order": 6
   },
   {
-   "id": "ph_year_end_wife_parents_02",
+   "id": "ph_year_end_wife_parents_01",
    "occasion": "year_end",
    "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 올 한 해 감사했습니다.\n늘 챙겨 주신 덕분에\n잘 지낼 수 있었어요.",
+   "text": "{name} 올 한 해도 저희를\n늘 챙겨 주셔서\n감사했습니다.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24007,19 +24000,36 @@
    "order": 2
   },
   {
+   "id": "ph_year_end_wife_parents_02",
+   "occasion": "year_end",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 추운 연말,\n두 분 감기 조심하시고\n따뜻하게 지내세요.",
+   "topic": "health",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
    "id": "ph_year_end_wife_parents_03",
    "occasion": "year_end",
    "relation": "wife_parents",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 따뜻한 연말 보내십시오.\n올 한 해도 베풀어 주신\n사랑에 감사드립니다.",
+   "text": "{name} 내년엔 두 분 모시고\n가족 여행\n꼭 가겠습니다.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 4
+   "order": 3
   },
   {
    "id": "ph_year_end_wife_parents_04",
@@ -24028,7 +24038,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 올 한 해 저희 가족 늘 챙겨 주셔서 감사했어요.\n특히 아이들 방학 때 맡아 주셔서 큰 도움이 됐어요. 연말에 찾아뵐게요. 두 분 따뜻하게 지내시고 새해에도 건강하세요.",
+   "text": "{name} 장인어른 장모님, 올 한 해 감사했습니다.\n아이들이 외갓집에서 보낸 여름방학이 제일 재밌었다고 지금도 이야기해요. 두 분 덕분에 아이들 추억이 하나 더 생겼습니다. 연말에 찾아뵐게요.",
+   "topic": "family",
    "order": 1
   },
   {
@@ -24038,43 +24049,25 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 한 해 동안 베풀어 주신 사랑에 깊이 감사드립니다.\n부족한 사위를 늘 너그럽게 대해 주셔서 든든했습니다. 새해에는 더 자주 찾아뵙겠습니다. 따뜻한 연말 보내십시오.",
-   "order": 3
+   "text": "{name} 한 해를 마무리하며 인사드립니다.\n올해 부족한 사위를 늘 너그럽게 품어 주셔서 감사했습니다. 내년에는 더 자주 찾아뵙고 든든한 자식이 되겠습니다. 건강하게 연말 보내십시오.",
+   "topic": "review",
+   "order": 2
   },
   {
    "id": "ph_year_end_wife_parents_06",
    "occasion": "year_end",
    "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 연말 잘 보내세요.\n올해는 장모님 손맛 덕분에 겨울 반찬 걱정 없이 지냈어요. 김장 때 제대로 돕지 못해 죄송했어요. 내년엔 꼭 일찍 가서 도울게요. 감기 조심하세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_wife_parents_07",
-   "occasion": "year_end",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 한 해를 마무리하며 인사드려요.\n올해는 저희 이사하느라 정신없을 때 장인어른 장모님께서 며칠씩 와서 짐 정리부터 아이들 돌보는 것까지 다 해 주셨죠. 그때 두 분 아니었으면 정말 버티기 힘들었을 거예요.\n늘 받기만 하는 것 같아 죄송하고 감사한 마음이 커요. 새해에는 저희가 더 자주 찾아뵙고 두 분 모시고 여행도 다녀오고 싶어요.\n따뜻한 연말 보내시고, 새해에도 건강하세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_wife_parents_08",
-   "occasion": "year_end",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 새해에도 건강하세요.\n새해 첫 주에\n아이들이랑 찾아뵐게요.",
+   "text": "{name} 올해 바쁘다고\n자주 못 찾아뵈어\n죄송했습니다.",
+   "topic": "sorry",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_year_end_husband_parents_01",
@@ -24083,7 +24076,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 저희 가족 챙겨 주셔서 감사해요.\n따뜻한 연말 보내세요.",
+   "text": "{name} 올 한 해도\n아이들 살펴 주셔서\n정말 감사했어요.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24098,7 +24092,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 감사했어요.\n어머님 덕분에\n든든하게 보냈어요.",
+   "text": "{name} 어머님, 연말 추위에\n아버님이랑\n꼭 따뜻하게 지내세요.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24113,7 +24108,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 따뜻한 연말 보내세요.\n추운 날 외출하실 땐\n꼭 따뜻하게 입으세요.",
+   "text": "{name} 내년엔 제가\n더 자주 연락드릴게요.\n약속해요.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -24128,37 +24124,19 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 어머님 아버님, 올 한 해 저희 가족 챙겨 주셔서 감사해요.\n김장 때 많이 못 도와드려 죄송했어요. 연말에 아이들이랑 찾아뵐게요. 날이 추우니 두 분 감기 조심하세요.",
+   "text": "{name} 어머님 아버님, 한 해 동안 감사했어요.\n올해 제가 복직하면서 아이들 하교를 어머님이 다 맡아 주셨잖아요. 그 덕분에 일도 아이들도 다 놓치지 않을 수 있었어요. 연말엔 저희가 맛있는 거 대접할게요.",
+   "topic": "family",
    "order": 1
   },
   {
    "id": "ph_year_end_husband_parents_05",
    "occasion": "year_end",
    "relation": "husband_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 한 해 동안 저희를 아껴 주셔서 진심으로 감사드립니다.\n부족한 며느리를 늘 따뜻하게 품어 주셔서 든든했습니다. 새해에는 더 자주 연락드리겠습니다. 평안한 연말 보내십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_husband_parents_06",
-   "occasion": "year_end",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 어머님 아버님, 올 한 해도 정말 감사했어요.\n돌아보니 올해는 유난히 일이 많았어요. 남편 회사 일로 힘들 때도, 아이가 아플 때도 두 분이 먼저 연락 주시고 필요한 것 챙겨 주셔서 얼마나 든든했는지 몰라요. 말로는 다 표현 못 했지만 늘 마음 깊이 감사하고 있어요.\n새해에는 제가 더 자주 찾아뵙고 어머님 일도 많이 거들게요.\n따뜻한 연말 보내시고, 새해에도 건강하세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_husband_parents_07",
-   "occasion": "year_end",
-   "relation": "husband_parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해에도 자주 찾아뵐게요.\n올 한 해 저희 챙겨 주셔서\n정말 감사했어요.",
+   "text": "{name} 올해 아버님 칠순 잔치\n다 같이 모여서\n참 좋았어요.",
+   "topic": "review",
    "imageSub": [
     "year_end",
     "snow",
@@ -24167,13 +24145,348 @@
    "order": 4
   },
   {
+   "id": "ph_year_end_husband_parents_06",
+   "occasion": "year_end",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 올 한 해를 보내며 감사의 인사를 드립니다.\n결혼한 지 십 년이 넘었지만 해마다 두 분께 받는 사랑이 더 커지는 것 같습니다. 제가 서툰 며느리였던 날에도 늘 먼저 손 내밀어 주셔서 감사했습니다.\n새해에도 두 분 건강하시고, 저희 곁에 오래오래 계셔 주십시오.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_siblings_01",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해 부모님 일\n늘 먼저 챙겨 줘서\n고마웠어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_siblings_02",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해 가기 전에\n형제끼리\n저녁 한번 먹어요.",
+   "topic": "party",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_siblings_03",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 내년엔 두 집\n식구 다 같이\n여행 꼭 가자.",
+   "topic": "next",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_year_end_siblings_04",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 올해 너 이직하느라 마음고생 많았지.\n그래도 결국 좋은 곳 갔잖아. 고생한 만큼 내년엔 좀 편하게 지내. 연말에 내가 한잔 살게. 조카들 데리고 와도 돼.",
+   "topic": "review",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_siblings_05",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 언니, 올 한 해도 고마웠어요.\n조카들이 이번 겨울방학에 우리 집 놀러 온다고 벌써 짐을 싸 놨대요. 덕분에 우리 애들도 신났어요. 연말에 다 같이 모여요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_siblings_06",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 연말 회식 많을 텐데\n술 조금만 마시고\n건강 챙겨요.",
+   "topic": "health",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_year_end_siblings_07",
+   "occasion": "year_end",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해 연락\n자주 못 해서 미안해요.\n내년엔 더 할게요.",
+   "topic": "sorry",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_year_end_spouse_01",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올 한 해\n우리 집 지켜 줘서\n고마워, 여보.",
+   "topic": "thanks",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_spouse_02",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올해 정말\n고생 많았어. 연말엔\n당신 푹 쉬어.",
+   "topic": "rest",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_spouse_03",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 내년엔\n우리 둘만 여행\n한 번은 꼭 가자.",
+   "topic": "next",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_year_end_spouse_04",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올해 돌아보면\n힘든 날마다\n당신이 있었어.",
+   "topic": "review",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_year_end_spouse_05",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 올해 내가 일 핑계로 집안일이며 아이들 일을 당신한테 너무 많이 맡겼지.\n말은 안 했지만 다 알고 있었어. 내년엔 주말 하루는 꼭 내가 다 할게. 올 한 해 정말 고마웠어.",
+   "topic": "sorry",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_spouse_06",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 올해 마지막 날엔 애들 재우고 우리 둘이 조촐하게 송년회 하자.\n당신 좋아하는 와인 한 병 사 둘게. 올해 이야기 나누면서 내년 계획도 같이 세워 보자.",
+   "topic": "party",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_spouse_07",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 한 해 동안 고마웠어요.\n아이들 학교, 학원, 병원까지 당신이 다 챙겨 줘서 우리 집이 굴러갔어요. 내년엔 나도 더 많이 나눠 할게요. 당신 없었으면 올해 못 버텼을 거예요.",
+   "topic": "family",
+   "order": 3
+  },
+  {
+   "id": "ph_year_end_spouse_08",
+   "occasion": "year_end",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 여보, 올 한 해 정말 수고 많았어.\n올해 우리 집에 일이 참 많았지. 아버님이 편찮으셔서 병원을 오가고, 큰애는 사춘기가 와서 매일 문을 쾅 닫고, 나는 회사에서 구조 조정 이야기 때문에 밤마다 잠을 설쳤고. 그 모든 날에 당신이 아무렇지 않은 척 밥을 차리고 웃어 줬어. 그게 얼마나 큰 힘이었는지 몰라.\n내년엔 내가 당신한테 그런 사람이 되어 줄게. 고마워, 그리고 사랑해.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_children_01",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올 한 해\n씩씩하게 지내 줘서\n정말 고마워.",
+   "topic": "thanks",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_children_02",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 시험이며 학원이며\n올해 정말 고생했어.\n방학엔 푹 쉬자.",
+   "topic": "rest",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_children_03",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올해 네가\n제일 많이 자랐어.\n엄마는 다 봤어.",
+   "topic": "review",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_year_end_children_04",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 내년엔\n하고 싶은 것\n하나만 꼭 해 보자.",
+   "topic": "next",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_year_end_children_05",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 올해 마지막 날엔\n다 같이 거실에서\n카운트다운 하자.",
+   "topic": "family",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_year_end_children_06",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 아들, 올해 고3 보내느라 정말 고생 많았다.\n결과가 어떻든 아빠는 네가 끝까지 포기하지 않은 게 제일 자랑스러워. 이제는 좀 쉬어도 돼. 연말엔 같이 여행 가자.",
+   "topic": "review",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_children_07",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 우리 딸, 첫 직장 다니느라 올 한 해 정말 고생 많았어.\n힘든 내색 한 번 안 하고 버티는 게 대견하면서도 마음이 쓰였어. 연말엔 집에 와서 엄마 밥 먹고 아무 생각 없이 푹 자고 가.",
+   "topic": "rest",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_children_08",
+   "occasion": "year_end",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 사랑하는 우리 아이들에게.\n올해 우리 집에는 크고 작은 일이 참 많았지. 아빠가 회사를 옮기고, 우리는 이사를 했고, 너희는 낯선 학교에서 새 친구들을 사귀어야 했어. 처음 몇 달 동안 학교 가기 싫다고 울던 너희를 보면서 엄마 아빠도 마음이 많이 아팠어.\n그런데 연말이 된 지금, 너희는 새 친구들 이야기를 하느라 저녁 식탁이 시끄러워졌어. 낯선 곳에서도 씩씩하게 버텨 준 너희가 정말 고맙고 자랑스러워.\n내년엔 엄마 아빠가 너희 이야기를 더 많이 들을게. 한 해 동안 정말 수고했어. 사랑해.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
    "id": "ph_year_end_friend_01",
    "occasion": "year_end",
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 올 한 해 고생 많았다.\n송년회 때 보자.",
+   "text": "{name} 올 한 해\n버틴 거\n잘했다, 친구야.",
+   "topic": "rest",
    "imageSub": [
     "year_end",
     "snow",
@@ -24188,7 +24501,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 올해도 같이 웃어 줘서\n고마웠어.",
+   "text": "{name} 올해 가기 전에\n얼굴 한번\n보자.",
+   "topic": "party",
    "imageSub": [
     "year_end",
     "snow",
@@ -24203,7 +24517,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 올해\n버틴 거\n잘했다, 친구야.",
+   "text": "{name} 송년회 가도\n2차는 꼭\n빠져라.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24218,7 +24533,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 연말에\n한잔하자.\n얼굴 좀 보자.",
+   "text": "{name} 내년엔\n우리 둘 다\n덜 아프자.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -24233,7 +24549,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 남은 며칠\n잘 마무리해.\n고생 많았다.",
+   "text": "{name} 올해\n네 덕분에\n많이 웃었다.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24247,9 +24564,15 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 올 한 해 진짜 고생 많았다.\n회사 일에 애들 일에 정신없었을 텐데 잘 버텼어. 연말엔 좀 쉬어. 송년회 날짜 잡히면 꼭 와라. 새해에도 잘 부탁한다.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 올해도\n정신없이\n지나갔네.",
+   "topic": "review",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 6
   },
   {
    "id": "ph_year_end_friend_07",
@@ -24257,9 +24580,15 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 벌써 연말이다.\n올해는 너랑 몇 번 못 본 게 제일 아쉽다. 새해엔 진짜 자주 보자. 남은 며칠 잘 마무리하고, 따뜻하게 지내. 새해 복 많이 받아.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 올해\n연락 못 해서\n미안하다.",
+   "topic": "sorry",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 7
   },
   {
    "id": "ph_year_end_friend_08",
@@ -24268,8 +24597,9 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 한 해가 또 가네.\n올해 힘든 일 있을 때 네가 연락해 줘서 큰 힘이 됐어. 말은 안 했지만 진짜 고마웠다. 새해엔 좋은 일만 생기길 바란다. 송년회 때 보자.",
-   "order": 3
+   "text": "{name} 연말 송년회 날짜 잡자.\n올해는 다들 바빠서 한 번도 못 모였잖아. 애들 데리고 와도 되는 데로 예약할게. 날짜 가능한 날 두 개만 골라서 보내 줘.",
+   "topic": "party",
+   "order": 1
   },
   {
    "id": "ph_year_end_friend_09",
@@ -24277,9 +24607,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 올 한 해 수고 많았다.\n연말이 되니까 올해 있었던 일들이 하나씩 떠오르네. 너 승진했을 때 같이 축하하던 날, 내가 힘들 때 밤늦게까지 전화로 이야기 들어 주던 날, 둘 다 애들 데리고 캠핑 갔던 날까지. 돌아보니 올해도 네 덕분에 웃은 날이 많았다.\n새해에는 우리 둘 다 건강 챙기고, 조금 덜 바쁘게 살자. 송년회 때 보자. 맛있는 건 내가 살게.\n올해도 진짜 고마웠다, 친구야.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 한 해 또 갔다.\n올해 너 회사 일로 힘들어할 때 내가 해 줄 수 있는 게 술 한잔밖에 없어서 미안했다. 그래도 결국 잘 넘겼잖아. 수고 많았다, 진짜.",
+   "topic": "review",
+   "order": 2
   },
   {
    "id": "ph_year_end_friend_10",
@@ -24287,14 +24618,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "short",
-   "text": "{name} 새해 복\n많이 받아.\n올해도 고마웠다.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 6
+   "length": "medium",
+   "text": "{name} 올해 마지막 연락이다.\n작년 이맘때 우리 내년엔 꼭 같이 운동하자고 해 놓고 결국 한 번도 못 했지. 내년엔 진짜 하자. 일주일에 한 번이라도 같이 걷자.",
+   "topic": "next",
+   "order": 3
   },
   {
    "id": "ph_year_end_friend_11",
@@ -24302,9 +24629,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 올해 송년회는 우리끼리 조촐하게 하자.\n시끄러운 데 말고 조용한 데서 밥 먹으면서 한 해 얘기 좀 하자. 날짜 몇 개 보내 줘. 남은 며칠 잘 마무리하고.",
-   "order": 4
+   "length": "long",
+   "text": "{name} 친구야, 올 한 해도 고마웠다.\n마흔 넘어서 새 친구 사귀는 건 거의 불가능하다는 걸 요즘 실감한다. 회사 사람은 회사 사람이고, 동네 사람은 동네 사람이더라. 그래서 이렇게 아무 때나 연락해도 받아 주는 네가 더 소중하다.\n올해 너도 부모님 병원 다니고 애들 입시 챙기느라 정신없었을 텐데, 그 와중에 내 이야기까지 들어 줘서 고마웠다. 내년엔 내가 더 자주 연락할게. 연말 잘 보내라.",
+   "topic": "thanks",
+   "order": 1
   },
   {
    "id": "ph_year_end_boss_01",
@@ -24313,37 +24641,24 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 한 해 동안 이끌어 주셔서 감사했습니다.\n따뜻한 연말 보내십시오.",
+   "text": "{name} 올 한 해\n이끌어 주셔서\n진심으로 감사드립니다.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 5
+   "order": 4
   },
   {
    "id": "ph_year_end_boss_02",
    "occasion": "year_end",
    "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 올 한 해 많이 배웠습니다.\n새해에도 잘 부탁드립니다.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_year_end_boss_03",
-   "occasion": "year_end",
-   "relation": "boss",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 많이 챙겨 주셔서 감사했어요.\n따뜻한 연말 보내세요.",
+   "text": "{name} 한 해 동안\n정말 고생 많으셨습니다.\n연말엔 푹 쉬세요.",
+   "topic": "rest",
    "imageSub": [
     "year_end",
     "snow",
@@ -24352,13 +24667,14 @@
    "order": 1
   },
   {
-   "id": "ph_year_end_boss_04",
+   "id": "ph_year_end_boss_03",
    "occasion": "year_end",
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해 정말 고생 많으셨어요.\n새해에도 잘 부탁드려요.",
+   "text": "{name} 송년회 자리\n많으실 텐데\n건강 꼭 챙기세요.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24367,13 +24683,30 @@
    "order": 2
   },
   {
+   "id": "ph_year_end_boss_04",
+   "occasion": "year_end",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 내년에도\n팀장님 곁에서 많이\n배우겠습니다.",
+   "topic": "next",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
    "id": "ph_year_end_boss_05",
    "occasion": "year_end",
    "relation": "boss",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 한 해 동안 감사했어요.\n힘들 때 먼저 물어봐 주셔서\n큰 힘이 됐어요.",
+   "text": "{name} 힘들 때 먼저\n물어봐 주셔서\n큰 힘이 됐어요.",
+   "topic": "review",
    "imageSub": [
     "year_end",
     "snow",
@@ -24387,14 +24720,10 @@
    "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
-   "length": "short",
-   "text": "{name} 따뜻한 연말 보내십시오.\n한 해 동안 이끌어 주셔서\n감사드립니다.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 7
+   "length": "medium",
+   "text": "{name} 올해 마지막 보고를 마치며 인사드립니다.\n연초에 세웠던 목표를 팀이 다 함께 이룰 수 있었던 건 부장님께서 방향을 흔들림 없이 잡아 주셨기 때문입니다. 한 해 동안 정말 감사했습니다.",
+   "topic": "work",
+   "order": 2
   },
   {
    "id": "ph_year_end_boss_07",
@@ -24403,7 +24732,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 올 한 해 정말 고생 많으셨어요.\n힘든 일정 속에서도 팀을 잘 이끌어 주셔서 감사했어요. 연말에는 가족분들과 편히 쉬시고, 새해에도 잘 부탁드려요.",
+   "text": "{name} 팀장님, 올 한 해 감사했어요.\n상반기에 제가 실수해서 프로젝트가 크게 흔들렸을 때, 저를 탓하기보다 같이 수습하자고 해 주신 거 잊지 못할 거예요. 내년엔 더 믿음직한 팀원이 되겠습니다.",
+   "topic": "thanks",
    "order": 1
   },
   {
@@ -24412,54 +24742,26 @@
    "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 한 해를 마무리하며 감사 인사드립니다.\n부족한 점이 많았는데도 늘 믿고 맡겨 주셔서 감사했습니다. 새해에는 더 좋은 결과로 보답하겠습니다. 따뜻한 연말 보내십시오.",
-   "order": 3
+   "length": "long",
+   "text": "{name} 본부장님, 한 해를 마무리하며 감사의 인사를 드립니다.\n올해는 시장 상황이 녹록지 않아 회사 안팎으로 어려움이 많았습니다. 그 와중에도 본부장님께서 '사람은 지키자'는 원칙을 끝까지 지켜 주셔서 저희 팀 모두 흔들리지 않고 일할 수 있었습니다.\n그 결정의 무게를 저희도 잘 알고 있습니다. 내년에는 저희가 더 좋은 성과로 보답하겠습니다. 가족분들과 따뜻한 연말 보내시고, 새해에도 건강하십시오.",
+   "topic": "review",
+   "order": 1
   },
   {
    "id": "ph_year_end_boss_09",
    "occasion": "year_end",
    "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 벌써 연말이네요.\n올해 처음 맡은 일이 많아 헤맬 때마다 방향을 잡아 주셔서 정말 감사했어요. 새해에는 제가 더 많이 도울게요. 가족분들과 따뜻한 연말 보내세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_boss_10",
-   "occasion": "year_end",
-   "relation": "boss",
    "tone": "formal",
    "mood": "respectful",
-   "length": "long",
-   "text": "{name} 한 해를 마무리하며 감사의 인사를 드립니다.\n올해는 팀 모두에게 쉽지 않은 한 해였습니다. 계획이 몇 번이나 바뀌고 마감이 겹칠 때마다 팀장님께서 먼저 나서서 정리해 주시고, 팀원 한 사람 한 사람을 챙겨 주셔서 끝까지 함께 갈 수 있었습니다. 그 과정에서 일 이상의 것을 많이 배웠습니다.\n새해에는 맡겨 주시는 일에 더 책임감 있게 임하겠습니다.\n가족분들과 따뜻하고 평안한 연말 보내십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_boss_11",
-   "occasion": "year_end",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 올 한 해 정말 감사했어요.\n돌아보면 올해는 저에게 배움이 참 많은 해였어요. 처음 해 보는 일 앞에서 막막할 때 먼저 말 걸어 주시고, 실수했을 때도 괜찮다며 다음 기회를 주셔서 끝까지 해낼 수 있었어요. 그 믿음 덕분에 한 해 동안 많이 성장한 것 같아요.\n새해에도 잘 부탁드려요. 연말에는 업무 걱정 내려놓으시고 가족분들과 따뜻한 시간 보내세요.\n늘 감사드립니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_boss_12",
-   "occasion": "year_end",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 새해에도 잘 부탁드려요.\n연말 잘 마무리하시고\n푹 쉬세요.",
+   "text": "{name} 송년회에서 해 주신\n말씀 오래\n기억하겠습니다.",
+   "topic": "party",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 4
+   "order": 6
   },
   {
    "id": "ph_year_end_coworker_01",
@@ -24468,7 +24770,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 같이 고생 많았어요.\n덕분에 든든했어요.",
+   "text": "{name} 올 한 해\n진짜\n고생했어요.",
+   "topic": "rest",
    "imageSub": [
     "year_end",
     "snow",
@@ -24483,7 +24786,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 연말 정산까지\n같이 버텨서\n든든했어요.",
+   "text": "{name} 옆자리에\n당신이 있어서\n든든했어요.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24498,7 +24802,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 내년엔 우리\n야근 반만\n하기로 해요.",
+   "text": "{name} 송년회\n끝나고\n조심히 가요.",
+   "topic": "party",
    "imageSub": [
     "year_end",
     "snow",
@@ -24510,25 +24815,11 @@
    "id": "ph_year_end_coworker_04",
    "occasion": "year_end",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 한 해 동안\n고마웠어.\n연말 잘 쉬어.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_year_end_coworker_05",
-   "occasion": "year_end",
-   "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 연말엔\n푹 쉬어요.\n정말 고마웠어요.",
+   "text": "{name} 내년엔\n야근 반만\n하기로 해요.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -24537,53 +24828,14 @@
    "order": 4
   },
   {
-   "id": "ph_year_end_coworker_06",
-   "occasion": "year_end",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 올 한 해 같이 일하면서 정말 든든했어요.\n마감 때마다 먼저 나서 줘서 고마웠어요. 연말엔 일 생각 하지 말고 푹 쉬어요. 새해에도 잘 부탁해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_coworker_07",
-   "occasion": "year_end",
-   "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 올해도 고생 많았다.\n야근도 많았고 힘든 일도 많았는데 네가 옆에 있어서 버틸 수 있었어. 연말엔 좀 쉬자. 새해에도 잘 부탁해. 연말 잘 보내요.",
-   "order": 3
-  },
-  {
-   "id": "ph_year_end_coworker_08",
-   "occasion": "year_end",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 벌써 연말이네요.\n올해는 같은 팀에서 함께해서 회사 다니는 게 훨씬 즐거웠어요. 송년회 때 맛있는 거 많이 먹어요. 새해에도 같이 힘내요. 늘 고마웠어요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_coworker_09",
-   "occasion": "year_end",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 한 해 동안 정말 고생 많았어요.\n올해는 유난히 일이 몰려서 정신없었죠. 그래도 힘든 순간마다 옆에서 같이 웃어 주고, 먼저 일을 나눠 가져가 줘서 얼마나 든든했는지 몰라요. 좋은 동료가 있다는 게 회사 생활에서 가장 큰 복이라는 걸 올해 많이 느꼈어요.\n연말엔 일 생각 내려놓고 가족들이랑 따뜻하게 보내요. 새해에도 지금처럼 잘 부탁해요.\n올 한 해 진심으로 고마웠어요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_coworker_10",
+   "id": "ph_year_end_coworker_05",
    "occasion": "year_end",
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해에도\n같이 힘내요.\n올해 고생 많았어요.",
+   "text": "{name} 연말 정산까지\n같이 버텨서\n고마웠어요.",
+   "topic": "work",
    "imageSub": [
     "year_end",
     "snow",
@@ -24592,13 +24844,79 @@
    "order": 5
   },
   {
+   "id": "ph_year_end_coworker_06",
+   "occasion": "year_end",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 연말\n술자리 많아도\n몸 챙겨요.",
+   "topic": "health",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_year_end_coworker_07",
+   "occasion": "year_end",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 올해 처음 같은 팀 되고 서로 일하는 방식이 달라서 많이 부딪혔죠.\n그래도 연말이 된 지금은 제일 믿고 일하는 동료예요. 한 해 동안 고마웠어요. 내년에도 잘 부탁해요.",
+   "topic": "review",
+   "order": 1
+  },
+  {
+   "id": "ph_year_end_coworker_08",
+   "occasion": "year_end",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 올 한 해 정말 고마웠어요.\n제가 육아휴직에서 돌아와 적응 못 할 때 바뀐 업무를 하나하나 알려 줘서 금방 따라잡을 수 있었어요. 연말에 커피 한 잔으로는 부족하니까 점심 크게 살게요.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_year_end_coworker_09",
+   "occasion": "year_end",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 입사 첫해 정말 고생 많았어요.\n처음엔 회의 때 말 한마디도 못 하던 사람이 이제는 보고서까지 혼자 척척 쓰네요. 옆에서 보면서 많이 대견했어요. 연말 연휴엔 푹 쉬고 와요.",
+   "topic": "rest",
+   "order": 3
+  },
+  {
+   "id": "ph_year_end_coworker_10",
+   "occasion": "year_end",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 올해 마지막\n점심은\n제가 살게요.",
+   "topic": "party",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 7
+  },
+  {
    "id": "ph_year_end_client_01",
    "occasion": "year_end",
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 올 한 해 함께해 주셔서 감사합니다.\n따뜻한 연말 보내십시오.",
+   "text": "{name} 올 한 해\n함께해 주셔서\n진심으로 감사드립니다.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24613,7 +24931,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 송구영신, 한 해 동안 보내 주신 신뢰에 감사드립니다.\n새해에도 잘 부탁드립니다.",
+   "text": "{name} 내년에도\n변함없는 신뢰로\n함께하겠습니다.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -24628,7 +24947,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 한 해 동안 감사했습니다.\n보내 주신 신뢰 덕분에\n잘 마무리합니다.",
+   "text": "{name} 연말 일정\n많으실 텐데\n건강 유의하십시오.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24643,7 +24963,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 올해 함께한 일들이\n좋은 결실을 맺어\n감사했습니다.",
+   "text": "{name} 가족분들과\n따뜻하고 평안한\n연말 보내십시오.",
+   "topic": "family",
    "imageSub": [
     "year_end",
     "snow",
@@ -24655,10 +24976,27 @@
    "id": "ph_year_end_client_05",
    "occasion": "year_end",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 올 한 해 감사했어요.\n따뜻한 연말 보내시고\n새해에도 잘 부탁드려요.",
+   "text": "{name} 올해 함께한 일들이\n좋은 결실을 맺어\n감사했습니다.",
+   "topic": "review",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_year_end_client_06",
+   "occasion": "year_end",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 올해 남은 납품\n끝까지 꼼꼼히\n챙기겠습니다.",
+   "topic": "work",
    "imageSub": [
     "year_end",
     "snow",
@@ -24667,24 +25005,15 @@
    "order": 6
   },
   {
-   "id": "ph_year_end_client_06",
+   "id": "ph_year_end_client_07",
    "occasion": "year_end",
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 한 해 동안 저희와 함께해 주셔서 진심으로 감사드립니다.\n덕분에 뜻깊은 한 해를 보낼 수 있었습니다. 새해에도 변함없이 좋은 파트너가 되겠습니다. 따뜻한 연말 보내십시오.",
+   "text": "{name} 한 해를 마무리하며 감사의 인사를 드립니다.\n올해 일정이 촉박했던 프로젝트에서도 저희를 믿고 기다려 주셔서 무사히 마칠 수 있었습니다. 내년에도 귀사와 함께 더 좋은 결과를 만들고 싶습니다.",
+   "topic": "thanks",
    "order": 1
-  },
-  {
-   "id": "ph_year_end_client_07",
-   "occasion": "year_end",
-   "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 올 한 해 정말 감사했어요.\n일정이 빠듯할 때마다 먼저 배려해 주셔서 큰 힘이 됐어요. 새해에도 좋은 일 함께 만들어 가요. 연말 따뜻하게 보내세요.",
-   "order": 3
   },
   {
    "id": "ph_year_end_client_08",
@@ -24692,9 +25021,10 @@
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 송구영신, 한 해를 마무리하며 인사드립니다.\n올해 여러 일을 함께하며 많은 도움을 받았습니다. 새해에는 저희가 더 꼼꼼하게 준비하여 보답하겠습니다. 귀사의 무궁한 발전을 기원합니다.",
-   "order": 2
+   "length": "long",
+   "text": "{name} 대표님, 올 한 해 정말 감사했습니다.\n돌아보면 올해는 원자재 가격이 크게 오르면서 서로 어려운 결정을 내려야 했던 순간이 많았습니다. 그때마다 저희 사정을 먼저 헤아려 주시고, 단가보다 오랜 관계를 먼저 생각해 주셨기에 지금까지 함께할 수 있었다고 생각합니다.\n그 신뢰를 결코 가볍게 여기지 않겠습니다. 내년에는 더 정확한 일정과 더 나은 품질로 보답하겠습니다. 가족분들과 따뜻한 연말 보내시고, 새해에도 귀사의 발전을 기원합니다.",
+   "topic": "review",
+   "order": 1
   },
   {
    "id": "ph_year_end_client_09",
@@ -24702,19 +25032,21 @@
    "relation": "client",
    "tone": "formal",
    "mood": "respectful",
-   "length": "long",
-   "text": "{name} 한 해를 마무리하며 감사의 인사를 드립니다.\n올해 저희를 믿고 여러 일을 맡겨 주신 덕분에 의미 있는 성과를 함께 만들 수 있었습니다. 예상치 못한 문제가 생겼을 때도 먼저 함께 방법을 찾아 주시고, 일정이 촉박할 때마다 배려해 주셔서 늘 든든했습니다.\n새해에는 저희가 더 먼저 살피고 더 세심하게 준비하여 그 신뢰에 보답하겠습니다.\n따뜻하고 평안한 연말 보내시길 바라며, 새해에도 귀사의 무궁한 발전을 기원합니다.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 송년 모임에 초대해 주셔서 감사했습니다.\n귀사 임직원분들과 한자리에서 이야기 나눌 수 있어 뜻깊은 시간이었습니다. 내년에도 좋은 인연 이어 가길 바랍니다.",
+   "topic": "party",
+   "order": 2
   },
   {
    "id": "ph_year_end_client_10",
    "occasion": "year_end",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "medium",
-   "text": "{name} 올 한 해 정말 감사했어요.\n처음 함께 일을 시작할 때는 서로 맞춰 가느라 시간이 걸렸지만, 이제는 말하지 않아도 먼저 챙겨 주실 만큼 믿음이 쌓인 것 같아 기뻐요. 덕분에 저희도 더 책임감 있게 일할 수 있었어요.\n새해에도 좋은 일 함께 많이 만들어 가요. 연말에는 업무 걱정 잠시 내려놓으시고 가족분들과 따뜻한 시간 보내세요.\n늘 건강하시고 행복하세요.",
-   "order": 4
+   "text": "{name} 연말 결산으로 바쁘신 줄 압니다.\n요청하신 연간 정산 자료는 이번 주 금요일까지 정리해 보내 드리겠습니다. 한 해 동안 보내 주신 협조에 깊이 감사드립니다.",
+   "topic": "work",
+   "order": 3
   },
   {
    "id": "ph_year_end_client_11",
@@ -24723,38 +25055,30 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 따뜻한 연말 보내십시오.\n새해에도 좋은 일로\n자주 뵙기를 바랍니다.",
+   "text": "{name} 내년에도 귀사와\n좋은 소식 함께\n나누길 바랍니다.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 5
-  },
-  {
-   "id": "ph_year_end_client_12",
-   "occasion": "year_end",
-   "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 한 해 동안 함께해 주셔서 정말 감사했어요.\n새해에도 지금처럼 좋은 파트너로 함께하고 싶어요. 연말에는 업무 걱정 내려놓으시고 가족분들과 따뜻한 시간 보내세요.",
-   "order": 5
+   "order": 7
   },
   {
    "id": "ph_year_end_kids_teacher_01",
    "occasion": "year_end",
    "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
-   "text": "{name} 한 해 동안 아이를 잘 이끌어 주셔서 감사합니다.\n따뜻한 연말 보내세요.",
+   "text": "{name} 한 해 동안 아이를\n따뜻하게 살펴 주셔서\n감사합니다.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 1
+   "order": 4
   },
   {
    "id": "ph_year_end_kids_teacher_02",
@@ -24763,13 +25087,14 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 한 해 동안 감사했어요.\n덕분에 아이가\n즐겁게 한 해를 보냈어요.",
+   "text": "{name} 한 해 동안\n정말 고생 많으셨어요.\n방학엔 푹 쉬세요.",
+   "topic": "rest",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 2
+   "order": 1
   },
   {
    "id": "ph_year_end_kids_teacher_03",
@@ -24778,37 +25103,35 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 선생님, 한 해 동안 아이를 따뜻하게 살펴 주셔서 감사해요.\n아이가 올해 학교 가는 걸 정말 즐거워했어요. 선생님 덕분이에요. 따뜻한 연말 보내세요.",
+   "text": "{name} 올해 초 낯을 많이 가리던 아이가 이제는 친구들과 웃으며 학교에 가요.\n그 변화 뒤에 늘 아이를 기다려 주신 마음이 있었다는 걸 알아요. 한 해 동안 정말 감사했습니다.",
+   "topic": "review",
    "order": 1
   },
   {
    "id": "ph_year_end_kids_teacher_04",
    "occasion": "year_end",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 한 해 동안 아이를 세심하게 지도해 주셔서 진심으로 감사드립니다.\n선생님 덕분에 아이가 많이 자랐습니다. 가족분들과 평안한 연말 보내십시오. 새해에도 건강하세요.",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새 학년에 올라가도\n아이가 오래\n기억할 거예요.",
+   "topic": "next",
+   "imageSub": [
+    "year_end",
+    "snow",
+    "tea"
+   ],
    "order": 2
   },
   {
    "id": "ph_year_end_kids_teacher_05",
    "occasion": "year_end",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 선생님, 한 해를 마무리하며 감사 인사드립니다.\n올해 초 낯을 많이 가리던 아이가 이제는 친구들과 어울리고 학교 이야기를 먼저 꺼낼 만큼 밝아졌습니다. 그 변화 뒤에 선생님의 세심한 관심과 따뜻한 격려가 있었다는 것을 잘 알고 있습니다.\n바쁘신 가운데에도 늘 아이 하나하나를 살펴 주셔서 진심으로 감사드립니다.\n가족분들과 따뜻한 연말 보내시고, 새해에도 건강하십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_kids_teacher_06",
-   "occasion": "year_end",
-   "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 따뜻한 연말 보내세요.\n한 해 동안 아이를\n살펴 주셔서 감사해요.",
+   "text": "{name} 추운 연말,\n건강 잘 챙기시고\n따뜻하게 보내세요.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24817,23 +25140,14 @@
    "order": 3
   },
   {
-   "id": "ph_year_end_kids_teacher_07",
-   "occasion": "year_end",
-   "relation": "kids_teacher",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 선생님, 한 해 동안 정말 감사했어요.\n올해 아이가 학교생활을 즐겁게 할 수 있었던 건 늘 따뜻하게 살펴 주신 선생님 덕분이에요. 처음 입학할 때는 적응을 잘할 수 있을지 걱정이 많았는데, 이제는 아침마다 먼저 일어나 학교 갈 준비를 할 만큼 학교를 좋아하게 됐어요. 집에 오면 선생님 이야기를 가장 먼저 꺼내요.\n바쁘신 가운데에도 아이들 하나하나 마음 써 주셔서 진심으로 감사드려요. 따뜻한 연말 보내시고 새해에도 건강하세요.",
-   "order": 1
-  },
-  {
    "id": "ph_year_end_acquaintance_01",
    "occasion": "year_end",
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 함께해서 즐거웠어요.\n따뜻한 연말 보내세요.",
+   "text": "{name} 올해 모임 덕분에\n참 따뜻한 한 해였어요.\n고마워요.",
+   "topic": "thanks",
    "imageSub": [
     "year_end",
     "snow",
@@ -24848,7 +25162,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 송구영신, 묵은 걱정은 보내고\n새 희망을 맞이하세요.",
+   "text": "{name} 송년 모임에서\n다 같이\n한 해 마무리해요.",
+   "topic": "party",
    "imageSub": [
     "year_end",
     "snow",
@@ -24863,7 +25178,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올해 모임에서\n제일 많이 웃었어요.\n내년에도 함께해요.",
+   "text": "{name} 연말 모임 많아도\n다들 건강\n꼭 챙기세요.",
+   "topic": "health",
    "imageSub": [
     "year_end",
     "snow",
@@ -24878,7 +25194,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 따뜻한 연말 보내세요.\n올 한 해 모임에서\n즐거웠어요, 고마워요.",
+   "text": "{name} 내년에도\n지금처럼 오래오래\n같이 웃으며 만나요.",
+   "topic": "next",
    "imageSub": [
     "year_end",
     "snow",
@@ -24892,38 +25209,9 @@
    "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 올 한 해 모임에서 함께해 주셔서 감사했어요.\n덕분에 한 해가 훨씬 즐거웠어요. 송년회 때 반갑게 봬요. 따뜻한 연말 보내세요. 새해에도 잘 부탁드려요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_acquaintance_06",
-   "occasion": "year_end",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 벌써 연말이네요.\n올해 이것저것 챙겨 주셔서 정말 감사했어요. 새해에도 좋은 인연 이어 가요. 가족 모두 건강하시고 따뜻한 연말 보내세요. 새해에도 자주 봬요.",
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_acquaintance_07",
-   "occasion": "year_end",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 한 해를 마무리하며 인사 전해요.\n올해 모임에서 함께한 시간들을 떠올리면 참 고마운 마음이 들어요. 아이들 이야기, 사는 이야기 나누면서 위로도 많이 받았고, 힘든 일 있을 때 먼저 손 내밀어 주셔서 큰 힘이 됐어요.\n새해에도 지금처럼 편하게 만나고, 서로 좋은 소식 많이 나누는 한 해가 되면 좋겠어요.\n가족 모두 건강하시고 따뜻한 연말 보내세요.\n송년회 때 반갑게 봬요.",
-   "order": 1
-  },
-  {
-   "id": "ph_year_end_acquaintance_08",
-   "occasion": "year_end",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 새해에도 자주 봬요.\n올 한 해 챙겨 주셔서\n정말 고마웠어요.",
+   "text": "{name} 올해 모임에서\n제일 많이 웃었어요.\n내년에도 함께해요.",
+   "topic": "review",
    "imageSub": [
     "year_end",
     "snow",
@@ -24932,89 +25220,69 @@
    "order": 5
   },
   {
-   "id": "ph_year_end_siblings_01",
+   "id": "ph_year_end_acquaintance_06",
    "occasion": "year_end",
-   "relation": "siblings",
+   "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 올 한 해 고생 많았어요.\n연말엔 푹 쉬고\n새해에 반갑게 봐요.",
+   "text": "{name} 가족분들과\n따뜻하고 행복한\n연말 보내세요.",
+   "topic": "family",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 1
+   "order": 6
   },
   {
-   "id": "ph_year_end_siblings_02",
+   "id": "ph_year_end_acquaintance_07",
    "occasion": "year_end",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 올해도 고마웠어.\n연말 잘 보내.\n새해엔 자주 보자.",
-   "imageSub": [
-    "year_end",
-    "snow",
-    "tea"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_year_end_siblings_03",
-   "occasion": "year_end",
-   "relation": "siblings",
+   "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 올 한 해도 부모님 챙기느라 고생 많았어요.\n멀리 있다는 핑계로 많이 못 도와서 미안해요. 연말에 다 같이 부모님 댁에서 모여요. 새해에는 내가 더 많이 할게요.",
+   "text": "{name} 단톡방 여러분, 올해 송년회는 다음 주 금요일 저녁이에요.\n장소는 지난번 그 한정식집으로 예약했어요. 회비는 당일 걷을게요. 한 해 동안 고마웠던 분께 한마디씩 준비해 오기예요.",
+   "topic": "party",
    "order": 1
   },
   {
-   "id": "ph_year_end_siblings_04",
+   "id": "ph_year_end_acquaintance_08",
    "occasion": "year_end",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 한 해 동안 고생했다.\n올해 너 이직하고 적응하느라 많이 힘들었을 텐데 잘 버텼어. 연말엔 푹 쉬고, 새해엔 좋은 일만 가득하자. 조만간 밥 한번 먹자.",
+   "text": "{name} 올 한 해 정말 감사했어요.\n제가 수술하고 집에 있을 때 모임 분들이 번갈아 반찬을 챙겨 주셔서 얼마나 큰 힘이 됐는지 몰라요. 받은 정 내년엔 꼭 갚을게요. 따뜻한 연말 보내세요.",
+   "topic": "thanks",
    "order": 2
   },
   {
-   "id": "ph_year_end_siblings_05",
+   "id": "ph_year_end_acquaintance_09",
    "occasion": "year_end",
-   "relation": "siblings",
+   "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "long",
-   "text": "{name} 올 한 해를 마무리하며 인사 전해요.\n올해는 부모님 병원 일로 우리 둘 다 정신없었죠. 그래도 힘들 때마다 서로 연락하고 번갈아 가며 챙길 수 있어서 얼마나 다행이었는지 몰라요. 형제가 있다는 게 이렇게 든든한 거구나 새삼 느꼈어요.\n늘 먼저 나서 줘서 고마워요. 새해에는 부모님도 우리도 모두 건강하고, 웃을 일이 더 많아지면 좋겠어요.\n연말 따뜻하게 보내요. 조카들한테도 인사 전해 줘요.",
+   "text": "{name} 모임 여러분, 한 해가 또 저무네요.\n올해는 다 같이 등산도 열두 번이나 갔고, 회원 두 분 자녀 결혼식도 함께 축하했고, 힘든 일 겪은 분 곁도 같이 지켰어요. 숫자로 적어 보니 우리가 참 많은 시간을 함께했더라고요.\n나이 들수록 이렇게 편하게 만날 수 있는 사람들이 얼마나 귀한지 느껴요. 내년에도 서로 건강 챙기면서 오래 함께해요. 한 해 동안 정말 고마웠어요.",
+   "topic": "review",
    "order": 1
   },
   {
-   "id": "ph_year_end_siblings_06",
+   "id": "ph_year_end_acquaintance_10",
    "occasion": "year_end",
-   "relation": "siblings",
+   "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 새해엔 자주 봐요.\n올해 바빠서 못 본 만큼\n밥도 자주 먹어요.",
+   "text": "{name} 올해 모임에\n자주 못 나가서\n미안했어요. 내년엔 꼭 갈게요.",
+   "topic": "sorry",
    "imageSub": [
     "year_end",
     "snow",
     "tea"
    ],
-   "order": 2
-  },
-  {
-   "id": "ph_year_end_siblings_07",
-   "occasion": "year_end",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 한 해 동안 정말 고마웠어요.\n올해는 나도 회사 일로 정신없어서 연락도 자주 못 했는데, 그래도 부모님 일이며 집안일이며 늘 먼저 챙겨 줘서 얼마나 든든했는지 몰라요. 어릴 때는 몰랐는데 나이가 들수록 형제가 있다는 게 큰 복이라는 걸 느껴요.\n새해에는 내가 더 많이 할게요. 우리 둘 다 건강하고, 가족 모두 웃을 일 많은 한 해 되길 바라요. 연말 따뜻하게 보내요.",
-   "order": 2
+   "order": 7
   }
  ],
  "zodiac": [
