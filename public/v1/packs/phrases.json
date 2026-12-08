@@ -5204,8 +5204,8 @@
    "id": "ph_cheer_friend_03",
    "occasion": "cheer",
    "relation": "friend",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
    "text": "{name} 한 번 넘어진 걸로\n끝 아니다.\n다시 가자.",
    "topic": "failure",
@@ -5213,7 +5213,7 @@
     "cheer",
     "sunrise"
    ],
-   "order": 6
+   "order": 3
   },
   {
    "id": "ph_cheer_friend_04",
@@ -5228,7 +5228,7 @@
     "cheer",
     "sunrise"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_cheer_friend_05",
@@ -5243,7 +5243,7 @@
     "cheer",
     "sunrise"
    ],
-   "order": 4
+   "order": 5
   },
   {
    "id": "ph_cheer_friend_06",
@@ -5258,14 +5258,14 @@
     "cheer",
     "sunrise"
    ],
-   "order": 5
+   "order": 6
   },
   {
    "id": "ph_cheer_friend_07",
    "occasion": "cheer",
    "relation": "friend",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
    "text": "{name} 애들 입시\n너만 힘든 거\n아니다.",
    "topic": "parenting",
@@ -5334,8 +5334,8 @@
    "id": "ph_cheer_friend_13",
    "occasion": "cheer",
    "relation": "friend",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
    "text": "{name} 애 대학 떨어졌다고\n너무 자책 마라.\n부모 잘못 아니다.",
    "topic": "parenting",
@@ -11993,8 +11993,8 @@
    "id": "ph_dongji_friend_03",
    "occasion": "dongji",
    "relation": "friend",
-   "tone": "formal",
-   "mood": "respectful",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "short",
    "text": "{name} 동지 추위\n장난 아니다.\n따뜻하게 입어.",
    "topic": "health",
@@ -12002,7 +12002,7 @@
     "winter",
     "tea"
    ],
-   "order": 6
+   "order": 3
   },
   {
    "id": "ph_dongji_friend_04",
@@ -12017,7 +12017,7 @@
     "winter",
     "tea"
    ],
-   "order": 3
+   "order": 4
   },
   {
    "id": "ph_dongji_friend_05",
@@ -12032,7 +12032,7 @@
     "winter",
     "tea"
    ],
-   "order": 4
+   "order": 5
   },
   {
    "id": "ph_dongji_friend_06",
@@ -12047,7 +12047,7 @@
     "winter",
     "tea"
    ],
-   "order": 5
+   "order": 6
   },
   {
    "id": "ph_dongji_friend_07",
@@ -19392,8 +19392,8 @@
    "id": "ph_new_year_client_04",
    "occasion": "new_year",
    "relation": "client",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
    "text": "{name} 정미년 새해,\n귀사의 앞날에\n큰 발전이 함께하길.",
    "topic": "goat",
@@ -19402,7 +19402,7 @@
     "sunrise",
     "lucky_pouch"
    ],
-   "order": 8
+   "order": 4
   },
   {
    "id": "ph_new_year_client_05",
@@ -19418,7 +19418,7 @@
     "sunrise",
     "lucky_pouch"
    ],
-   "order": 4
+   "order": 5
   },
   {
    "id": "ph_new_year_client_06",
@@ -19434,7 +19434,7 @@
     "sunrise",
     "lucky_pouch"
    ],
-   "order": 5
+   "order": 6
   },
   {
    "id": "ph_new_year_client_07",
@@ -19483,7 +19483,7 @@
     "sunrise",
     "lucky_pouch"
    ],
-   "order": 6
+   "order": 7
   },
   {
    "id": "ph_new_year_client_11",
@@ -19499,7 +19499,7 @@
     "sunrise",
     "lucky_pouch"
    ],
-   "order": 7
+   "order": 8
   },
   {
    "id": "ph_new_year_kids_teacher_01",
@@ -23415,8 +23415,8 @@
    "id": "ph_seollal_coworker_05",
    "occasion": "seollal",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
    "text": "{name} 새해엔\n칼퇴하는 날이\n더 많기를.",
    "topic": "wish",
@@ -27138,8 +27138,8 @@
    "id": "ph_wedding_boss_02",
    "occasion": "wedding",
    "relation": "boss",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "formal",
+   "mood": "respectful",
    "length": "short",
    "text": "{name} 따님을 떠나보내는\n아버지의 마음,\n기쁨으로 가득하시길.",
    "topic": "parent",

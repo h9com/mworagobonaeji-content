@@ -57,7 +57,7 @@ def guess_tone(body):
     애매하면 YAML에서 { tone: ..., text: ... } 로 직접 적는다."""
     ends = [re.sub(r"[.!?,]+$", "", s.strip()) for s in re.split(r"(?<=[.!?])\s+|\n", body) if s.strip()]
     if any(e.endswith("요") for e in ends): return "polite"
-    if any(re.search(r"(니다|십시오|시오)$", e) for e in ends): return "formal"
+    if any(re.search(r"((?<!아)니다|십시오|시오)$", e) for e in ends): return "formal"  # "아니다"는 반말
     return "casual"
 
 def load(p):
