@@ -294,7 +294,41 @@
    "group": "care",
    "category": "work",
    "calendarKey": null,
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "congrats",
+     "name": "이사 축하"
+    },
+    {
+     "id": "invite",
+     "name": "집들이 초대"
+    },
+    {
+     "id": "thanks",
+     "name": "와 줘서 고마워요"
+    },
+    {
+     "id": "gift",
+     "name": "선물·휴지·세제"
+    },
+    {
+     "id": "help",
+     "name": "이삿짐·고생"
+    },
+    {
+     "id": "newlife",
+     "name": "새 동네·새 출발"
+    },
+    {
+     "id": "luck",
+     "name": "복 많은 집 덕담"
+    },
+    {
+     "id": "office",
+     "name": "사무실 이전"
+    }
+   ]
   }
  ],
  "categories": [
@@ -563,6 +597,16 @@
   },
   {
    "occasion": "hwangap",
+   "relation": "client",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "housewarming",
+   "relation": "boss",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "housewarming",
    "relation": "client",
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
   },
@@ -938,6 +982,11 @@
   },
   {
    "occasion": "dongji",
+   "relation": "kids_teacher",
+   "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
+  },
+  {
+   "occasion": "housewarming",
    "relation": "kids_teacher",
    "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
   },
@@ -11775,6 +11824,1370 @@
    "mood": "warm",
    "length": "medium",
    "text": "{name} 선생님, 몸은 좀 괜찮으세요?\n아이가 선생님이 아프시다고 걱정을 많이 해서 같이 편지를 썼어요. 반 아이들 생각에 마음이 쓰이시겠지만 지금은 선생님 건강이 먼저예요. 푹 쉬세요.",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_friend_01",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 드디어\n내 집 마련\n축하한다.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_friend_02",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새집에서\n좋은 일만\n생겨라.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_friend_03",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 이번 주말\n집들이 와라.\n몸만 와.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_friend_04",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 휴지 한 박스\n들고 간다.\n잘 살아라.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_friend_05",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 이삿날\n짐 나르러\n꼭 갈게.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_friend_06",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 집들이 와 줘서\n고맙다.\n또 놀러 와.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_friend_07",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새집 기운\n받아서\n대박 나라.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_housewarming_friend_08",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새 동네\n맛집 생기면\n꼭 불러.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 8
+  },
+  {
+   "id": "ph_housewarming_friend_09",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 드디어 이사했구나. 축하한다.\n몇 년 동안 대출 계산기 두드리면서 고민하던 거 옆에서 다 봤는데, 결국 해냈네. 새집에서는 층간 소음 걱정 없이 애들 마음껏 뛰게 해라.",
+   "topic": "congrats",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_friend_10",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 이사하느라 고생 많았지.\n짐 정리는 하루에 다 하려고 하지 말고 천천히 해. 박스 뜯다가 허리 나가는 나이다. 필요하면 주말에 가서 책장 조립 도와줄게.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_friend_11",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 다음 주 토요일에 우리 집들이 한다.\n아직 커튼도 안 달아서 좀 휑하긴 한데, 그래도 고기는 넉넉히 준비할게. 선물은 진짜 필요 없으니까 몸만 와. 애들도 데리고 와라.",
+   "topic": "invite",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_friend_12",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 어제 집들이 와 줘서 고맙다.\n네가 사 온 화분, 거실 창가에 놨더니 집이 확 살더라. 너 간 다음에 애들이 삼촌 언제 또 오냐고 계속 묻는다. 조만간 또 와라.",
+   "topic": "thanks",
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_friend_13",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 이사 축하한다.\n이십 대 때 원룸 전전하면서 언제 우리도 거실 있는 집에 살아 보냐고 했던 게 엊그제 같은데, 너는 벌써 마당 있는 집이네. 고생한 만큼 그 집에서 편하게 오래 살아라. 바비큐 할 때 나 꼭 불러.",
+   "topic": "newlife",
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_friend_14",
+   "occasion": "housewarming",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새집 축하 선물로\n세제 보냈다.\n거품처럼 돈 불어라.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 9
+  },
+  {
+   "id": "ph_housewarming_acquaintance_01",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집으로 이사하신 걸\n진심으로 축하드려요.\n좋은 일만 가득하세요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_acquaintance_02",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새 보금자리에\n웃음과 복이\n가득하길 바라요.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_acquaintance_03",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 작은 화분 하나\n보냈어요. 새집에서\n잘 키워 주세요.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_acquaintance_04",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사 가셔도\n모임에는 꼭\n나오셔야 해요.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_acquaintance_05",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 다음 주말\n저희 집들이에\n모임 식구들 초대해요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_acquaintance_06",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 바쁘신데 집들이에\n와 주셔서\n정말 감사했어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_acquaintance_07",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사하시느라\n고생 많으셨죠.\n짐 정리 천천히 하세요.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_housewarming_acquaintance_08",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 이사 축하드려요.\n새 동네가 학군도 좋고 공원도 가까워서 아이들 키우기 딱 좋다고 들었어요. 이사 가셔서 아쉽지만, 새집에서 가족 모두 행복하시길 바라요. 근처 가면 연락드릴게요.",
+   "topic": "congrats",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_acquaintance_09",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 모임 여러분, 저희가 이번에 이사를 했어요.\n다음 달 둘째 주 토요일 점심에 집들이 겸 모임 하려고 해요. 음식은 제가 준비할 테니 다들 편하게 오세요. 주소는 따로 보내 드릴게요.",
+   "topic": "invite",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_acquaintance_10",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 주말에 저희 집들이 와 주셔서 정말 감사했어요.\n주신 선물들 하나하나 잘 쓰고 있어요. 특히 회장님이 주신 액자는 현관에 걸었더니 집이 한결 따뜻해졌어요. 다음 모임은 제가 쏠게요.",
+   "topic": "thanks",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_acquaintance_11",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 이사 축하드려요.\n같은 아파트에서 아이들 같이 키우며 지낸 지 벌써 칠 년이네요. 엘리베이터에서 마주치던 인사가 없어진다니 허전해요. 새집에서도 좋은 이웃 만나시고, 가끔 소식 전해 주세요.",
+   "topic": "newlife",
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_acquaintance_12",
+   "occasion": "housewarming",
+   "relation": "acquaintance",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새 보금자리에\n늘 평안과 복이\n깃들기를 바랍니다.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 8
+  },
+  {
+   "id": "ph_housewarming_coworker_01",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사\n축하해요.\n집 사진 보여 줘요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_coworker_02",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사 다음 날\n연차 써요.\n일은 제가 볼게요.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_coworker_03",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 팀에서\n휴지 세트\n보냈어요.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_coworker_04",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 다음 주 금요일\n집들이해요.\n팀 다 와요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_coworker_05",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 집들이\n와 줘서\n고마웠어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_coworker_06",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 출퇴근\n가까워져서\n좋겠어요.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_coworker_07",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 이사 축하해요.\n몇 달 동안 점심시간마다 부동산 앱 보면서 고민하던 거 옆에서 다 봤어요. 결국 좋은 집 구했네요. 새집에서 푹 자고 월요일에 개운하게 봐요.",
+   "topic": "congrats",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_coworker_08",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 팀원분들, 제가 지난달에 이사를 했어요.\n다음 주 금요일 퇴근하고 집들이 하려고 하는데 시간 되시는 분은 같이 가요. 음식은 배달로 넉넉히 준비할게요. 선물은 정말 사양할게요.",
+   "topic": "invite",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_coworker_09",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어제 집들이 와 줘서 정말 고마웠어요.\n다들 퇴근하고 먼 길 와 준 것만으로도 감동이었는데 선물까지 챙겨 줘서 몸 둘 바를 모르겠어요. 사 온 와인은 아껴 마실게요.",
+   "topic": "thanks",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_coworker_10",
+   "occasion": "housewarming",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집\n좋은 기운\n받아 가요.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_housewarming_siblings_01",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 드디어 이사했네요.\n새집에서\n행복하게 살아요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_siblings_02",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이삿날 하루\n조카들은 우리 집에서\n봐줄게요.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_siblings_03",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새집 선물로\n뭐 필요한지\n솔직하게 말해.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_siblings_04",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 다음 주에\n엄마 아빠 모시고\n우리 집들이 와요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_siblings_05",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 이사 축하해요.\n이제 부모님 댁이랑 가까워져서 내 마음이 다 놓여요. 엄마도 우리 딸 가까이 온다고 얼마나 좋아하시는지 몰라요. 자주 들러서 부모님 같이 챙겨요.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_siblings_06",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 이사하느라 고생했다.\n짐 정리 도와주러 이번 주말에 갈게. 공구함 챙겨 갈 테니까 커튼 봉이랑 선반 다는 거 다 남겨 둬. 저녁은 짜장면이지? 이사 날은 그게 국룰이다.",
+   "topic": "help",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_siblings_07",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 이사할 때 와서 도와줘서 정말 고마웠어요.\n언니 아니었으면 부엌 정리는 아직도 못 했을 거예요. 다음에 언니네 필요한 거 있으면 무조건 내가 갈게요.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_siblings_08",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집에서 우리 조카들\n쑥쑥 크고\n웃을 일만 생기길 바라요.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_siblings_09",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 형, 드디어 내 집 마련 축하해.\n어릴 때 단칸방에서 넷이 붙어 자던 거 생각하면 진짜 감회가 새롭다. 아버지가 살아 계셨으면 얼마나 좋아하셨을까. 새집에서 형수님이랑 조카들이랑 오래 행복하게 살아. 집들이 때 아버지 사진 하나 들고 갈게.",
+   "topic": "congrats",
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_siblings_10",
+   "occasion": "housewarming",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 거실에\n걸 벽시계 하나\n축하 선물로 보냈어요.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_parents_01",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 정리 끝났어요.\n주말에 두 분\n첫 손님으로 오세요.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_parents_02",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이삿날 도와주셔서\n감사해요. 허리\n괜찮으세요?",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_parents_03",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 집들이 날\n엄마 아빠\n꼭 먼저 와 주세요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_parents_04",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사 비용까지\n보태 주셔서\n정말 감사해요. 잘 살게요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_parents_05",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마 아빠\n새집 이사 축하해요.\n볕 잘 드는 집이라 좋아요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_parents_06",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마, 이사 무사히 끝났어요.\n새집은 엘리베이터도 있고 병원도 가까워서 두 분 오시기 편할 거예요. 아이들 방도 넓어져서 할머니 오시면 같이 자겠대요. 다음 주에 꼭 놀러 오세요.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_parents_07",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 이사 준비 혼자 하지 마세요.\n짐 싸는 거 이번 주말에 저희가 가서 다 할게요. 버릴 것 고르는 것만 미리 생각해 두세요. 무거운 건 절대 들지 마시고요.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_parents_08",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 새집으로 이사하신 거 축하드려요.\n사십 년 가까이 사신 옛집을 떠나시면서 마음이 많이 허전하셨을 거예요. 저도 그 집 골목이며 마당 감나무가 자꾸 생각나요. 그래도 이제는 계단 없는 집에서 두 분 무릎 덜 아프게 사시는 게 제일 좋아요.\n새집에도 금방 두 분 냄새가 배고, 손주들 웃음소리가 채워질 거예요. 자주 갈게요.",
+   "topic": "congrats",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_parents_09",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 엄마, 새집에서는\n아픈 데 없이\n편하게만 살아.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_parents_10",
+   "occasion": "housewarming",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 집들이 날 음식 다 해 와 주셔서 정말 감사해요.\n손님들이 음식 맛있다고 다들 어디서 맞췄냐고 물어보는데 우리 엄마 솜씨라고 자랑했어요.",
+   "topic": "thanks",
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_boss_01",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새집으로 이사하신 것을\n진심으로\n축하드립니다.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_boss_02",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새 보금자리에\n늘 평안과\n좋은 일이 가득하세요.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_boss_03",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 팀원들 마음을 모아\n작은 화분을\n보내 드렸습니다.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_boss_04",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사하시느라\n고생 많으셨습니다.\n푹 쉬세요.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_boss_05",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 바쁘신 중에\n집들이에 초대해 주셔서\n감사했습니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_boss_06",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 팀장님, 주말에 집들이 초대해 주셔서 감사했어요.\n사모님께서 차려 주신 음식 정말 맛있었습니다. 아이들도 저희를 반겨 줘서 즐거운 시간이었어요. 새집에서 늘 행복하세요.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_boss_07",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부장님, 새집으로 이사하신 것을 진심으로 축하드립니다.\n이사 준비로 한동안 바쁘셨을 텐데 업무까지 챙기시느라 고생 많으셨습니다. 새 보금자리에서 가족분들과 편안하고 행복한 날들 보내시길 바랍니다.",
+   "topic": "congrats",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_boss_08",
+   "occasion": "housewarming",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 출퇴근 길이\n한결 가까워지셨다니\n다행입니다.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_client_01",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새 사무실로\n이전하심을 진심으로\n축하드립니다.",
+   "topic": "office",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_client_02",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새 사옥에서\n더 크게 번창하시길\n기원합니다.",
+   "topic": "office",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_client_03",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 작은 정성으로\n축하 화분을\n보내 드렸습니다.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_client_04",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새 터에\n좋은 기운이\n가득하길 바랍니다.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_client_05",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 새집으로 이사하심을\n축하드리며 가정에\n평안을 기원합니다.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_client_06",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 대표님, 사무실 이전을 진심으로 축하드립니다.\n더 넓은 공간에서 새로운 출발을 하시는 만큼 귀사에 좋은 일들이 더 많이 찾아오리라 믿습니다. 축하의 뜻으로 작은 화분을 보내 드렸습니다.",
+   "topic": "office",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_client_07",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 사옥 이전을 진심으로 축하드립니다.\n작은 사무실에서 시작하신 지 십 년 만에 자체 사옥을 마련하셨다는 소식을 듣고 저희 직원들도 함께 기뻐했습니다. 그동안 쌓아 오신 노력의 결실이라 생각합니다.\n새 사옥에서 귀사가 더욱 크게 성장하시길 바라며, 저희도 든든한 동반자로 함께하겠습니다. 다음 방문 때 새 사무실 구경 부탁드립니다.",
+   "topic": "office",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_client_08",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 저희 회사가 이번 달 새 사무실로 이전하였습니다.\n그동안 보내 주신 성원에 감사드리며, 가까운 날 한번 들러 주시면 차 한잔 대접하겠습니다. 새 주소와 연락처는 따로 보내 드리겠습니다.",
+   "topic": "invite",
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_client_09",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 사무실 이전에 축하 화분을 보내 주셔서 감사합니다.\n로비에 잘 놓아 두었더니 오가는 직원들이 모두 반가워합니다. 보내 주신 마음만큼 더 좋은 모습으로 보답하겠습니다.",
+   "topic": "thanks",
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_client_10",
+   "occasion": "housewarming",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 넓어진 공간만큼\n귀사의 꿈도\n더 커지시길 응원합니다.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_housewarming_spouse_01",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 우리 새집에서\n첫날 밤이다.\n고생 많았어.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_spouse_02",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 이삿짐 정리는\n내가 주말에\n다 할게. 좀 쉬어.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_spouse_03",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 집 알아보느라\n몇 달 동안\n고생 많았어. 고마워.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_spouse_04",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 이 집에서\n우리 네 식구\n오래오래 행복하자.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_spouse_05",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 이사 무사히 끝났네.\n신혼 때 작은 원룸에서 시작해서 여기까지 왔다는 게 아직도 실감이 안 나. 대출은 아직 많이 남았지만 그래도 당신이랑 같이 갚아 나가는 거라 하나도 안 무서워. 우리 새집에서 잘 살자.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_spouse_06",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 다음 주말에 양가 부모님 모시고 집들이하자.\n음식은 내가 장 봐서 준비할게. 당신은 집 구경 안내만 해 줘. 어머님 아버님 좋아하실 거야. 장모님 좋아하시는 갈비찜도 할게.",
+   "topic": "invite",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_spouse_07",
+   "occasion": "housewarming",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사하느라\n손목 괜찮아요?\n오늘은 내가 설거지할게요.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_housewarming_children_01",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새 방\n마음에 들어?\n네 맘대로 꾸며 봐.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_children_02",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새 학교 첫날\n떨려도 괜찮아.\n금방 친구 생길 거야.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_children_03",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 네 짐 정리\n혼자 다 해서\n엄마가 감동했어.",
+   "topic": "help",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_children_04",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 이사 와서 낯선 게 많지?\n예전 동네 친구들 보고 싶은 거 엄마도 알아. 주말에 한번 데려다줄게. 새 학교에서도 너라면 금방 좋은 친구 만날 거야. 오늘 하루 어땠는지 저녁에 이야기해 줘.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_children_05",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 우리 새집에서\n아프지 말고\n쑥쑥 크자, 우리 강아지.",
+   "topic": "luck",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_children_06",
+   "occasion": "housewarming",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 자취방 계약 축하해.\n첫 독립이라 신나기도 하고 겁나기도 하지? 문단속 잘하고, 밥은 꼭 챙겨 먹어. 반찬은 엄마가 매주 보내 줄게. 필요한 거 있으면 바로 말해.",
+   "topic": "congrats",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_wife_parents_01",
+   "occasion": "housewarming",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 정리 끝나면\n장인어른 장모님\n제일 먼저 모실게요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_wife_parents_02",
+   "occasion": "housewarming",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 이사할 때\n도와주셔서\n정말 감사했습니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_wife_parents_03",
+   "occasion": "housewarming",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 이사를\n진심으로 축하드려요.\n편히 지내세요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_wife_parents_04",
+   "occasion": "housewarming",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 이사 날짜 잡히셨다고 들었어요.\n무거운 짐은 절대 직접 드시지 마시고, 그날 제가 연차 내고 가서 다 옮길게요. 새집 정리도 같이해요.",
+   "topic": "help",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_wife_parents_05",
+   "occasion": "housewarming",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 집들이 날 직접 담가 주신 김치까지 챙겨 오셔서 감사했습니다.\n덕분에 손님들께 대접을 잘했습니다. 새집에도 자주 오셔서 쉬다 가십시오.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_husband_parents_01",
+   "occasion": "housewarming",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집에\n어머님 아버님\n제일 먼저 모실게요.",
+   "topic": "invite",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_husband_parents_02",
+   "occasion": "housewarming",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사 날\n아이들 봐 주셔서\n정말 감사했어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_housewarming_husband_parents_03",
+   "occasion": "housewarming",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 이사\n진심으로 축하드려요.\n볕이 참 좋네요.",
+   "topic": "congrats",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_housewarming_husband_parents_04",
+   "occasion": "housewarming",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 이사 오시니 저희 집이랑 차로 십 분이에요.\n이제 반찬 핑계 대고 자주 들를게요. 아이들도 할머니 집 가깝다고 신났어요. 필요한 거 있으시면 언제든 부르세요.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_husband_parents_05",
+   "occasion": "housewarming",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 새집 축하 선물로\n공기청정기\n보내 드렸어요.",
+   "topic": "gift",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_housewarming_kids_teacher_01",
+   "occasion": "housewarming",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 이사로 전학을\n가게 되었어요.\n그동안 감사했습니다.",
+   "topic": "newlife",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_kids_teacher_02",
+   "occasion": "housewarming",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 선생님, 이번에 이사를 하게 되어 아이가 다음 주부터 다른 학교로 전학을 갑니다.\n그동안 아이를 따뜻하게 보살펴 주셔서 진심으로 감사드립니다. 아이가 선생님 반이라 학교 가는 걸 즐거워했어요.",
+   "topic": "newlife",
+   "order": 1
+  },
+  {
+   "id": "ph_housewarming_kids_teacher_03",
+   "occasion": "housewarming",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 전학 첫날인데\n아이를 따뜻하게\n맞아 주셔서 감사합니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "tea"
+   ],
    "order": 2
   },
   {
