@@ -150,6 +150,18 @@ def main(check_only=False):
                 if any(p["occasion"] == oc and p["relation"] == r for p in phrases):
                     tips.append({"occasion": oc, "relation": r, "text": t["text"]})
 
+    # 비슷한 문구 검사(2026-12-08 현식 요청 "글들이 너무 비슷비슷"): 같은 날·관계·길이·말투 안에서
+    # (2차 날도 검사) 글자 유사도 0.6 이상이면 경고. 새로 쓸 때 다른 상황·소재로 바꾼다.
+    import difflib
+    sim_groups = {}
+    for p in phrases:
+        sim_groups.setdefault((p["occasion"], p["relation"], p["length"], p["tone"]), []).append(p)
+    for g in sim_groups.values():
+        bodies = [re.sub(r"\{name\}\s*", "", p["text"]).replace("\n", " ") for p in g]
+        for j in range(len(g)):
+            for i in range(j):
+                if difflib.SequenceMatcher(None, bodies[i], bodies[j]).ratio() >= 0.6:
+                    warnings.append(f"비슷한 문구: {g[j]['id']} ≈ {g[i]['id']} → '{bodies[j][:30]}'"); break
     # 2차 이후(release != 1) 날의 문구는 검사만 하고 내보내지 않는다
     released = {o["id"] for o in occ if o["release"] == 1}
     phrases = [p for p in phrases if p["occasion"] in released]
@@ -200,18 +212,6 @@ def main(check_only=False):
                               "text": "{name} " + body})
             zodiac.append({k: z[k] for k in ("id", "name", "hanja", "years", "image")} | {"phrases": items})
 
-    # 비슷한 문구 검사(2026-12-08 현식 요청 "글들이 너무 비슷비슷"): 같은 날·관계·길이·말투 안에서
-    # 글자 유사도 0.6 이상이면 경고. 새로 쓸 때 다른 상황·소재로 바꾼다.
-    import difflib
-    sim_groups = {}
-    for p in phrases:
-        sim_groups.setdefault((p["occasion"], p["relation"], p["length"], p["tone"]), []).append(p)
-    for g in sim_groups.values():
-        bodies = [re.sub(r"\{name\}\s*", "", p["text"]).replace("\n", " ") for p in g]
-        for j in range(len(g)):
-            for i in range(j):
-                if difflib.SequenceMatcher(None, bodies[i], bodies[j]).ratio() >= 0.6:
-                    warnings.append(f"비슷한 문구: {g[j]['id']} ≈ {g[i]['id']} → '{bodies[j][:30]}'"); break
 
     # 추천 순서: 유형(날·관계·길이) 안에서 1부터. 기본은 관계의 기본 말투 문구 먼저, 그다음 원래 번호 순.
     # 매달 사용 통계로 고칠 때는 _order.yaml의 boost 목록만 고친다(목록 순서대로 유형 맨 앞에 옴).
