@@ -470,7 +470,41 @@
    "group": "care",
    "category": "care",
    "calendarKey": null,
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "recover",
+     "name": "빠른 회복"
+    },
+    {
+     "id": "surgery",
+     "name": "수술 앞뒤"
+    },
+    {
+     "id": "rest",
+     "name": "일 걱정 말고 쉬세요"
+    },
+    {
+     "id": "visit",
+     "name": "찾아갈게요·못 가서"
+    },
+    {
+     "id": "help",
+     "name": "도울 일 있으면"
+    },
+    {
+     "id": "food",
+     "name": "죽·보양식"
+    },
+    {
+     "id": "longterm",
+     "name": "긴 치료 응원"
+    },
+    {
+     "id": "home",
+     "name": "퇴원 축하"
+    }
+   ]
   },
   {
    "id": "long_time",
@@ -1297,6 +1331,16 @@
   },
   {
    "occasion": "get_well",
+   "relation": "spouse",
+   "text": "병명이나 경과는 묻지 마세요. '힘내세요'보다 '푹 쉬세요'가 부담이 적어요."
+  },
+  {
+   "occasion": "get_well",
+   "relation": "children",
+   "text": "병명이나 경과는 묻지 마세요. '힘내세요'보다 '푹 쉬세요'가 부담이 적어요."
+  },
+  {
+   "occasion": "get_well",
    "relation": "parents",
    "text": "병문안은 미리 연락하고 짧게 다녀오세요. 흰 국화처럼 조문을 떠올리는 꽃은 피하세요."
   },
@@ -1343,6 +1387,16 @@
   {
    "occasion": "get_well",
    "relation": "acquaintance",
+   "text": "병문안은 미리 연락하고 짧게 다녀오세요. 흰 국화처럼 조문을 떠올리는 꽃은 피하세요."
+  },
+  {
+   "occasion": "get_well",
+   "relation": "spouse",
+   "text": "병문안은 미리 연락하고 짧게 다녀오세요. 흰 국화처럼 조문을 떠올리는 꽃은 피하세요."
+  },
+  {
+   "occasion": "get_well",
+   "relation": "children",
    "text": "병문안은 미리 연락하고 짧게 다녀오세요. 흰 국화처럼 조문을 떠올리는 꽃은 피하세요."
   },
   {
@@ -12082,7 +12136,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 몸은 좀 어떠세요?\n아무 걱정 마시고 푹 쉬세요.",
+   "text": "{name} 엄마, 하루라도\n빨리 나으셔서\n집에서 뵈어요.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -12097,7 +12152,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 약 잘 챙겨 드시고 식사 거르지 마세요.\n주말에 갈게요.",
+   "text": "{name} 내일 수술\n잘될 거예요.\n아침 일찍 갈게요.",
+   "topic": "surgery",
    "imageSub": [
     "get_well",
     "tea",
@@ -12112,7 +12168,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 곁에 있어 드리지 못해 마음이 쓰여요.\n얼른 나으세요.",
+   "text": "{name} 집안일 걱정\n하나도 하지 마시고\n푹 쉬세요.",
+   "topic": "rest",
    "imageSub": [
     "get_well",
     "tea",
@@ -12127,7 +12184,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 푹 쉬시고 얼른 나으세요.\n집안일은 신경 쓰지 마시고\n약 꼭 챙겨 드세요.",
+   "text": "{name} 엄마 좋아하시는\n전복죽 끓여서\n갖다 드릴게요.",
+   "topic": "food",
    "imageSub": [
     "get_well",
     "tea",
@@ -12139,25 +12197,11 @@
    "id": "ph_get_well_parents_05",
    "occasion": "get_well",
    "relation": "parents",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 엄마, 아무것도\n하지 말고 쉬어.\n주말에 반찬 해서 갈게.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_get_well_parents_06",
-   "occasion": "get_well",
-   "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 식사 거르지 마시고\n약 꼭 챙겨 드세요.\n곧 보러 갈게요.",
+   "text": "{name} 아빠 퇴원\n진심으로 축하드려요.\n이제 집에서 쉬세요.",
+   "topic": "home",
    "imageSub": [
     "get_well",
     "tea",
@@ -12166,13 +12210,30 @@
    "order": 5
   },
   {
+   "id": "ph_get_well_parents_06",
+   "occasion": "get_well",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 주말마다\n병원에 갈게요.\n심심하시면 전화하세요.",
+   "topic": "visit",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
+  },
+  {
    "id": "ph_get_well_parents_07",
    "occasion": "get_well",
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 몸은 좀 어떠세요?\n병원에서 시키는 대로 잘 쉬셔야 해요. 집안일은 신경 쓰지 마시고 아빠한테 맡기세요. 이번 주말에 아이들이랑 갈게요. 필요한 거 있으면 바로 말씀하세요.",
+   "text": "{name} 아빠, 수술 무사히 끝났다는 이야기 듣고 그제야 숨을 쉬었어요.\n마취 깨고 처음으로 제 이름 부르셨을 때 얼마나 안심했는지 몰라요. 이제 회복만 잘하시면 돼요. 의사 선생님 말씀 꼭 들으세요.",
+   "topic": "surgery",
    "order": 1
   },
   {
@@ -12182,7 +12243,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 많이 놀라셨죠.\n멀리 있어서 바로 달려가지 못해 너무 죄송해요. 내일 아침 첫차로 내려갈게요. 그때까지 아무 걱정 마시고 의사 선생님 말씀대로 푹 쉬세요.",
+   "text": "{name} 엄마, 항암 치료 힘드시죠.\n머리카락 빠지는 거 속상해하지 마세요. 저한텐 엄마가 세상에서 제일 예뻐요. 같이 버텨요. 치료 끝나면 엄마 가고 싶다던 제주도 꼭 가요.",
+   "topic": "longterm",
    "order": 2
   },
   {
@@ -12192,7 +12254,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 아빠, 병원에서 하라는 대로 잘하고 있지?\n답답하다고 몰래 나가서 돌아다니지 말고. 엄마 말 잘 듣고, 밥 남기지 말고. 주말에 갈 테니까 그때까지 얌전히 있어.",
+   "text": "{name} 엄마, 병원에서 또 옆 침대 할머니들 챙기고 있지?\n이번엔 엄마 몸만 생각해. 밥 남기지 말고 잘 먹고, 간호사님 말씀 잘 듣고. 내일 갈게. 엄마 좋아하는 귤도 사 갈게.",
+   "topic": "rest",
    "order": 4
   },
   {
@@ -12201,9 +12264,10 @@
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 몸은 좀 괜찮아지셨어요?\n입원하셨다는 연락을 받고 하루 종일 일이 손에 잡히지 않았어요. 늘 저희 걱정만 하시느라 정작 엄마 몸은 제대로 챙기지 못하신 것 같아 마음이 아파요. 이제는 저희 걱정은 그만하시고 엄마 몸만 생각하세요.\n이번 주는 회사에 말해 두고 매일 병원에 들를게요. 필요한 거 있으면 아무리 사소한 거라도 바로 말씀하세요. 얼른 나으셔서 같이 집에 가요. 사랑해요.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 멀리 있어서 병원에 자주 못 가 죄송해요.\n언니가 매일 들러 준다고 해서 조금 마음이 놓여요. 이번 주 금요일에 휴가 내고 내려갈게요. 그때 엄마 머리 감겨 드릴게요.",
+   "topic": "visit",
+   "order": 3
   },
   {
    "id": "ph_get_well_parents_11",
@@ -12212,8 +12276,9 @@
    "tone": "polite",
    "mood": "warm",
    "length": "long",
-   "text": "{name} 아빠, 수술 잘 끝났다는 이야기 듣고 이제야 마음이 놓여요.\n수술실 들어가시기 전에 괜찮다고 웃으시던 모습이 하루 종일 떠올랐어요. 늘 강하게만 보이셨던 아빠가 병원 침대에 누워 계신 걸 보니 마음이 많이 아팠어요.\n이제 회복하시는 동안은 아무것도 하지 마시고 쉬시기만 하세요. 집안일이며 엄마 일은 저희가 다 챙길게요. 얼른 나으셔서 아빠 좋아하시는 등산 같이 가요.",
-   "order": 2
+   "text": "{name} 아빠께.\n재활 치료가 길어지면서 요즘 많이 답답하시죠. 평생 누구보다 부지런하게 사셨던 분이 하루 종일 병실에 계시니 그 마음이 오죽하실까 싶어요.\n그래도 지난주보다 이번 주에 열 걸음 더 걸으셨다고 간호사 선생님이 그러시더라고요. 그 열 걸음이 저희한텐 얼마나 큰 기쁨인지 몰라요. 조금씩이면 충분해요.\n아이들이 할아버지 집에 오시면 같이 공원 가자고 매일 이야기해요. 그날까지 저희가 곁에 있을게요.",
+   "topic": "longterm",
+   "order": 1
   },
   {
    "id": "ph_get_well_parents_12",
@@ -12221,9 +12286,15 @@
    "relation": "parents",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 엄마, 퇴원하셨다니 정말 다행이에요.\n집에 가셨다고 바로 부엌에 들어가시면 안 돼요. 반찬은 제가 이번 주에 넉넉히 해서 보내 드릴게요. 당분간은 아빠랑 산책만 살살 하시고 푹 쉬세요.",
-   "order": 3
+   "length": "short",
+   "text": "{name} 병원비 걱정은\n저희가 할게요.\n엄마는 낫는 것만 생각하세요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 7
   },
   {
    "id": "ph_get_well_parents_13",
@@ -12231,374 +12302,15 @@
    "relation": "parents",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 엄마, 약은 잘 챙겨 먹고 있지?\n아프면 참지 말고 바로 말해. 괜히 우리 걱정할까 봐 숨기지 말고. 전화 자주 할게. 아무 생각 말고 푹 쉬어. 사랑해.",
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_parents_14",
-   "occasion": "get_well",
-   "relation": "parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 아빠, 요즘 몸은 좀 어떠세요?\n병원 다녀오셨다는 이야기를 엄마한테 듣고서야 알았어요. 저희 걱정할까 봐 말씀 안 하신 거 알지만, 앞으로는 아프시면 꼭 먼저 알려 주세요. 자식이 그런 것도 모르고 지내면 더 마음 아파요.\n검사 결과 나오는 날에는 제가 같이 갈게요. 그때까지 술은 잠시 쉬시고, 밥 잘 챙겨 드시면서 편하게 지내세요. 얼른 나으셔서 손주들이랑 낚시 가셔야죠.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_wife_parents_01",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
    "length": "short",
-   "text": "{name} 편찮으시다는 소식 듣고 걱정했습니다.\n빨리 회복하시길 바랍니다.",
+   "text": "{name} 엄마 퇴원하는 날\n내가 데리러 갈게.\n짐 싸 놓지 말고 기다려.",
+   "topic": "home",
    "imageSub": [
     "get_well",
     "tea",
     "quiet"
    ],
-   "order": 4
-  },
-  {
-   "id": "ph_get_well_wife_parents_02",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아무 걱정 마시고 편히 쉬세요.\n곧 찾아뵙겠습니다.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_wife_parents_03",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 필요하신 것 있으면 언제든 말씀해 주세요.\n얼른 쾌차하세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_wife_parents_04",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬시고 얼른 나으세요.\n필요한 것 있으시면\n언제든 말씀하세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_wife_parents_05",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 하루빨리 쾌차하십시오.\n주말에 찾아뵙겠습니다.\n푹 쉬십시오.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_wife_parents_06",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 장모님, 몸은 좀 어떠세요?\n편찮으시다는 소식 듣고 많이 걱정했어요. 집안일은 저희가 도울 테니 아무 걱정 마시고 푹 쉬세요. 주말에 찾아뵐게요. 필요한 것 있으면 언제든 말씀하세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_wife_parents_07",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 장인어른, 입원하셨다는 소식 듣고 많이 놀랐습니다.\n바로 찾아뵙지 못해 죄송합니다. 내일 퇴근하고 바로 병원으로 가겠습니다. 의사 선생님 말씀대로 푹 쉬시고 하루빨리 쾌차하십시오.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_wife_parents_08",
-   "occasion": "get_well",
-   "relation": "wife_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 장모님, 수술 잘 마치셨다는 소식 듣고 이제야 마음이 놓여요.\n늘 저희 가족 챙기시느라 정작 장모님 몸은 돌보지 못하신 것 같아 죄송한 마음이 커요. 아이들 봐 주시느라 무리하신 탓은 아닌지 마음이 쓰여요.\n이제 회복하시는 동안은 아무 걱정 마시고 쉬기만 하세요. 집사람이랑 번갈아 가며 들를게요. 필요하신 것 있으면 사소한 것이라도 꼭 말씀해 주세요. 얼른 나으셔서 건강한 모습으로 뵐게요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_husband_parents_01",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 몸은 좀 괜찮으세요?\n걱정 많이 했어요. 얼른 나으세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_husband_parents_02",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 집안일은 신경 쓰지 마시고 푹 쉬세요.\n곧 찾아뵐게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_husband_parents_03",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 필요한 거 있으시면 언제든 말씀하세요.\n빠른 회복 바랄게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_husband_parents_04",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 어머님, 얼른 나으세요.\n집안일은 저희가 할게요.\n푹 쉬세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_get_well_husband_parents_05",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아무 걱정 마시고\n푹 쉬세요.\n주말에 반찬 해서 갈게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_husband_parents_06",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 어머님, 몸은 좀 괜찮으세요?\n편찮으시다는 이야기 듣고 걱정 많이 했어요. 김장이며 집안일은 저희가 할 테니 신경 쓰지 마시고 푹 쉬세요. 주말에 반찬 해서 갈게요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_husband_parents_07",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 아버님, 입원하셨다는 소식 듣고 많이 걱정했습니다.\n아무것도 신경 쓰지 마시고 치료에만 집중하십시오. 내일 아이들 아빠와 함께 찾아뵙겠습니다. 하루빨리 쾌차하시길 바랍니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_husband_parents_08",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 어머님, 퇴원하셨다니 정말 다행이에요.\n입원해 계신 동안 아이들이 할머니 언제 오냐고 매일 물었어요. 집에 오셔서도 당분간은 무리하지 마시고 쉬셔야 해요. 반찬은 제가 해서 보내 드릴게요.\n결혼하고 지금까지 늘 저희 가족 챙겨 주시느라 고생만 하신 것 같아 마음이 아파요. 이번에는 저희가 어머님 챙겨 드릴 차례예요. 필요한 것 있으면 아무리 사소한 것이라도 꼭 말씀해 주세요. 얼른 회복하세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_husband_parents_09",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 아버님, 몸은 좀 어떠세요?\n편찮으시다는 소식 듣고 걱정 많이 했어요. 어머님 혼자 힘드실까 봐 이번 주말에는 저희가 내려갈게요. 그때까지 무리하지 마시고 약 잘 챙겨 드세요.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_husband_parents_10",
-   "occasion": "get_well",
-   "relation": "husband_parents",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 어머님, 수술 잘 끝났다는 이야기 듣고 이제야 마음이 놓여요.\n수술 들어가시기 전에 오히려 저희를 다독여 주시던 모습이 계속 생각났어요. 결혼하고 지금까지 늘 받기만 한 것 같아 죄송한 마음이 커요.\n이제 회복하시는 동안은 아무것도 하지 마시고 쉬셔야 해요. 집안일이랑 아버님 식사는 저희가 번갈아 가며 챙길게요. 드시고 싶은 것 있으면 꼭 말씀해 주세요. 얼른 나으셔서 다 같이 맛있는 밥 먹어요.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_siblings_01",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 아프다는 얘기 듣고 걱정했어요.\n푹 쉬고 얼른 나아요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_siblings_02",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 무리하지 말고 몸부터 챙겨요.\n필요한 거 있으면 말해요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_siblings_03",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 곧 보러 갈게요.\n그때까지 푹 쉬고 있어요.\n애들은 걱정 말고요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_siblings_04",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬고 얼른 나아요.\n필요한 거 있으면\n바로 말해요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_get_well_siblings_05",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 아무 생각 말고 쉬어.\n애들은 내가 볼게.\n얼른 나아.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_siblings_06",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 몸은 좀 어때요?\n아프다는 이야기 듣고 걱정 많이 했어요. 애들은 내가 이번 주에 데리고 있을 테니까 아무 걱정 말고 푹 쉬어요. 필요한 거 있으면 바로 말해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_siblings_07",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 병원에서 하라는 대로 잘하고 있어?\n회사 일은 좀 내려놓고 이번 기회에 푹 쉬어. 너 그동안 너무 무리했어. 주말에 맛있는 거 사 들고 갈게. 조카들 밥은 내가 챙길게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_siblings_08",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 수술 잘 끝났다는 이야기 듣고 이제야 마음이 놓여요.\n늘 나보다 씩씩하고 강하다고 생각했는데, 병원에 누워 있는 모습 보니까 마음이 많이 아팠어요. 그동안 부모님 챙기고 회사 다니고 아이들 키우느라 정작 자기 몸은 하나도 못 챙긴 거 아닌가 싶어서 미안했어요.\n이제는 아무 생각 하지 말고 회복하는 데만 집중해요. 조카들이랑 부모님은 내가 챙길게요. 얼른 나아서 다 같이 밥 먹어요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_siblings_09",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 언니, 아프다며.\n왜 말 안 했어. 엄마한테 듣고 알았잖아. 애들은 내가 이번 주에 봐 줄 테니까 아무것도 하지 말고 누워 있어. 먹고 싶은 거 있으면 말해. 바로 사 갈게.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_siblings_10",
-   "occasion": "get_well",
-   "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "long",
-   "text": "{name} 형, 수술 잘 끝났다니 진짜 다행이다.\n연락받고 회사에서 일이 하나도 손에 안 잡히더라. 맨날 괜찮다고만 하더니 그동안 몸 엄청 무리했던 거잖아. 이제 진짜 좀 쉬어.\n부모님한테는 내가 잘 말씀드렸으니까 걱정 안 하셔도 돼. 형수님이랑 조카들도 내가 틈틈이 챙길게. 병원 밥 질리면 말해. 형 좋아하는 국밥 사 들고 갈 테니까. 다 나으면 우리 형제끼리 오랜만에 여행이라도 가자.",
-   "order": 2
+   "order": 8
   },
   {
    "id": "ph_get_well_friend_01",
@@ -12607,7 +12319,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 아프다며. 걱정된다.\n푹 쉬고 얼른 털고 일어나.",
+   "text": "{name} 병원 근처 지나다\n생각나서 연락한다.\n얼굴 보자.",
+   "topic": "visit",
    "imageSub": [
     "get_well",
     "tea",
@@ -12622,7 +12335,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 이참에 몸 좀 아껴.\n다 나으면 맛있는 거 먹으러 가자.",
+   "text": "{name} 빨리\n나아라. 진짜\n걱정된다.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -12637,7 +12351,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 약 잘 먹고 쉬어.\n필요한 거 있으면\n바로 연락해.",
+   "text": "{name} 이번엔\n일 생각 말고\n푹 쉬어라.",
+   "topic": "rest",
    "imageSub": [
     "get_well",
     "tea",
@@ -12652,7 +12367,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 아프지 마라.\n걱정된다.\n얼른 털고 일어나.",
+   "text": "{name} 주말에\n병문안 갈게.\n뭐 사 갈까?",
+   "topic": "visit",
    "imageSub": [
     "get_well",
     "tea",
@@ -12667,7 +12383,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 푹 자고\n푹 쉬어.\n일은 내가 볼게.",
+   "text": "{name} 전복죽\n보냈다.\n꼭 다 먹어.",
+   "topic": "food",
    "imageSub": [
     "get_well",
     "tea",
@@ -12682,7 +12399,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 다 나으면\n밥 먹자.\n그때까지 푹 쉬어.",
+   "text": "{name} 퇴원 축하한다.\n나으면\n한잔하자.",
+   "topic": "home",
    "imageSub": [
     "get_well",
     "tea",
@@ -12696,148 +12414,9 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 몸은 좀 괜찮냐?\n아프다는 얘기 듣고 걱정했다. 이참에 일 생각 다 내려놓고 푹 쉬어. 필요한 거 있으면 아무 때나 연락하고. 다 나으면 맛있는 거 먹으러 가자.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_friend_08",
-   "occasion": "get_well",
-   "relation": "friend",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 병원 밥 맛없지?\n먹고 싶은 거 있으면 말해. 퇴근하고 사 들고 갈게. 답답하다고 너무 일찍 나오려고 하지 말고, 의사 선생님이 괜찮다고 할 때까지 푹 쉬어.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_friend_09",
-   "occasion": "get_well",
-   "relation": "friend",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "long",
-   "text": "{name} 수술 잘 끝났다며. 진짜 다행이다.\n연락받고 하루 종일 일이 손에 안 잡혔어. 우리 이제 진짜 몸 챙길 나이라는 게 실감 나더라. 너 그동안 회사 일이며 집안일이며 너무 혼자 다 짊어지고 살았잖아. 이번 기회에 진짜 푹 쉬어.\n애들 일이나 집에 필요한 거 있으면 미안해하지 말고 바로 말해. 언제든 달려갈게. 다 나으면 우리 둘이 건강 검진도 같이 받고, 운동도 같이 하자. 얼른 털고 일어나.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_friend_10",
-   "occasion": "get_well",
-   "relation": "friend",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 야, 아프다며.\n왜 이제야 말해. 괜히 혼자 참지 말고 필요한 거 있으면 바로 연락해. 애들 픽업이든 장보기든 내가 할 수 있는 건 다 할게. 일단 푹 쉬어.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_friend_11",
-   "occasion": "get_well",
-   "relation": "friend",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "long",
-   "text": "{name} 몸은 좀 어떠냐.\n연락받고 나서 계속 네 생각만 났다. 생각해 보면 우리 학교 다닐 때부터 넌 늘 남들 먼저 챙기고 정작 너는 뒷전이었잖아. 이번엔 진짜 너만 생각해.\n병원 밥 맛없으면 말해. 네가 좋아하던 그 집 칼국수 포장해서 갈게. 아무 걱정 말고 의사 선생님 말 잘 듣고. 다 나으면 우리 예전처럼 산에도 가고 술은 말고 차 한잔하자. 얼른 털고 일어나라.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_boss_01",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
    "length": "short",
-   "text": "{name} 편찮으시다고 들었습니다.\n하루빨리 쾌차하십시오.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 4
-  },
-  {
-   "id": "ph_get_well_boss_02",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 업무 걱정은 내려놓으시고\n충분히 쉬십시오.\n쾌유를 빕니다.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_boss_03",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 빠른 회복을 바랍니다.\n건강한 모습으로 뵙겠습니다.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 6
-  },
-  {
-   "id": "ph_get_well_boss_04",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 일 걱정 마시고\n푹 쉬세요.\n건강한 모습으로 뵐게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_boss_05",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 얼른 나으시길 바랄게요.\n업무는 저희가 챙길게요.\n건강하게 뵐게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_boss_06",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬시고 얼른 나으세요.\n팀원들 모두\n걱정하고 있어요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_boss_07",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 쾌유를 기원합니다.\n업무는 염려 마시고\n충분히 쉬십시오.",
+   "text": "{name} 수술\n잘될 거다.\n끝나면 연락해.",
+   "topic": "surgery",
    "imageSub": [
     "get_well",
     "tea",
@@ -12846,44 +12425,53 @@
    "order": 7
   },
   {
-   "id": "ph_get_well_boss_08",
+   "id": "ph_get_well_friend_08",
    "occasion": "get_well",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "medium",
-   "text": "{name} 몸은 좀 괜찮으세요?\n편찮으시다는 이야기 듣고 팀원들 모두 걱정하고 있어요. 업무는 저희가 잘 챙기고 있으니 아무 걱정 마시고 푹 쉬세요. 건강한 모습으로 뵐게요.",
+   "text": "{name} 입원했다는 소식 듣고 깜짝 놀랐다.\n우리 나이에 몸이 보내는 신호는 무시하면 안 된다. 회사 걱정 말고 이번 기회에 푹 쉬어라. 주말에 얼굴 보러 갈게.",
+   "topic": "rest",
    "order": 1
   },
   {
-   "id": "ph_get_well_boss_09",
+   "id": "ph_get_well_friend_09",
    "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
    "length": "medium",
-   "text": "{name} 입원하셨다는 소식을 듣고 많이 걱정했습니다.\n진행 중인 업무는 팀원들과 나누어 차질 없이 챙기고 있으니 염려 놓으시고 치료에만 전념하십시오. 하루빨리 쾌차하시길 바랍니다.",
+   "text": "{name} 아내분 입원하셨다며.\n애들 챙기느라 정신없을 텐데 필요한 거 있으면 말해. 우리 집에서 저녁 몇 번 먹여도 되고, 학원 픽업도 해 줄 수 있다. 혼자 다 하려고 하지 마라.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_friend_10",
+   "occasion": "get_well",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 친구야, 치료가 길어진다는 이야기 들었다.\n위로한다고 말을 길게 하면 오히려 피곤할까 봐 짧게 쓴다. 우리 다 너 기다린다. 힘들 때 아무 때나 전화해라. 그냥 수다 떨자.",
+   "topic": "longterm",
    "order": 3
   },
   {
-   "id": "ph_get_well_boss_10",
+   "id": "ph_get_well_friend_11",
    "occasion": "get_well",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 수술을 잘 마치셨다는 소식을 듣고 팀원 모두 안도했습니다.\n늘 팀을 먼저 챙기시느라 정작 본인 건강은 뒤로 미루셨던 것 같아 마음이 무거웠습니다. 그동안 저희가 너무 많이 의지했던 건 아닌가 하는 생각도 들었습니다.\n회복하시는 동안 업무는 저희가 책임지고 챙기겠습니다. 급한 일은 정리해서 꼭 필요한 것만 말씀드리겠습니다. 아무 걱정 마시고 충분히 쉬신 뒤 건강한 모습으로 뵙기를 바랍니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_boss_11",
-   "occasion": "get_well",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 팀장님, 퇴원하셨다니 정말 다행이에요.\n복귀 날짜는 서두르지 마시고 충분히 회복하신 뒤에 나오셔도 됩니다. 급한 보고는 메일로만 간단히 정리해서 드릴게요. 푹 쉬세요.",
-   "order": 2
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 부모님 간병\n교대 필요하면\n말해. 내가 간다.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 8
   },
   {
    "id": "ph_get_well_coworker_01",
@@ -12892,7 +12480,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 몸은 좀 괜찮아요?\n일은 걱정 말고 푹 쉬어요.",
+   "text": "{name} 팀 사람들이\n다 같이\n기다리고 있어요.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -12907,7 +12496,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 얼른 나아서 봐요.\n필요한 거 있으면\n말해요.",
+   "text": "{name} 빨리 나아서\n점심 같이\n먹어요.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -12922,7 +12512,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 다들 걱정해요.\n무리 말고 쉬어요.",
+   "text": "{name} 일은\n제가 볼게요.\n푹 쉬어요.",
+   "topic": "rest",
    "imageSub": [
     "get_well",
     "tea",
@@ -12937,7 +12528,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 일 걱정 말고\n쉬어요.\n제가 챙길게요.",
+   "text": "{name} 퇴원\n축하해요.\n천천히 와요.",
+   "topic": "home",
    "imageSub": [
     "get_well",
     "tea",
@@ -12949,10 +12541,11 @@
    "id": "ph_get_well_coworker_05",
    "occasion": "get_well",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 얼른 나아라.\n기다릴게.\n일은 내가 볼게.",
+   "text": "{name} 죽\n배달시켰어요.\n꼭 먹어요.",
+   "topic": "food",
    "imageSub": [
     "get_well",
     "tea",
@@ -12966,9 +12559,15 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "medium",
-   "text": "{name} 몸은 좀 괜찮아요?\n갑자기 못 나온다고 해서 다들 걱정하고 있어요. 하던 일은 제가 이어서 챙길 테니까 아무 걱정 말고 푹 쉬어요. 필요한 거 있으면 연락해요.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 퇴근하고\n병원 들를게요.\n필요한 거 말해요.",
+   "topic": "visit",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
   },
   {
    "id": "ph_get_well_coworker_07",
@@ -12977,18 +12576,20 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 얼른 나아서 봐요.\n자리가 비어 있으니까 사무실이 허전해요. 무리해서 일찍 나오려고 하지 말고 다 나을 때까지 충분히 쉬어요. 다 나으면 점심 같이 먹어요.",
-   "order": 2
+   "text": "{name} 입원했다는 이야기 듣고 다들 걱정했어요.\n진행하던 보고서는 제가 마무리해서 올릴게요. 메일 확인하지 말고 푹 쉬어요. 다 나아서 돌아오면 그때 맛있는 거 사 줘요.",
+   "topic": "rest",
+   "order": 1
   },
   {
    "id": "ph_get_well_coworker_08",
    "occasion": "get_well",
    "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "medium",
-   "text": "{name} 괜찮아?\n아프다는 얘기 듣고 깜짝 놀랐어. 일은 내가 볼 테니까 메신저도 꺼 두고 푹 쉬어. 다 나으면 커피 한잔하자. 그동안 너무 무리했잖아. 이번엔 진짜 아무 생각 말고 쉬어.",
-   "order": 3
+   "text": "{name} 수술 잘될 거예요.\n팀 사람들 모두 응원하고 있어요. 회복하는 동안 업무 걱정은 하나도 하지 마요. 돌아오면 다 같이 회식해요. 메뉴는 먹고 싶은 걸로 정해요.",
+   "topic": "surgery",
+   "order": 2
   },
   {
    "id": "ph_get_well_coworker_09",
@@ -12996,9 +12597,10 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 입원했다는 이야기 듣고 많이 놀랐어요.\n요즘 마감 때문에 계속 야근하더니 몸이 많이 상했나 봐요. 옆에서 보면서도 좀 쉬라고 말 한마디 못 한 게 마음에 걸려요.\n하던 일은 제가 팀장님이랑 이야기해서 나눠 맡기로 했으니 아무 걱정 말아요. 이번 기회에 일 생각은 완전히 내려놓고 회복에만 집중해요. 다 나으면 우리 야근 좀 줄이고, 점심이라도 제대로 챙겨 먹어요. 얼른 나아요. 팀장님께도 잘 말씀드려 놨어.",
-   "order": 1
+   "length": "medium",
+   "text": "{name} 아이가 입원했다니 걱정 많죠.\n이번 주 마감은 제가 맡을게요. 아이 곁에 있어 주는 게 지금 제일 중요한 일이에요. 빨리 낫길 바라요. 필요한 거 있으면 언제든 연락해요.",
+   "topic": "help",
+   "order": 3
   },
   {
    "id": "ph_get_well_coworker_10",
@@ -13006,9 +12608,670 @@
    "relation": "coworker",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 수술 잘 끝났다는 이야기 듣고 팀 모두 한시름 놓았어요.\n갑자기 입원했다는 이야기 듣고 다들 얼마나 놀랐는지 몰라요. 옆자리가 비어 있으니까 하루 종일 허전하더라고요.\n하던 일은 팀원들이 나눠서 잘 챙기고 있으니 아무 걱정 말아요. 메신저도 꺼 두고 회복에만 집중해요. 다 나으면 다 같이 점심 먹으면서 그동안 밀린 이야기 해요. 기다릴게요. 얼른 나아요. 정말 다행이에요.",
+   "length": "short",
+   "text": "{name} 치료 받는 동안\n자리 지키고\n기다릴게요.",
+   "topic": "longterm",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_get_well_siblings_01",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마 간병은\n이번 주말 내가\n교대할게요. 좀 자요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_siblings_02",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 얼른 나아서\n다 같이 밥 먹어요.\n기다릴게요.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
    "order": 2
+  },
+  {
+   "id": "ph_get_well_siblings_03",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 조카들은\n우리 집에서 볼게요.\n걱정 말고 쉬어요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_siblings_04",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 수술 잘될 거야.\n끝나면 바로\n병실로 갈게.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_get_well_siblings_05",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 입원해 있는 동안\n반찬은 내가\n챙겨서 보낼게요.",
+   "topic": "food",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_siblings_06",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 형, 쓰러졌다는 이야기 듣고 얼마나 놀랐는지 몰라.\n그동안 회사 일이며 집안일이며 다 혼자 짊어지더니 몸이 먼저 신호를 보낸 거야. 이번엔 진짜 푹 쉬어. 부모님은 내가 챙길게.",
+   "topic": "rest",
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_siblings_07",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 언니, 입원했다는 소식 늦게 들어서 미안해요.\n내일 오후에 들를게요. 필요한 거 있으면 문자로 보내요. 읽을 책 몇 권이랑 언니 좋아하는 과일 챙겨 갈게요.",
+   "topic": "visit",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_siblings_08",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 오빠, 치료 기간이 길어서 많이 지치죠.\n어릴 때 오빠는 늘 나를 지켜 주던 사람이었잖아요. 이번엔 우리가 오빠 지킬게요. 혼자라고 생각하지 마요. 매일 연락할게요.",
+   "topic": "longterm",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_siblings_09",
+   "occasion": "get_well",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 퇴원 축하해요.\n이제 집밥 먹고\n기운 차려요.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_get_well_spouse_01",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님 병원 일정\n내가 다 맞춰 놨어요.\n걱정 말아요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_get_well_spouse_02",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 애들은 내가 볼게.\n당신은 낫는 것만\n생각해.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_spouse_03",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 수술실 앞에서\n계속 기다릴게.\n무서워하지 마.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_spouse_04",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 회사엔 내가\n연락해 뒀어.\n오늘은 그냥 자.",
+   "topic": "rest",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_spouse_05",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 당신 좋아하는\n죽 사 왔어.\n몇 숟가락이라도 먹어.",
+   "topic": "food",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_spouse_06",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 수술 무사히 끝났대.\n마취 깨고 나서 제일 먼저 애들 밥 먹었냐고 물어봤다며. 이번엔 당신 몸만 생각해. 집은 내가 다 챙길게. 고생했어. 사랑해.",
+   "topic": "surgery",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_spouse_07",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 치료 받느라 많이 힘들지.\n당신이 아프니까 우리 집이 얼마나 당신 덕분에 돌아가고 있었는지 알겠어. 이제는 내가 당신 대신 할게. 당신은 이겨 내는 것만 해. 우리 같이 버티자.",
+   "topic": "longterm",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_spouse_08",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 퇴원 축하해요.\n오늘부터 집안일은\n다 내가 할게요.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_get_well_spouse_09",
+   "occasion": "get_well",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘 병원 면회 시간에\n애들 데리고 갈게.\n조금만 기다려.",
+   "topic": "visit",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_get_well_wife_parents_01",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님, 하루빨리\n쾌차하셔서\n손주들 다시 안아 주세요.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_wife_parents_02",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 장인어른 수술\n잘되실 겁니다.\n그날 병원에 가겠습니다.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_wife_parents_03",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 병원 오가실 때\n운전은 제가 할게요.\n언제든 부르세요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_wife_parents_04",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장모님, 입맛 없으실 텐데 아내가 장모님 좋아하시는 호박죽을 끓였어요.\n조금씩이라도 드시고 기운 차리세요. 주말에 아이들 데리고 찾아뵐게요. 필요한 거 있으시면 언제든 말씀하세요.",
+   "topic": "food",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_wife_parents_05",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장인어른, 치료 과정이 길고 힘드시리라 생각합니다.\n저희가 곁에서 할 수 있는 일은 무엇이든 하겠습니다. 마음 편히 치료에만 전념하십시오. 늘 응원하겠습니다.",
+   "topic": "longterm",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_wife_parents_06",
+   "occasion": "get_well",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님, 퇴원\n진심으로 축하드려요.\n집에서 푹 쉬세요.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_husband_parents_01",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 어머님, 빨리 나으셔서\n같이 장 보러\n가요.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_husband_parents_02",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아버님 수술 날\n아침 일찍\n병원에 갈게요.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_husband_parents_03",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 집안일은\n제가 다 할게요.\n어머님은 쉬기만 하세요.",
+   "topic": "rest",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_husband_parents_04",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 퇴원하시면 드시라고 사골국 끓여 놨어요.\n어머님이 해 주시던 맛은 아니지만 정성껏 끓였어요. 조금씩 데워 드시고 기운 내세요. 다 드시면 또 끓여 갈게요.",
+   "topic": "food",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_husband_parents_05",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 이번 주 병원은 제가 모시고 갈게요.\n아범은 회사 일정 때문에 못 가서 많이 미안해해요. 검사 끝나면 어머님 좋아하시는 팥죽 먹고 들어가요.",
+   "topic": "visit",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_husband_parents_06",
+   "occasion": "get_well",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 아버님, 퇴원을\n진심으로 축하드립니다.\n늘 강건하십시오.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_children_01",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 푹 자고 나면\n금방 나을 거야.\n엄마가 옆에 있을게.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_children_02",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 죽 다 먹으면\n아빠가 아이스크림\n하나 사 줄게.",
+   "topic": "food",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_children_03",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘은 학교 쉬어도 돼.\n엄마가 옆에 있을게.\n푹 자.",
+   "topic": "rest",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_children_04",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 수술 끝나면\n네가 좋아하는\n레고 사러 가자.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_children_05",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 퇴원 축하해!\n우리 집 강아지가\n제일 기다렸어.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_get_well_children_06",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 기숙사에서 혼자 아프면 서럽지.\n엄마가 감기약이랑 죽이랑 택배로 보냈어. 내일 도착할 거야. 그때까지 물 많이 마시고, 열 안 내리면 꼭 병원 가. 바로 연락해.",
+   "topic": "recover",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_children_07",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 우리 딸, 병원 생활 많이 답답하지.\n친구들 학교 다니는 사진 보면 속상할 텐데 넌 지금 누구보다 용감하게 싸우고 있어. 엄마 아빠는 네가 세상에서 제일 자랑스러워. 매일 같이 있을게.",
+   "topic": "longterm",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_children_08",
+   "occasion": "get_well",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 아빠가 퇴근하고\n바로 병원 갈게.\n먹고 싶은 거 말해.",
+   "topic": "visit",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_get_well_boss_01",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 하루빨리 쾌차하셔서\n건강한 모습으로\n뵙기를 바랍니다.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_boss_02",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 업무는 저희가\n챙기겠습니다.\n편히 쉬십시오.",
+   "topic": "rest",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_boss_03",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 수술 잘 마치시고\n건강하게\n다시 뵙겠습니다.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_boss_04",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 퇴원을 축하드립니다.\n복귀는 천천히\n하셔도 됩니다.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_get_well_boss_05",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 팀장님, 입원하셨다는 소식 듣고 팀원들 모두 걱정하고 있어요.\n진행 중인 건은 저희가 나눠서 챙기고 있으니 업무 연락은 받지 마시고 치료에만 집중하세요. 빨리 나으세요.",
+   "topic": "rest",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_boss_06",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부장님, 갑작스러운 입원 소식에 놀랐습니다.\n그동안 쉬지 않고 달려오신 몸이 잠시 쉬어 가라고 하는 것 같습니다. 이번만큼은 회사 일은 내려놓으시고 충분히 회복하십시오. 쾌차를 기원합니다.",
+   "topic": "recover",
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_boss_07",
+   "occasion": "get_well",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 가족분 간병으로\n힘드실 텐데\n필요하시면 말씀 주세요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
   },
   {
    "id": "ph_get_well_client_01",
@@ -13017,7 +13280,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 편찮으시다는 소식 들었습니다.\n빠른 회복을 바랍니다.",
+   "text": "{name} 하루빨리 쾌차하시길\n저희 직원 모두\n진심으로 바랍니다.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -13032,7 +13296,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 무리하지 마시고 충분히 쉬십시오.\n쾌차하시길 바랍니다.",
+   "text": "{name} 업무는 담당자와\n잘 조율하겠습니다.\n편히 쉬십시오.",
+   "topic": "rest",
    "imageSub": [
     "get_well",
     "tea",
@@ -13047,7 +13312,8 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
-   "text": "{name} 하루빨리 쾌차하십시오.\n일정은 염려 마시고\n충분히 쉬시기 바랍니다.",
+   "text": "{name} 퇴원 소식을 듣고\n안심했습니다.\n건강을 기원합니다.",
+   "topic": "home",
    "imageSub": [
     "get_well",
     "tea",
@@ -13059,16 +13325,12 @@
    "id": "ph_get_well_client_04",
    "occasion": "get_well",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬시고 얼른 나으세요.\n일정은 천천히 맞춰도\n괜찮습니다.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 4
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 대표님, 입원하셨다는 소식을 듣고 걱정이 컸습니다.\n진행 중인 건은 실무진과 차질 없이 챙기겠으니 염려 마시고 회복에만 전념하십시오. 하루빨리 건강한 모습으로 뵙기를 바랍니다.",
+   "topic": "recover",
+   "order": 1
   },
   {
    "id": "ph_get_well_client_05",
@@ -13077,92 +13339,19 @@
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 편찮으시다는 소식을 듣고 걱정했습니다.\n진행 중인 일정은 저희가 조정해 두겠으니 염려 놓으시고 충분히 쉬십시오. 하루빨리 쾌차하시길 바랍니다. 회의는 다음 달로 미뤄도 전혀 문제없습니다.",
-   "order": 1
+   "text": "{name} 작은 정성으로 과일을 보내 드렸습니다.\n입맛 없으실 때 조금씩 드시고 기운 차리시길 바랍니다. 쾌차를 진심으로 기원합니다. 건강한 모습으로 다시 뵙겠습니다.",
+   "topic": "food",
+   "order": 2
   },
   {
    "id": "ph_get_well_client_06",
    "occasion": "get_well",
    "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 몸은 좀 괜찮으세요?\n편찮으시다는 이야기 듣고 많이 걱정했어요. 일정은 천천히 맞춰도 괜찮으니 아무 걱정 마시고 푹 쉬세요. 건강한 모습으로 다시 뵐게요.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_client_07",
-   "occasion": "get_well",
-   "relation": "client",
    "tone": "formal",
    "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 입원하셨다는 소식을 듣고 많이 놀랐습니다.\n그동안 저희 일까지 챙기시느라 무리하신 것은 아닌지 마음이 쓰입니다. 진행 중인 건은 담당자분과 잘 협의해 차질 없이 진행하겠으니 업무는 염려하지 않으셔도 됩니다.\n무엇보다 건강이 가장 중요합니다. 충분히 치료받으시고 편히 쉬신 뒤 건강한 모습으로 다시 뵙기를 바랍니다. 하루빨리 쾌차하시길 진심으로 기원합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_client_08",
-   "occasion": "get_well",
-   "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 수술 잘 마치셨다는 소식 듣고 정말 다행이라고 생각했어요.\n늘 꼼꼼하게 챙겨 주셔서 저희가 많이 의지했는데, 그만큼 무리하셨던 건 아닌가 싶어 마음이 쓰였어요. 진행 중인 일은 담당자분과 잘 맞춰 가고 있으니 전혀 염려하지 않으셔도 돼요.\n지금은 무엇보다 회복이 먼저예요. 충분히 쉬시고 몸이 완전히 괜찮아지신 뒤에 천천히 연락 주세요. 건강한 모습으로 다시 뵙기를 기다리겠습니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_acquaintance_01",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
    "length": "short",
-   "text": "{name} 몸이 안 좋으시다고\n들었어요. 얼른 나으시고\n필요한 건 말씀하세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_acquaintance_02",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬시고\n빨리 회복하시길 바랄게요.\n모임에서 기다릴게요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_acquaintance_03",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 다들 걱정하고 있어요.\n건강한 모습으로 다시 만나요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_acquaintance_04",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 얼른 나으세요.\n아무 걱정 마시고\n푹 쉬셨으면 좋겠어요.",
+   "text": "{name} 수술이 잘 끝나시길\n진심으로\n기원하겠습니다.",
+   "topic": "surgery",
    "imageSub": [
     "get_well",
     "tea",
@@ -13171,93 +13360,14 @@
    "order": 4
   },
   {
-   "id": "ph_get_well_acquaintance_05",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 푹 쉬시고\n건강하게 봬요.\n필요한 것 있으면 연락 주세요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 5
-  },
-  {
-   "id": "ph_get_well_acquaintance_06",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 몸은 좀 괜찮으세요?\n편찮으시다는 이야기 듣고 모임 사람들 모두 걱정하고 있어요. 아무 생각 마시고 푹 쉬세요. 필요한 것 있으면 언제든 연락 주세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_acquaintance_07",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 얼른 나으셔서 모임에서 봬요.\n빈자리가 크게 느껴져요. 혹시 아이들 등하원이나 반찬 같은 거 필요하시면 부담 갖지 말고 말씀해 주세요. 저희가 돌아가며 도울게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_acquaintance_08",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 입원하셨다는 이야기 듣고 많이 놀랐어요.\n늘 모임에서 다른 사람들 먼저 챙기시느라 정작 본인 몸은 돌보지 못하신 것 같아 마음이 아파요. 이번에는 아무 걱정 마시고 회복하는 데만 집중하셨으면 좋겠어요.\n아이들 등하원이나 식사 같은 건 모임 사람들이 돌아가며 도울 테니 미안해하지 마시고 편하게 말씀해 주세요. 얼른 나으셔서 다 같이 밥 먹어요. 건강한 모습으로 다시 만나요.",
-   "order": 1
-  },
-  {
-   "id": "ph_get_well_acquaintance_09",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 퇴원하셨다니 정말 다행이에요.\n모임 사람들이 다들 기다리고 있어요. 그래도 서두르지 마시고 몸이 다 나을 때까지 편히 쉬세요. 반찬 조금 챙겨서 문 앞에 두고 갈게요.",
-   "order": 3
-  },
-  {
-   "id": "ph_get_well_acquaintance_10",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 몸은 좀 어떠세요?\n아프신 줄도 모르고 지난번 모임에서 무리하게 부탁만 드린 것 같아 마음이 많이 쓰였어요. 늘 웃는 얼굴로 다 받아 주셔서 괜찮으신 줄만 알았어요.\n이제 모임 일은 저희가 나눠서 할 테니 아무 걱정 마시고 회복하는 데만 마음 쓰셨으면 좋겠어요. 필요한 것 있으면 언제든 편하게 말씀해 주세요. 다 나으시면 그때 맛있는 밥 한번 대접할게요. 꼭 다시 만나요.",
-   "order": 2
-  },
-  {
-   "id": "ph_get_well_acquaintance_11",
-   "occasion": "get_well",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 얼른 나으셔서\n모임에서 봬요.\n다들 기다리고 있어요.",
-   "imageSub": [
-    "get_well",
-    "tea",
-    "quiet"
-   ],
-   "order": 6
-  },
-  {
    "id": "ph_get_well_kids_teacher_01",
    "occasion": "get_well",
    "relation": "kids_teacher",
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 얼른 나으세요.\n아이들이 많이\n기다리고 있어요.",
+   "text": "{name} 편찮으시다는 소식 들었어요.\n하루빨리\n쾌차하세요.",
+   "topic": "recover",
    "imageSub": [
     "get_well",
     "tea",
@@ -13272,28 +13382,197 @@
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 선생님, 편찮으시다는 이야기 들었어요.\n아이가 선생님 언제 오시냐고 매일 물어봐요. 아무 걱정 마시고 푹 쉬시고, 건강한 모습으로 다시 뵐게요. 아이가 그린 그림도 곧 전해 드릴게요.",
+   "text": "{name} 아이가 매일 언제 오시냐고 물어봐요.\n아무 걱정 마시고 충분히 쉬셨다가 건강한 모습으로 돌아오세요. 아이와 함께 응원합니다. 반 아이들 모두 기다리고 있어요.",
+   "topic": "rest",
    "order": 1
   },
   {
    "id": "ph_get_well_kids_teacher_03",
    "occasion": "get_well",
    "relation": "kids_teacher",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 선생님, 편찮으시다는 소식을 듣고 걱정했습니다.\n아이들도 선생님을 많이 기다리고 있습니다. 충분히 쉬시고 하루빨리 쾌차하시길 바랍니다. 저희 아이도 선생님께 편지를 쓰고 있습니다.",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이가 쾌유를 비는\n편지를 썼어요.\n얼른 나으세요.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_acquaintance_01",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 하루빨리 나으셔서\n모임에서\n다시 웃으며 봬요.",
+   "topic": "recover",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_acquaintance_02",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 반찬 몇 가지\n문 앞에 두고 왔어요.\n연락 안 하셔도 돼요.",
+   "topic": "food",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_get_well_acquaintance_03",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이들 등하원\n필요하면\n언제든 말씀하세요.",
+   "topic": "help",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
    "order": 3
   },
   {
-   "id": "ph_get_well_kids_teacher_04",
+   "id": "ph_get_well_acquaintance_04",
    "occasion": "get_well",
-   "relation": "kids_teacher",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 퇴원 축하드려요.\n집에서 천천히\n회복하세요.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_acquaintance_05",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 면회 되면\n잠깐 들를게요.\n필요한 거 있으세요?",
+   "topic": "visit",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_get_well_acquaintance_06",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모임 일은\n저희가 챙길게요.\n쉬는 데만 집중하세요.",
+   "topic": "rest",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_get_well_acquaintance_07",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 수술 잘 받으시라고\n모임 식구들 모두\n기도하고 있어요.",
+   "topic": "surgery",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_get_well_acquaintance_08",
+   "occasion": "get_well",
+   "relation": "acquaintance",
    "tone": "polite",
    "mood": "warm",
    "length": "medium",
-   "text": "{name} 선생님, 몸은 좀 괜찮으세요?\n아이가 선생님이 아프시다고 걱정을 많이 해서 같이 편지를 썼어요. 반 아이들 생각에 마음이 쓰이시겠지만 지금은 선생님 건강이 먼저예요. 푹 쉬세요.",
+   "text": "{name} 남편분 입원하셔서 많이 힘드시죠.\n아이들 학교 끝나면 저희 집에서 간식 먹고 숙제하게 할게요. 미안해하지 마세요. 서로 돕고 사는 거예요. 빨리 쾌차하시길 바라요.",
+   "topic": "help",
+   "order": 1
+  },
+  {
+   "id": "ph_get_well_acquaintance_09",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 치료가 길어진다고 들었어요.\n괜히 연락하면 부담되실까 봐 조심스러웠는데, 그래도 늘 생각하고 있다는 것만 전하고 싶었어요. 답장은 안 하셔도 돼요.",
+   "topic": "longterm",
    "order": 2
+  },
+  {
+   "id": "ph_get_well_acquaintance_10",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 단톡방 여러분, 회장님이 지난주 수술을 잘 마치고 회복 중이시래요.\n당분간 면회는 어렵다고 하니 응원 메시지만 남겨 주세요. 퇴원하시면 다 같이 축하 모임 해요.",
+   "topic": "recover",
+   "order": 3
+  },
+  {
+   "id": "ph_get_well_acquaintance_11",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 입맛 없으실 때 드시라고 동네 죽집에서 몇 가지 시켜 보냈어요.\n부담 갖지 마시고 편하게 드세요. 빨리 나으셔서 등산 모임에서 같이 걸어요. 모두 기다리고 있어요.",
+   "topic": "food",
+   "order": 4
+  },
+  {
+   "id": "ph_get_well_acquaintance_12",
+   "occasion": "get_well",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 퇴원하셨다는 소식에\n모임 단톡방이\n박수로 가득했어요.",
+   "topic": "home",
+   "imageSub": [
+    "get_well",
+    "tea",
+    "quiet"
+   ],
+   "order": 8
   },
   {
    "id": "ph_housewarming_friend_01",
