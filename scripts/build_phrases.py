@@ -113,6 +113,8 @@ def main(check_only=False):
                     errors.append(f"{where}: {{name}}은 맨 앞 + 공백 한 칸으로만")
                 if text.count("{name}") > 1: errors.append(f"{where}: {{name}} 두 번")
                 body = text.replace("{name} ", "", 1)
+                if rid == "kids_teacher" and body.startswith("선생님"):
+                    warnings.append(f"{where}: 아이 선생님 문구는 '선생님'으로 시작하지 않기({{name}}에 이미 들어감)")
                 if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
                 length = length_of(body)
                 if length is None: errors.append(f"{where}: {len(body)}자, 장문 상한 400자 초과")
