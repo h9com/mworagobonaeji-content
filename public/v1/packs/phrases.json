@@ -946,7 +946,7 @@
    "id": "housewarming",
    "name": "이사·집들이",
    "group": "care",
-   "category": "work",
+   "category": "event",
    "calendarKey": null,
    "textOnly": false,
    "topics": [
