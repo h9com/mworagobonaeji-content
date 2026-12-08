@@ -6,8 +6,8 @@ shots:
   theme: warm
   style: hanji
   textArea: bottom
-  textColor: '#1C1C1E'
-  shadow: false
+  textColor: '#FFFFFF'
+  shadow: true
   sub:
   - seollal
   - tteokguk
@@ -1571,8 +1571,8 @@ shots:
   theme: warm
   style: hanji
   textArea: bottom
-  textColor: '#1C1C1E'
-  shadow: false
+  textColor: '#FFFFFF'
+  shadow: true
   sub:
   - any
   - letter
