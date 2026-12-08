@@ -210,7 +210,45 @@
    "group": "family_event",
    "category": "event",
    "calendarKey": null,
-   "textOnly": false
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "love",
+     "name": "사랑한다는 말"
+    },
+    {
+     "id": "thanks",
+     "name": "고마운 마음"
+    },
+    {
+     "id": "memory",
+     "name": "처음 그날·추억"
+    },
+    {
+     "id": "together",
+     "name": "함께 늙어 가기"
+    },
+    {
+     "id": "sorry",
+     "name": "미안함·다짐"
+    },
+    {
+     "id": "plan",
+     "name": "데이트·선물·여행"
+    },
+    {
+     "id": "family",
+     "name": "아이들·우리 가족"
+    },
+    {
+     "id": "celebrate",
+     "name": "축하 인사"
+    },
+    {
+     "id": "milestone",
+     "name": "10주년·은혼·금혼"
+    }
+   ]
   },
   {
    "id": "hwangap",
@@ -475,6 +513,16 @@
   },
   {
    "occasion": "dongji",
+   "relation": "client",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "anniversary",
+   "relation": "boss",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "anniversary",
    "relation": "client",
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
   },
@@ -1085,6 +1133,1338 @@
   }
  ],
  "phrases": [
+  {
+   "id": "ph_anniversary_spouse_01",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 몇 년이 지나도\n당신 웃는 얼굴이\n제일 좋아.",
+   "topic": "love",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_spouse_02",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 결혼기념일 축하해.\n다시 태어나도\n당신이랑 할 거야.",
+   "topic": "love",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_spouse_03",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 나랑 살아 줘서\n고마워. 올해도\n잘 부탁해, 여보.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_spouse_04",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 아이들 키우느라\n당신 고생한 거\n다 알아. 고마워.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_spouse_05",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 식장에서 떨던\n당신 손 아직\n기억나. 축하해.",
+   "topic": "memory",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_spouse_06",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 처음 만난 카페\n아직 있더라.\n이번 주말에 가 보자.",
+   "topic": "memory",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_anniversary_spouse_07",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 흰머리 나도\n지금처럼 같이\n산책하자, 우리.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_anniversary_spouse_08",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 싸워도 결국\n같은 편인 우리,\n기념일 축하해.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 8
+  },
+  {
+   "id": "ph_anniversary_spouse_09",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 요즘 바쁘다고\n무심했지. 오늘은\n당신 얘기만 들을게.",
+   "topic": "sorry",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 9
+  },
+  {
+   "id": "ph_anniversary_spouse_10",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘 저녁은\n내가 예약했어.\n일찍 퇴근해.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 10
+  },
+  {
+   "id": "ph_anniversary_spouse_11",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 아이들은 어머니께\n맡겼어. 오늘은\n우리 둘만 데이트.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 11
+  },
+  {
+   "id": "ph_anniversary_spouse_12",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 당신 닮은 아이들\n보면서 매일\n결혼 잘했다 싶어.",
+   "topic": "family",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 12
+  },
+  {
+   "id": "ph_anniversary_spouse_13",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 벌써 10년이야.\n앞으로 10년도\n내 옆에 있어 줘.",
+   "topic": "milestone",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 13
+  },
+  {
+   "id": "ph_anniversary_spouse_14",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 결혼기념일 축하해요.\n당신이 내 편이라\n늘 든든해요.",
+   "topic": "love",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 15
+  },
+  {
+   "id": "ph_anniversary_spouse_15",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 매일 아침\n커피 내려 줘서 고마워요.\n그게 내 행복이에요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 16
+  },
+  {
+   "id": "ph_anniversary_spouse_16",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 여보, 결혼기념일 축하해.\n연애할 때처럼 꽃 들고 기다리는 건 이제 쑥스럽지만, 마음은 그때보다 훨씬 커졌어. 매일 같은 식탁에 앉아 있는 게 이렇게 고마운 일인 줄 그땐 몰랐어.",
+   "topic": "love",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_spouse_17",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼기념일인데 출장이라 같이 못 있어서 미안해.\n돌아가면 당신 가고 싶다던 그 바닷가 식당 꼭 가자. 이번엔 내가 운전하고 당신은 바다만 봐. 사랑해.",
+   "topic": "sorry",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_spouse_18",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘 결혼기념일이라 아침부터 지난 사진을 넘겨 봤어.\n신혼집 단칸방에서 라면 끓여 먹던 날, 첫째 낳고 밤새 번갈아 안아 주던 날. 힘든 날마다 당신이 먼저 웃어 줘서 여기까지 왔어. 고마워.",
+   "topic": "thanks",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_spouse_19",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 올해 기념일 선물은 고민하다가 당신이 미뤄 둔 건강 검진 예약으로 했어.\n로맨틱하지 않다고 웃겠지만, 나한텐 당신이 오래 건강한 게 제일 큰 선물이야. 검진 끝나면 맛있는 거 먹으러 가자.",
+   "topic": "plan",
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_spouse_20",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해.\n오늘 아침에 아이들이 엄마 아빠 결혼한 날이라고 그림 카드를 만들어 줬어. 우리 둘이 손잡고 웃고 있는 그림이더라. 아이들 눈에 우리가 그렇게 보인다는 게 제일 큰 상 같아.",
+   "topic": "family",
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_spouse_21",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼할 때 어른들이 '살아 보면 안다'고 하셨잖아.\n이제 조금 알 것 같아. 좋은 날보다 그냥 그런 날이 더 많고, 그 그냥 그런 날을 같이 보내 주는 사람이 제일 소중하다는 거. 그게 당신이라 다행이야.",
+   "topic": "together",
+   "order": 6
+  },
+  {
+   "id": "ph_anniversary_spouse_22",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 여보, 요즘 내가 회사 일로 날이 서 있어서 당신한테 말을 곱게 못 한 것 같아요.\n결혼기념일에 이런 말부터 해서 미안하지만, 먼저 사과하고 싶었어요. 당신은 늘 내 편이었는데. 오늘 저녁엔 내가 설거지할게요.",
+   "topic": "sorry",
+   "order": 9
+  },
+  {
+   "id": "ph_anniversary_spouse_23",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼 20주년 축하해.\n스무 해 동안 이사를 다섯 번 했고, 아이 둘을 키웠고, 부모님 두 분을 보내 드렸지. 그 모든 순간에 당신이 옆에 있었어. 앞으로 남은 날들은 우리 둘만 생각하면서 천천히 살자.",
+   "topic": "milestone",
+   "order": 7
+  },
+  {
+   "id": "ph_anniversary_spouse_24",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 사랑하는 당신에게.\n결혼식 날, 주례 선생님 말씀은 하나도 기억이 안 나는데 당신이 입장할 때 나를 보고 웃던 얼굴만은 아직도 선명해. 그 웃음 하나 믿고 여기까지 왔어.\n살면서 당신 속상하게 한 날도 많았지. 돈 걱정에, 아이들 아플 때, 양가 부모님 일로 서로 날 세우던 밤도 있었고. 그래도 다음 날 아침이면 당신은 늘 먼저 밥을 차려 줬어. 그게 사랑이라는 걸 이제야 알아.\n앞으로는 내가 먼저 밥 차릴게. 결혼기념일 축하해. 사랑해.",
+   "topic": "love",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_spouse_25",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 여보, 결혼기념일 축하해.\n올해는 유난히 힘든 해였지. 내가 회사를 옮기면서 몇 달 동안 수입이 불안정했을 때, 당신은 한 번도 내 앞에서 걱정하는 내색을 하지 않았어. 오히려 '당신이 하고 싶은 일 하는 게 더 중요하다'고 해 줬지. 그 말이 얼마나 큰 힘이 됐는지 몰라.\n이제 조금씩 자리를 잡아 가고 있어. 다 당신 덕분이야. 앞으로는 내가 당신의 그런 사람이 되어 줄게.\n고맙고, 사랑해.",
+   "topic": "thanks",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_spouse_26",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 우리 결혼한 지 벌써 열다섯 해야.\n처음엔 서로 너무 달라서 매일 싸웠잖아. 치약 짜는 방법부터 명절 순서까지. 그런데 이제는 당신이 무슨 말 할지 표정만 봐도 알 것 같아.\n아이들이 크고 나면 둘이 남겠지. 그때를 생각하면 조금 쓸쓸할 줄 알았는데, 요즘은 오히려 기다려져. 둘이 느긋하게 여행 다니고, 동네 산책하고, 저녁엔 같이 드라마 보면서 늙어 가는 거. 그 그림 안에 당신이 있어서 다행이야.\n결혼기념일 축하해. 앞으로도 잘 부탁해.",
+   "topic": "together",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_spouse_27",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n올해는 선물 대신 하루를 준비했어요. 아침엔 당신 좋아하는 브런치 집, 오후엔 우리가 처음 데이트했던 공원, 저녁엔 결혼식 날 갔던 그 식당이에요.\n아이들은 어머님이 봐주시기로 했으니 오늘은 휴대폰도 잠깐 내려놓고 나만 봐 줘요. 사랑해요.",
+   "topic": "plan",
+   "order": 10
+  },
+  {
+   "id": "ph_anniversary_spouse_28",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼기념일이라 웨딩 앨범을 꺼냈는데 우리 둘 다 너무 어리더라.\n그때 당신이 나한테 '평생 재밌게 살자'고 했던 거 기억나? 재밌기만 했던 건 아니지만, 그래도 당신이랑이라 웃으면서 버틴 날이 훨씬 많았어. 축하해.",
+   "topic": "memory",
+   "order": 8
+  },
+  {
+   "id": "ph_anniversary_spouse_29",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n아이들이 이제 제법 커서 우리 대화에 끼어들 줄도 알고, 엄마 아빠 사이좋다고 놀리기도 하네요. 이 집이 이렇게 따뜻해진 건 다 당신이 만든 거예요. 고마워요.",
+   "topic": "family",
+   "order": 11
+  },
+  {
+   "id": "ph_anniversary_spouse_30",
+   "occasion": "anniversary",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 기념일 잊은 적도 있지만\n당신을 잊은 적은\n하루도 없어.",
+   "topic": "sorry",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 14
+  },
+  {
+   "id": "ph_anniversary_parents_01",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마 아빠\n결혼기념일 축하해요.\n오늘은 두 분 데이트하세요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_parents_02",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분이 서로 아끼는\n모습 보며 자라서\n저도 잘 살고 있어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_parents_03",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘 저녁\n두 분 식사 예약해 뒀어요.\n맛있게 드세요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_parents_04",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 앞으로도 지금처럼\n손잡고 오래오래\n함께해 주세요.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_parents_05",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 결혼 40주년\n진심으로 축하드려요.\n존경해요, 엄마 아빠.",
+   "topic": "milestone",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_parents_06",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠 결혼기념일 축하해요.\n어릴 때 두 분 결혼사진 보면서 엄마가 너무 예뻐서 놀랐던 기억이 나요. 지금도 아빠 눈에는 그때 그대로시죠? 오늘은 두 분만의 시간 보내세요.",
+   "topic": "memory",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_parents_07",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n두 분 좋아하시는 한정식집에 저녁 예약해 두었어요. 오늘만큼은 아빠가 엄마 의자 빼 드리고 꽃도 한 송이 건네 주세요. 꽃은 제가 가게에 미리 맡겨 뒀어요.",
+   "topic": "plan",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_parents_08",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마 아빠, 결혼기념일 축하해요.\n제가 결혼하고 살아 보니 두 분이 사십 년 넘게 함께해 오신 게 얼마나 대단한 일인지 이제야 알겠어요. 어려운 시절에도 서로 놓지 않으셔서 저희가 이렇게 잘 자랐어요. 감사해요.",
+   "topic": "thanks",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_parents_09",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 결혼 50주년을 진심으로 축하드려요.\n반백 년이라는 시간이 숫자로는 잘 와닿지 않는데, 두 분 손을 보면 알 것 같아요. 그 손으로 저희 셋을 키우셨고, 가게를 지키셨고, 서로를 붙잡아 주셨잖아요.\n금혼식이라는 말이 왜 금인지 이제 알겠어요. 쉽게 변하지 않고, 오래될수록 빛이 나서겠죠. 두 분이 딱 그래요.\n이번 주말에 온 가족이 모여 사진 찍기로 했어요. 오래오래 건강하게, 지금처럼 저희 곁에 계셔 주세요. 사랑해요.",
+   "topic": "milestone",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_parents_10",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 아빠, 오늘 엄마랑 결혼기념일이에요.\n아빠가 무뚝뚝해서 말은 안 하셔도 엄마 좋아하시는 귤 박스는 겨울마다 꼭 사 오시는 거 알아요. 오늘은 말로도 한번 해 주세요. 엄마 엄청 좋아하실 거예요.",
+   "topic": "together",
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_parents_11",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 엄마, 결혼기념일 축하해.\n아빠가 꽃 안 사 오면\n나한테 일러.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_anniversary_parents_12",
+   "occasion": "anniversary",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분 결혼하신 날이라\n손주들이 축하 노래\n영상 찍어 보낼게요.",
+   "topic": "family",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_anniversary_wife_parents_01",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장인어른 장모님\n결혼기념일\n진심으로 축하드려요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_wife_parents_02",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분 덕분에\n좋은 사람을 만났어요.\n늘 감사합니다.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_wife_parents_03",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘 저녁\n두 분 식사 자리\n예약해 드렸어요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_wife_parents_04",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 저희도 두 분처럼\n오래 다정하게\n살겠습니다.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_wife_parents_05",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 결혼 40주년을 진심으로 축하드립니다.\n두 분께서 서로 아끼시는 모습을 볼 때마다 저희 부부도 저렇게 늙어 가자고 이야기합니다. 앞으로도 늘 건강하시고 오래도록 함께하십시오.",
+   "topic": "milestone",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_wife_parents_06",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n아내가 늘 '우리 엄마 아빠처럼 살고 싶다'고 하는데, 처가에 갈 때마다 그 말이 무슨 뜻인지 알 것 같아요. 두 분이 서로 웃으며 대화하시는 모습이 참 보기 좋습니다.",
+   "topic": "thanks",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_wife_parents_07",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분 결혼기념일이라\n손주들이 편지를\n써서 보낸대요.",
+   "topic": "family",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_wife_parents_08",
+   "occasion": "anniversary",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장인어른 장모님, 결혼기념일을 축하드립니다.\n작은 꽃다발과 케이크를 보내 드렸습니다. 두 분 오붓하게 드시면서 행복한 저녁 보내십시오. 주말에 찾아뵙겠습니다.",
+   "topic": "celebrate",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_husband_parents_01",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 어머님 아버님\n결혼기념일\n진심으로 축하드려요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_husband_parents_02",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분이 키워 주신\n좋은 사람과\n행복하게 살고 있어요.",
+   "topic": "thanks",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_husband_parents_03",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘은 두 분\n영화 보시라고\n표 두 장 보내 드렸어요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_husband_parents_04",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 앞으로도 두 분\n손잡고 건강하게\n오래 함께하세요.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_husband_parents_05",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 결혼 45주년 축하드려요.\n저희 결혼할 때 아버님이 '부부는 서로 져 주는 사람'이라고 하셨던 말씀을 지금도 마음에 새기고 살아요. 두 분이 그렇게 살아오셨기에 하실 수 있는 말씀이었겠죠. 늘 건강하세요.",
+   "topic": "milestone",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_husband_parents_06",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n아이들이 할머니 할아버지 결혼한 날이라고 케이크 위에 올릴 장식을 직접 만들었어요. 주말에 가져갈게요. 맛보다 정성으로 봐 주세요.",
+   "topic": "family",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_husband_parents_07",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 결혼기념일 축하드려요.\n지난번에 보여 주신 두 분 신혼여행 사진이 계속 생각나요. 아버님이 그렇게 활짝 웃으시는 모습은 처음 봤어요. 오늘도 그때처럼 웃는 하루 보내세요.",
+   "topic": "memory",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_husband_parents_08",
+   "occasion": "anniversary",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 결혼기념일을\n진심으로 축하드립니다.\n늘 강건하십시오.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_siblings_01",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 언니 형부\n결혼기념일 축하해요.\n오늘은 둘이 데이트해요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_siblings_02",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 조카들은\n내가 봐줄게.\n둘이 맛있는 거 먹고 와.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_siblings_03",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 사람\n지금처럼만 서로 아끼며\n오래 행복해요.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_siblings_04",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 형 결혼식 날\n축가 부르다 틀린 거\n아직도 미안하다.",
+   "topic": "memory",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_siblings_05",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n두 사람 결혼식 날 엄마가 제일 많이 우셨던 거 기억나요? 그때 엄마가 '이제 한시름 놓았다'고 하셨는데, 지금 두 사람 사는 거 보시면 정말 뿌듯하실 거예요.",
+   "topic": "celebrate",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_siblings_06",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 벌써 결혼 10주년이네. 축하해.\n신혼집 이사할 때 내가 냉장고 옮기다가 허리 삐끗했던 게 엊그제 같은데. 조카들까지 생기고, 너희 둘 사는 거 보면 나도 기분이 좋다.",
+   "topic": "milestone",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_siblings_07",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n조카들은 이번 주말에 우리 집에서 재울게요. 둘이 오랜만에 여행 다녀와요. 아이들 걱정은 하나도 하지 말고, 사진만 잔뜩 보내 줘요.",
+   "topic": "plan",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_siblings_08",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오빠 결혼기념일 축하해.\n어릴 땐 맨날 나만 놀리던 오빠가 새언니 앞에서는 그렇게 다정한 걸 보면 신기해. 새언니한테 잘해. 내가 다 보고 있다.",
+   "topic": "together",
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_siblings_09",
+   "occasion": "anniversary",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 결혼기념일 축하해.\n오늘은 무조건\n네가 설거지해라.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_friend_01",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 결혼기념일\n축하한다.\n잘 살고 있네.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_friend_02",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘은\n꽃 사 들고\n일찍 들어가.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_friend_03",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 네 결혼식\n사회 본 게\n엊그제 같다.",
+   "topic": "memory",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_friend_04",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 둘이\n오래오래\n그렇게 살아.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_friend_05",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 벌써\n10주년이냐.\n축하한다.",
+   "topic": "milestone",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_friend_06",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 기념일 잊으면\n큰일 난다.\n알람 맞춰라.",
+   "topic": "sorry",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_anniversary_friend_07",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해.\n결혼 전에 너 혼자 라면만 먹고 살 때가 엊그제 같은데, 이제 집에 들어가면 반겨 주는 사람이 있다니. 너 결혼 정말 잘했다. 제수씨한테 안부 전해 줘.",
+   "topic": "celebrate",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_friend_08",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘 결혼기념일이라며.\n회식 핑계 대지 말고 칼퇴해라. 그리고 꽃은 비싸도 꼭 사 가. 십 년 넘게 결혼 생활 해 보니까 그게 제일 싸게 먹히는 거더라.",
+   "topic": "plan",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_friend_09",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하한다.\n우리 이십 대 때는 결혼하면 인생 끝나는 줄 알았잖아. 그런데 네가 사는 거 보면 그 반대더라. 둘이 서로 의지하면서 사는 게 보기 좋다. 오래 행복해라.",
+   "topic": "together",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_friend_10",
+   "occasion": "anniversary",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘만은\n무조건\n져 주는 날이다.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_anniversary_coworker_01",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 결혼기념일\n축하해요.\n오늘은 칼퇴!",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_coworker_02",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 남은 일은\n제가 할게요.\n일찍 가요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_coworker_03",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분\n오래오래\n행복하세요.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_coworker_04",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 오늘 결혼기념일이라면서요. 축하해요.\n남은 보고서는 내일 아침에 같이 봐요. 오늘은 휴대폰 업무 알림 끄고 두 분 시간만 보내세요. 내일 기념일 이야기 들려줘요.",
+   "topic": "celebrate",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_coworker_05",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼 10주년이라니 정말 축하해요.\n팀 사람들끼리 작은 꽃바구니 준비했어요. 퇴근할 때 꼭 챙겨 가서 배우자분께 드리세요. 저희 팀 대표로 축하드린다고 전해 주시고요.",
+   "topic": "milestone",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_coworker_06",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n지난번에 말한 그 파스타 집 예약 잡혔어요? 아직이면 제가 아는 데 하나 알려 줄게요. 분위기 좋고 조용해서 기념일에 딱이에요.",
+   "topic": "plan",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_coworker_07",
+   "occasion": "anniversary",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 꽃집\n퇴근길에\n꼭 들러요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_boss_01",
+   "occasion": "anniversary",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 결혼기념일\n진심으로 축하드립니다.\n행복한 저녁 되세요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_boss_02",
+   "occasion": "anniversary",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘은\n일찍 들어가셔서\n가족분들과 보내세요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_boss_03",
+   "occasion": "anniversary",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 두 분 늘\n건강하시고\n오래 행복하십시오.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_boss_04",
+   "occasion": "anniversary",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 팀장님, 결혼 20주년을 진심으로 축하드립니다.\n팀원들이 마음을 모아 작은 꽃다발을 준비했습니다. 사모님께 저희 대신 축하 인사 전해 주시고, 오늘은 업무 걱정 없이 일찍 퇴근하십시오.",
+   "topic": "milestone",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_boss_05",
+   "occasion": "anniversary",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n오늘 오후 회의는 제가 정리해서 내일 보고드릴게요. 가족분들과 즐거운 시간 보내시고 사모님께도 축하 인사 전해 주세요. 팀원들 모두 축하드립니다.",
+   "topic": "celebrate",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_acquaintance_01",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 두 분 결혼기념일을\n진심으로 축하드려요.\n늘 행복하세요.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_acquaintance_02",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모임에서 볼 때마다\n두 분 다정해서\n보기 좋아요.",
+   "topic": "together",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_acquaintance_03",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘은 두 분만의\n근사한 저녁\n보내세요.",
+   "topic": "plan",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_acquaintance_04",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 결혼 25주년,\n은혼식 진심으로\n축하드려요.",
+   "topic": "milestone",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_acquaintance_05",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n부부 동반 모임에서 두 분 서로 챙기시는 모습 보면 저희 부부도 많이 배워요. 앞으로도 지금처럼 오래 다정하게 지내세요. 다음 모임 때 축하 케이크 준비할게요.",
+   "topic": "celebrate",
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_acquaintance_06",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하해요.\n늘 두 분이 같이 산책하시는 모습을 동네에서 자주 봬요. 저희도 그렇게 나이 들고 싶다고 남편이랑 이야기하곤 해요. 오늘 두 분 행복한 저녁 보내세요.",
+   "topic": "together",
+   "order": 2
+  },
+  {
+   "id": "ph_anniversary_acquaintance_07",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 결혼기념일 축하드려요.\n두 분 결혼식 날 비가 그렇게 왔는데도 신부 입장할 때 딱 그쳤던 거 아직도 기억나요. 그날 하늘이 축복한다고 다들 그랬잖아요. 지금 사시는 거 보면 정말 그랬나 봐요.",
+   "topic": "memory",
+   "order": 3
+  },
+  {
+   "id": "ph_anniversary_acquaintance_08",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이들이 그려 준\n축하 카드 받는\n따뜻한 하루 되세요.",
+   "topic": "family",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_anniversary_acquaintance_09",
+   "occasion": "anniversary",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 단톡방 식구 여러분, 오늘 회장님 부부 결혼기념일이래요.\n다 같이 축하 한마디씩 남겨 주세요. 두 분 늘 모임 챙겨 주셔서 감사하고, 오래오래 행복하세요.",
+   "topic": "celebrate",
+   "order": 4
+  },
+  {
+   "id": "ph_anniversary_client_01",
+   "occasion": "anniversary",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 결혼기념일을\n진심으로 축하드립니다.\n행복한 하루 되십시오.",
+   "topic": "celebrate",
+   "imageSub": [
+    "flower",
+    "wedding"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_anniversary_client_02",
+   "occasion": "anniversary",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 대표님, 결혼 30주년을 진심으로 축하드립니다.\n작은 정성으로 꽃을 보내 드렸습니다. 사모님과 함께 뜻깊은 하루 보내시고, 앞으로도 늘 건강하시고 평안하시길 바랍니다.",
+   "topic": "milestone",
+   "order": 1
+  },
   {
    "id": "ph_birthday_parents_01",
    "occasion": "birthday",
