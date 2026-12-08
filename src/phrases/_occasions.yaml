@@ -1,0 +1,45 @@
+# 어떤 날 (상황). group: daily | holiday | family_event | care (앱 호환용, 그대로 둠)
+# category: 안부 전하기 좋은 날 분류 (2026-12-08 현식 요청). 앱 첫 화면 묶음용
+# 날마다 문구 파일의 topics: 가 주제(예: 설 → 귀성길·세배·떡국…). 문구마다 topic 하나
+categories:
+  - { id: season, name: "명절·절기" }
+  - { id: event,  name: "기념일·행사" }
+  - { id: family, name: "가족 경조사" }
+  - { id: work,   name: "일·관계" }
+  - { id: care,   name: "마음 전하기" }
+# calendarKey: 천문연 특일 이름 (있으면 홈 상단 D-데이로 자동 노출)
+# textOnly: true면 카드(이미지) 없이 문구만. release: 1 = 1차 출시
+occasions:
+  - { id: new_year, category: season,      name: "새해",        group: holiday,      calendarKey: "1월1일",     textOnly: false, release: 1, imageSub: [new_year, sunrise, lucky_pouch] }
+  - { id: seollal, category: season,       name: "설",          group: holiday,      calendarKey: "설날",       textOnly: false, release: 1, imageSub: [seollal, tteokguk, bow] }
+  - { id: parents_day, category: event,   name: "어버이날",    group: holiday,      calendarKey: "어버이날",   textOnly: false, release: 1, imageSub: [carnation, card] }
+  - { id: teachers_day, category: event,  name: "스승의 날",   group: holiday,      calendarKey: "스승의날",   textOnly: false, release: 1, imageSub: [carnation, card] }
+  - { id: chuseok, category: season,       name: "추석",        group: holiday,      calendarKey: "추석",       textOnly: false, release: 1, imageSub: [chuseok, full_moon, songpyeon, persimmon] }
+  - { id: christmas, category: event,     name: "성탄절",      group: holiday,      calendarKey: "기독탄신일", textOnly: false, release: 1, imageSub: [christmas, snow, star] }
+  - { id: year_end, category: season,      name: "연말",        group: holiday,      calendarKey: null,         textOnly: false, release: 1, imageSub: [year_end, snow, tea] }
+  - { id: birthday, category: family,      name: "생일·생신",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [cake, flower, smile] }
+  - { id: wedding, category: family,       name: "결혼 축하",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [wedding, flower] }
+  - { id: promotion, category: work,     name: "승진·축하",   group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, flower] }
+  - { id: condolence, category: family,    name: "조문",        group: family_event, calendarKey: null, textOnly: true,  release: 1 }
+  - { id: condolence_reply, category: family, name: "부고 답례", group: family_event, calendarKey: null, textOnly: true, release: 1 }
+  - { id: get_well, category: care,      name: "병문안",      group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [get_well, tea, quiet] }
+  - { id: long_time, category: care,     name: "오랜만의 안부", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [tea, flower] }
+  - { id: thanks, category: care,        name: "감사",        group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [thanks, flower] }
+  - { id: cheer, category: care,         name: "응원·격려",   group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, sunrise] }
+  # 일·관계 보강(2026-12-08 기획방 요청): 개업·이직, 퇴사·정년은 1차로 올리고 두 날을 새로 둔다
+  - { id: welcome, category: work,       name: "새 동료 환영", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [flower, tea] }
+  - { id: biz_thanks, category: work,    name: "거래처 감사 인사", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [thanks, flower] }
+  # 2차 묶음(release: 2): 문구는 미리 써 두고 빌드는 검사만. 출시 범위는 PM 결정
+  - { id: baby, category: family,          name: "출산·돌 축하", group: family_event, calendarKey: null, textOnly: false, release: 2, imageSub: [baby, flower] }
+  - { id: school, category: family,        name: "입학·졸업 축하", group: family_event, calendarKey: null, textOnly: false, release: 2, imageSub: [school, flower] }
+  - { id: new_start, category: work,     name: "개업·이직 축하", group: family_event, calendarKey: null, textOnly: false, release: 1, imageSub: [cheer, flower] }
+  - { id: farewell, category: work,      name: "퇴사·정년 인사", group: care, calendarKey: null, textOnly: false, release: 1, imageSub: [thanks, flower] }
+  # 2026-12-08 추가 (안부 전하기 좋은 날). 기획방 결정: 결혼기념일·환갑·칠순·이사·집들이는 1차, 시즌 날은 3~4주 전에 release 1로 올려 공개 (동지는 이번 달)
+  - { id: daeboreum,     category: season, name: "정월대보름", group: holiday, calendarKey: "정월대보름", textOnly: false, release: 2, imageSub: [full_moon] }
+  - { id: boknal,        category: season, name: "복날",       group: holiday, calendarKey: "초복",       textOnly: false, release: 2, imageSub: [summer] }
+  - { id: dongji,        category: season, name: "동지",       group: holiday, calendarKey: "동지",       textOnly: false, release: 1, imageSub: [winter, tea] }
+  - { id: childrens_day, category: event,  name: "어린이날",   group: holiday, calendarKey: "어린이날",   textOnly: false, release: 2, imageSub: [cheer, flower] }
+  - { id: suneung,       category: event,  name: "수능 응원",  group: care,    calendarKey: null,         textOnly: false, release: 2, imageSub: [cheer, sunrise] }
+  - { id: anniversary,   category: event,  name: "결혼기념일", group: family_event, calendarKey: null,    textOnly: false, release: 1, imageSub: [flower, wedding] }
+  - { id: hwangap,       category: family, name: "환갑·칠순",  group: family_event, calendarKey: null,    textOnly: false, release: 1, imageSub: [flower, cake] }
+  - { id: housewarming,  category: event,  name: "이사·집들이", group: care,   calendarKey: null,         textOnly: false, release: 1, imageSub: [flower, tea] }

@@ -1,0 +1,57 @@
+# 시즌팩 달력 (2026-12-06 작성). 날짜는 2027년 월력요항 기준이며, 배포 전 천문연 특일 데이터(calendar/2027.json)로 다시 확인합니다.
+# activeFrom = 앱에 노출 시작(대목 약 3주 전), prepStart = 제작 시작(약 4주 전).
+# 출시 전에 지나간 팩은 건너뛰고, 출시 후 가장 가까운 팩부터 배포합니다.
+packs:
+  - id: season-yearend-2026
+    occasions: [year_end, christmas]
+    keyDates: { christmas: 2026-12-25, year_end: 2026-12-31 }
+    activeFrom: 2026-12-10
+    activeTo: 2026-12-31
+    prepStart: 2026-12-01
+    images: 0   # 최종 목록: 전용 배경 없음, 평소 배경·큰 글씨 카드 사용
+    note: "출시 전이면 건너뜀. 문구는 이미 phrases에 있음"
+  - id: season-newyear-2027
+    occasions: [new_year]
+    keyDates: { new_year: 2027-01-01 }
+    activeFrom: 2026-12-26
+    activeTo: 2027-01-07
+    prepStart: 2026-12-06
+    images: 0   # 최종 목록: 전용 배경 없음, 평소 배경·큰 글씨 카드 사용
+    note: "정미년(양띠). 띠 문구는 이 팩에만"
+  - id: season-seollal-2027
+    occasions: [seollal]
+    keyDates: { seollal: 2027-02-07, holiday: "2027-02-06 ~ 2027-02-09 (대체공휴일 포함)" }
+    activeFrom: 2027-01-17
+    activeTo: 2027-02-10
+    prepStart: 2027-01-10
+    images: 7   # 최종 목록: 설 7장 (holiday: seol)
+    note: "설날은 2/7(일). 기술 설계 예시의 2/6은 연휴 시작일"
+  - id: season-family-2027
+    occasions: [parents_day, teachers_day]
+    keyDates: { parents_day: 2027-05-08, teachers_day: 2027-05-15 }
+    activeFrom: 2027-04-24
+    activeTo: 2027-05-16
+    prepStart: 2027-04-10
+    images: 0   # 최종 목록: 꽃(카네이션 없음)·평소 배경 사용
+    note: "가정의 달. 스승의 날은 아이 선생님 문구"
+  - id: season-chuseok-2027
+    occasions: [chuseok]
+    keyDates: { chuseok: 2027-09-15, holiday: "2027-09-14 ~ 2027-09-16" }
+    activeFrom: 2027-08-25
+    activeTo: 2027-09-18
+    prepStart: 2027-08-18
+    images: 8   # 최종 목록: 추석 8장 (holiday: chuseok)
+  - id: season-yearend-2027
+    occasions: [year_end, christmas]
+    keyDates: { christmas: 2027-12-25, year_end: 2027-12-31 }
+    activeFrom: 2027-12-10
+    activeTo: 2027-12-31
+    prepStart: 2027-11-26
+    images: 0   # 최종 목록: 전용 배경 없음
+# 작은 절기·기념일 (이미지 5장 안팎, 2차 문구 후보)
+minor:
+  - { name: "동지", date: 2026-12-22 }
+  - { name: "입춘", date: 2027-02-04 }
+  - { name: "정월대보름", date: 2027-02-21 }
+  - { name: "초복·중복·말복", date: "2027-07-20 / 07-30 / 08-09" }
+  - { name: "동지", date: 2027-12-22 }

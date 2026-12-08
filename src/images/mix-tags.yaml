@@ -1,0 +1,22 @@
+# 카드 '섞기'용 배경 태그 (기획 전략 문서 '카드 만들기 흐름'). make_shotlist.py가 images.yaml에 합친다.
+# mood: bright(밝음: 축하·응원·평소) · calm(차분: 안부·위로·평소) · formal(격식: 어른·상사·거래처, 명절 한지)
+# comfort: true = 위로 상황(병문안·응원 등)에 어울리는 차분한 배경. 조문·부고 답례는 기획방 결정으로 배경 없이 문구만(textOnly).
+# season은 holiday·sub에서 자동으로 정한다 (seollal·chuseok·christmas·year_end·new_year·spring·summer·autumn·winter, 없으면 null).
+bright: [today-mon-plant-01, today-tue-mandarins-01, today-tue-tulip-01, today-wed-apples-01, today-fri-sunflower-01,
+  today-fri-daisies-01, today-sat-picnic-01, today-sat-strawberries-01, today-sat-lemontree-01, today-spring-cherry-01,
+  today-spring-forsythia-01, today-summer-watermelon-01, today-summer-icedtea-01, today-drawn-mandarin-01,
+  today-drawn-tulip-01, today-drawn-apple-01, today-drawn-camellia-01, today-flower-magnolia-01, today-flower-peony-01,
+  today-flower-cosmos-01, xmas-jeongmul-wreath-01, xmas-jeongmul-tree-01, newyear-jeongmul-redwool-01]
+calm: [today-mon-coffee-01, today-mon-teapot-01, today-tue-greentea-01, today-wed-curtain-01, today-wed-moonjar-01,
+  today-thu-pitcher-01, today-thu-coffee-cookie-01, today-thu-grapes-01, today-fri-twocups-01, today-sun-blanket-01,
+  today-sun-sweetpotato-01, today-sun-courtyard-01, today-autumn-persimmon-01, today-autumn-chestnuts-01,
+  today-winter-yujacha-01, today-winter-frost-01, today-rain-raindrops-01, today-drawn-teacup-01, today-drawn-persimmon-01,
+  today-drawn-coffee-01, today-drawn-plant-01, today-drawn-umbrella-01, today-drawn-kettle-01, today-flower-hydrangea-01,
+  today-flower-camellia-01, xmas-jeongmul-candle-01, xmas-jeongmul-cocoa-01, yearend-jeongmul-teasnow-01,
+  yearend-jeongmul-pinevase-01, yearend-jeongmul-lamp-01, dongji-hanji-patjuk-01]
+formal: [seol-hanji-tteokguk-01, seol-hanji-bokjumeoni-01, seol-hanji-kkotsin-01, seol-hanji-yakgwa-01,
+  seol-hanji-plumgift-01, seol-hanji-snowmaru-01, seol-flower-plum-01, chuseok-hanji-songpyeon-01, chuseok-hanji-fruits-01,
+  chuseok-hanji-gift-01, chuseok-hanji-moonwindow-01, chuseok-hanji-pears-01, chuseok-hanji-persimmonbranch-01,
+  chuseok-hanji-lantern-01, chuseok-flower-mum-01, newyear-jeongmul-dawn-01, newyear-hanji-pine-01,
+  newyear-hanji-sheepobject-01]
+comfort: [today-wed-curtain-01, today-wed-moonjar-01, today-rain-raindrops-01]
