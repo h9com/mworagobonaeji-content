@@ -13,3 +13,6 @@ relations:
   - { id: client,          name: "거래처·고객",   honorific: high, order: 8, defaultTone: formal, theme: formal,  note: "업무 격식. 회사·관계 유지 톤" }
   - { id: kids_teacher,    name: "아이 선생님",   honorific: high, order: 9, defaultTone: polite, theme: formal,  note: "학부모 입장. 정중한 해요체, 짧게" }
   - { id: acquaintance,    name: "지인·모임",     honorific: mid,  order: 10, defaultTone: polite, theme: warm, note: "해요체. 학부모·동호회 단톡방에 올려도 자연스럽게" }
+  # 2026-12-08 현식 요청: 40대가 많이 보내는 상대 추가
+  - { id: spouse,          name: "배우자",        honorific: low,  order: 11, defaultTone: casual, theme: warm, note: "남편·아내 모두. 다정한 반말 기본, 존댓말 부부용 해요체도" }
+  - { id: children,        name: "자녀",          honorific: low,  order: 12, defaultTone: casual, theme: warm, note: "부모가 아이에게. 초등~대학생·사회초년생까지. 조카에게도" }
