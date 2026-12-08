@@ -28,6 +28,42 @@ KEY_TAGS = {"mon": ["monday"], "tue": ["tuesday"], "wed": ["wednesday"], "thu": 
 USE_TAGS = {"봄": "spring", "여름": "summer", "장마": "rain", "가을": "autumn", "겨울": "winter",
             "축하": "celebrate", "생신": "birthday", "국화": "chuseok", "홍매화": "seollal"}
 
+# 그림에 보이는 것 태그(2026-12-08 개발방 요청): 날(_occasions.yaml)의 imageSub와 같은 낱말로 정확히 맞춘다.
+# 파일 이름 조각 → 태그. 날 쪽 imageSub는 여기와 HOLIDAY_TAGS·KEY_TAGS·USE_TAGS에 있는 낱말만 쓴다(build_phrases.py가 검사).
+OBJECT_TAGS = {
+    "coffee": ["coffee"], "twocups": ["coffee"], "teapot": ["tea"], "greentea": ["tea"], "icedtea": ["tea"],
+    "yujacha": ["tea"], "teacup": ["tea"], "kettle": ["tea"], "teasnow": ["tea", "snow"], "cocoa": ["tea"],
+    "mandarin": ["fruit"], "mandarins": ["fruit"], "apple": ["fruit"], "apples": ["fruit"], "grapes": ["fruit"],
+    "strawberries": ["fruit", "celebrate"], "lemontree": ["fruit", "plant"], "watermelon": ["fruit"],
+    "persimmon": ["fruit", "persimmon"], "persimmonbranch": ["fruit", "persimmon"], "fruits": ["fruit"], "pears": ["fruit"],
+    "tulip": ["flower", "thanks"], "sunflower": ["flower", "celebrate"], "daisies": ["flower", "celebrate"],
+    "cherry": ["flower"], "forsythia": ["flower"], "camellia": ["flower"], "magnolia": ["flower", "thanks"],
+    "peony": ["flower", "thanks"], "hydrangea": ["flower", "thanks"], "cosmos": ["flower"], "mum": ["flower"], "plum": ["flower"],
+    "plant": ["plant"], "pinevase": ["plant", "snow"], "pine": ["plant"], "tree": ["plant"],
+    "cookie": ["sweets"], "yakgwa": ["sweets"], "plumgift": ["gift", "thanks"], "gift": ["gift", "thanks"],
+    "bokjumeoni": ["lucky_pouch"], "tteokguk": ["tteokguk"], "songpyeon": ["songpyeon"],
+    "moonwindow": ["full_moon"], "lantern": ["full_moon"], "candle": ["candle"], "dawn": ["sunrise"],
+    "snowmaru": ["snow", "fruit"], "patjuk": ["patjuk"],
+}
+
+def object_tags(file):
+    parts = file.removesuffix("-01").split("-")[2:]  # <묶음>-<계열|요일>-<소재...>
+    out = []
+    for p in parts:
+        for tag in OBJECT_TAGS.get(p, []):
+            if tag not in out: out.append(tag)
+    return out
+
+def default_text(file, use, sub, texts, used):
+    """오늘의 카드(today-*) 기본 문구: 목록에 적힌 문구가 있으면 그것, 없으면 태그가 겹치는 daily/texts.yaml 문구."""
+    if not file.startswith("today-"): return None
+    head = use.split(" · ")[0]
+    if " / " in head: return head.replace(" / ", "\n")
+    for tag in [s for s in sub if s in texts] + ["morning"]:
+        pool = list(texts[tag].values())
+        used[tag] = used.get(tag, -1) + 1  # 같은 태그끼리 돌아가며 써서 겹치지 않게
+        return pool[used[tag] % len(pool)]
+
 # 완성본을 보고 고친 값. 디자인방 CSV를 다시 가져와도 유지된다.
 OVERRIDES = {
     "chuseok-hanji-songpyeon-01": {"textColor": "#FFFFFF"},  # 아래 글자 자리가 짙은 갈색 (2026-12-07 PM)
@@ -121,8 +157,14 @@ def main():
         g.sort(key=lambda ir: (boost.get(ir[1]["file"], len(boost)), not ir[1]["status"].startswith("완성"), ir[0]))
         for rank, (_, r) in enumerate(g, 1): r["order"] = rank
     mood, cond = load_mix([r["file"] for r in rows], errors)
+    texts = yaml.safe_load((ROOT / "src" / "daily" / "texts.yaml").read_text(encoding="utf-8"))["texts"]
+    used = {}
     for r in rows:
         r["mood"] = mood.get(r["file"]); r["season"] = season_for(r); r["comfort"] = r["file"] in cond
+        r["sub"] = r["sub"] + [t for t in object_tags(r["file"]) if t not in r["sub"]]
+        if r["comfort"]: r["sub"].append("comfort")
+        dt = default_text(r["file"], r["use"], r["sub"], texts, used)
+        if dt: r["defaultText"] = dt
         if r["comfort"] and r["season"]: errors.append(f"{r['file']}: 위로용은 계절·명절이 없어야 함")
     if errors:
         raise SystemExit("오류:\n" + "\n".join(errors))
@@ -143,6 +185,7 @@ def main():
              "textArea": r["textArea"], "textColor": r["textColor"], "shadow": r["shadow"], "sub": r["sub"],
              "mood": r["mood"], "season": r["season"], "comfort": r["comfort"], "order": r["order"]}
         if r.get("holiday"): m["holiday"] = r["holiday"]
+        if r.get("defaultText"): m["defaultText"] = r["defaultText"]
         if is_temp: m["placeholder"] = True
         meta.append(m)
     ph_path.write_text("# 자동 생성: 임시 배경의 sha256. 같은 파일명으로 완성본을 올리면 해시가 달라져 완성본으로 인식.\n" +
