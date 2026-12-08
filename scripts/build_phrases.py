@@ -57,7 +57,7 @@ def guess_tone(body):
     애매하면 YAML에서 { tone: ..., text: ... } 로 직접 적는다."""
     ends = [re.sub(r"[.!?,]+$", "", s.strip()) for s in re.split(r"(?<=[.!?])\s+|\n", body) if s.strip()]
     if any(e.endswith("요") for e in ends): return "polite"
-    if any(re.search(r"(니다|십시오|시오)$", e) for e in ends): return "formal"
+    if any(re.search(r"((?<!아)니다|십시오|시오)$", e) for e in ends): return "formal"  # "아니다"는 반말
     return "casual"
 
 def load(p):
@@ -113,6 +113,8 @@ def main(check_only=False):
                     errors.append(f"{where}: {{name}}은 맨 앞 + 공백 한 칸으로만")
                 if text.count("{name}") > 1: errors.append(f"{where}: {{name}} 두 번")
                 body = text.replace("{name} ", "", 1)
+                if rid == "kids_teacher" and body.startswith("선생님"):
+                    warnings.append(f"{where}: 아이 선생님 문구는 '선생님'으로 시작하지 않기({{name}}에 이미 들어감)")
                 if EMOJI.search(body): errors.append(f"{where}: 이모지 금지")
                 length = length_of(body)
                 if length is None: errors.append(f"{where}: {len(body)}자, 장문 상한 400자 초과")
@@ -197,6 +199,19 @@ def main(check_only=False):
                 items.append({"id": f"zd_{z['id']}_{k:02d}", "use": it["use"], "tone": tone, "mood": mood_of(tone, "warm"),
                               "text": "{name} " + body})
             zodiac.append({k: z[k] for k in ("id", "name", "hanja", "years", "image")} | {"phrases": items})
+
+    # 비슷한 문구 검사(2026-12-08 현식 요청 "글들이 너무 비슷비슷"): 같은 날·관계·길이·말투 안에서
+    # 글자 유사도 0.6 이상이면 경고. 새로 쓸 때 다른 상황·소재로 바꾼다.
+    import difflib
+    sim_groups = {}
+    for p in phrases:
+        sim_groups.setdefault((p["occasion"], p["relation"], p["length"], p["tone"]), []).append(p)
+    for g in sim_groups.values():
+        bodies = [re.sub(r"\{name\}\s*", "", p["text"]).replace("\n", " ") for p in g]
+        for j in range(len(g)):
+            for i in range(j):
+                if difflib.SequenceMatcher(None, bodies[i], bodies[j]).ratio() >= 0.6:
+                    warnings.append(f"비슷한 문구: {g[j]['id']} ≈ {g[i]['id']} → '{bodies[j][:30]}'"); break
 
     # 추천 순서: 유형(날·관계·길이) 안에서 1부터. 기본은 관계의 기본 말투 문구 먼저, 그다음 원래 번호 순.
     # 매달 사용 통계로 고칠 때는 _order.yaml의 boost 목록만 고친다(목록 순서대로 유형 맨 앞에 옴).
