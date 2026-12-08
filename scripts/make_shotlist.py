@@ -73,6 +73,8 @@ def default_text(file, use, sub, texts, used):
 # 완성본을 보고 고친 값. 디자인방 CSV를 다시 가져와도 유지된다.
 OVERRIDES = {
     "chuseok-hanji-songpyeon-01": {"textColor": "#FFFFFF"},  # 아래 글자 자리가 짙은 갈색 (2026-12-07 PM)
+    "seol-hanji-tteokguk-01": {"textColor": "#FFFFFF"},  # 아래 글자 자리가 짙은 마루 (2026-12-08)
+    "thanks-hanji-letter-01": {"textColor": "#FFFFFF"},  # 아래 글자 자리가 짙은 책상 (2026-12-08)
 }
 
 # 임시 배경: 3:4(1080×1440) 세로 그라데이션, 글자·무늬 없음. 계열·명절마다 색을 조금 달리하고,
