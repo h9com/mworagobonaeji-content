@@ -165,6 +165,68 @@
    "category": "care",
    "calendarKey": null,
    "textOnly": false
+  },
+  {
+   "id": "dongji",
+   "name": "동지",
+   "group": "holiday",
+   "category": "season",
+   "calendarKey": "동지",
+   "textOnly": false,
+   "topics": [
+    {
+     "id": "patjuk",
+     "name": "팥죽·새알심"
+    },
+    {
+     "id": "night",
+     "name": "긴 밤·추위"
+    },
+    {
+     "id": "health",
+     "name": "건강·감기 조심"
+    },
+    {
+     "id": "newyear",
+     "name": "작은설·새해 준비"
+    },
+    {
+     "id": "warm",
+     "name": "따뜻한 마음"
+    },
+    {
+     "id": "work",
+     "name": "연말 일·마무리"
+    },
+    {
+     "id": "family",
+     "name": "가족·아이들"
+    }
+   ]
+  },
+  {
+   "id": "anniversary",
+   "name": "결혼기념일",
+   "group": "family_event",
+   "category": "event",
+   "calendarKey": null,
+   "textOnly": false
+  },
+  {
+   "id": "hwangap",
+   "name": "환갑·칠순",
+   "group": "family_event",
+   "category": "family",
+   "calendarKey": null,
+   "textOnly": false
+  },
+  {
+   "id": "housewarming",
+   "name": "이사·집들이",
+   "group": "care",
+   "category": "work",
+   "calendarKey": null,
+   "textOnly": false
   }
  ],
  "categories": [
@@ -403,6 +465,16 @@
   },
   {
    "occasion": "thanks",
+   "relation": "client",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "dongji",
+   "relation": "boss",
+   "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
+  },
+  {
+   "occasion": "dongji",
    "relation": "client",
    "text": "상사·거래처에는 이모티콘과 줄임말 없이, 이름을 넣어 한 분씩 보내세요."
   },
@@ -773,6 +845,11 @@
   },
   {
    "occasion": "thanks",
+   "relation": "kids_teacher",
+   "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
+  },
+  {
+   "occasion": "dongji",
    "relation": "kids_teacher",
    "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
   },
@@ -7707,6 +7784,1358 @@
    "length": "long",
    "text": "{name} 장례를 무사히 마치고 이제야 감사 인사를 드립니다.\n갑작스러운 부고에도 먼 길 마다하지 않고 와 주셔서 깊이 감사드립니다. 그날 함께 자리를 지켜 주시며 건네주신 위로의 말씀이 가족 모두에게 큰 힘이 되었습니다.\n아직 슬픔을 다 추스르지는 못했지만 보내 주신 따뜻한 마음 덕분에 조금씩 일상으로 돌아오고 있습니다. 베풀어 주신 정 오래도록 잊지 않겠습니다. 마음이 정리되는 대로 직접 찾아뵙고 인사드리겠습니다.",
    "order": 3
+  },
+  {
+   "id": "ph_dongji_parents_01",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마 팥죽 생각나서\n전화했어요. 새알심은\n제 나이만큼 넣어 주세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_parents_02",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘이 제일 긴 밤이래요.\n보일러 아끼지 말고\n따뜻하게 주무세요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_parents_03",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동짓날 추위가 매서워요.\n새벽 운동은 해 뜬 뒤에\n나가세요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_parents_04",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 지나면 해가\n길어진대요. 두 분 날들도\n더 환해지길 바라요.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_parents_05",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 팥죽 한 통\n택배로 보냈어요.\n데워서 꼭 드세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_parents_06",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 엄마, 오늘 동지라고 아이들이랑 팥죽 끓여 봤어요.\n새알심 빚다가 밀가루 범벅이 됐는데 엄마가 해 주던 맛은 영 안 나네요. 주말에 가서 제대로 배워 갈게요.\n두 분 따뜻하게 지내세요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_parents_07",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 아빠, 오늘 밤이 1년 중에 제일 길대.\n밤에 혼자 텔레비전 보다가 소파에서 잠들지 말고 꼭 방에 들어가서 이불 덮고 자. 감기 걸리면 오래가.\n내일 아침에 전화할게.",
+   "topic": "night",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_parents_08",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 엄마 아빠, 동지예요.\n어릴 때 동짓날이면 엄마가 팥죽을 한 솥 끓여서 대문이랑 장독대에 조금씩 뿌리고, 나쁜 기운 다 물러가라고 하시던 게 생각나요. 그때는 그게 그냥 신기한 놀이 같았는데, 이제는 그 마음이 뭔지 알 것 같아요. 가족 아프지 말라는 기도였잖아요.\n이번엔 제가 그 기도를 두 분께 돌려 드릴게요. 올겨울 감기 한 번 없이, 아프신 데 없이 지나가길 바라요.\n팥죽 꼭 드시고, 따뜻하게 주무세요.",
+   "topic": "health",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_parents_09",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 밤 지나면\n금방 봄이에요.\n조금만 더 따뜻하게 버텨요.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_parents_10",
+   "occasion": "dongji",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 작은설이라 하잖아요. 오늘 팥죽 드시고 한 살 미리 먹은 셈 치세요.\n그래도 두 분은 늘 제 눈엔 그대로예요. 연말에 아이들 데리고 갈게요. 그때까지 감기 조심하시고요.",
+   "topic": "newyear",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_wife_parents_01",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장모님 팥죽\n맛이 그리운 날이에요.\n따뜻하게 드세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_wife_parents_02",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위가 매섭습니다.\n외출하실 땐\n목도리 꼭 하세요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_wife_parents_03",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 겨울밤\n두 분 따뜻하게\n편히 주무세요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_wife_parents_04",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장모님, 오늘 동지라 아이들이 외할머니 팥죽 먹고 싶다고 하네요.\n연말에 찾아뵐 때 같이 새알심 빚어요. 아이들이 벌써 동그랗게 굴리는 연습을 하고 있어요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_wife_parents_05",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 동지를 맞아 인사드립니다.\n올 한 해도 저희 가족을 늘 품어 주셔서 감사했습니다. 남은 겨울도 두 분 강건하시고 평안하시길 바랍니다.\n연말에 찾아뵙겠습니다.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_wife_parents_06",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 해가 다시 길어지는 날이래요.\n두 분 댁에도\n볕이 오래 머물길 바라요.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_wife_parents_07",
+   "occasion": "dongji",
+   "relation": "wife_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장인어른, 오늘이 동지라 그런지 아침 공기가 유난히 차네요.\n새벽 등산은 날 풀릴 때까지 잠시 쉬시고, 낮에 볕 좋을 때 산책하세요. 장모님과 팥죽 맛있게 드시고 늘 건강하세요.",
+   "topic": "health",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_husband_parents_01",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 어머님, 올해 팥죽은\n제가 끓여서\n들고 갈게요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_husband_parents_02",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위가 매서워요.\n아버님 새벽 산책은\n잠시 쉬세요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_husband_parents_03",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘 밤이 제일 길대요.\n두 분 전기장판 켜고\n따뜻하게 주무세요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_husband_parents_04",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 아이들이 오늘 학교에서 동지 이야기를 배워 와서는 할머니 댁 팥죽이 세상에서 제일 맛있다고 자랑했대요.\n주말에 들를 때 조금만 끓여 주세요. 새알심은 아이들이 빚을게요.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_husband_parents_05",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 동지를 맞아 문안 인사드립니다.\n어느덧 한 해의 끝자락입니다. 올해도 저희를 따뜻하게 챙겨 주셔서 감사드립니다. 남은 겨울 두 분 모두 건강히 보내시고, 연말에 아이들과 함께 찾아뵙겠습니다.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_husband_parents_06",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님 아버님, 동지예요.\n결혼하고 처음 맞은 겨울에 어머님이 팥죽을 쑤어 주시면서 '우리 집 식구 됐으니 올겨울 아프지 말라'고 하셨던 말씀이 아직도 기억나요. 그 한 그릇이 얼마나 따뜻했는지 몰라요.\n이제는 제가 그 마음을 돌려 드리고 싶어요. 올겨울 두 분 다 감기 한 번 없이 지나가시길 바라요. 팥죽은 이번엔 제가 쑤어 갈게요.",
+   "topic": "warm",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_husband_parents_07",
+   "occasion": "dongji",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 팥은 미리 불려 놨어요.\n어머님 비법만\n알려 주세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_siblings_01",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마 팥죽 먹으러\n주말에 같이\n내려갈래요?",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_siblings_02",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위 매서우니까\n출퇴근길\n감기 조심해요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_siblings_03",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 어릴 때 새알심\n누가 더 먹나\n싸우던 거 기억나?",
+   "topic": "family",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_siblings_04",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘이 제일 긴 밤이래. 조카들 일찍 재우고 너도 좀 쉬어.\n이번 주말에 부모님 댁 같이 가서 팥죽 먹자. 새알심은 이번에도 내가 더 먹을 거다.",
+   "topic": "night",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_siblings_05",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 동지라고 하니 한 해가 진짜 다 갔네요.\n올해 부모님 병원 다니실 때 늘 먼저 챙겨 줘서 고마웠어요. 내년엔 내가 더 할게요. 오늘은 팥죽 한 그릇 먹고 푹 쉬어요.",
+   "topic": "newyear",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_siblings_06",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 해가 길어진대요.\n우리 집도 웃을 일이\n길어졌으면 좋겠어요.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_siblings_07",
+   "occasion": "dongji",
+   "relation": "siblings",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 엄마한테 팥죽 레시피 받았어.\n근데 '팥 적당히, 물 적당히'라고만 적혀 있다. 이번 주말에 같이 가서 옆에서 보고 제대로 배워 오자. 엄마 손맛은 계량이 안 되나 봐.",
+   "topic": "patjuk",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_spouse_01",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 퇴근길에\n당신 좋아하는 팥죽\n사 갈게. 같이 먹자.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_spouse_02",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 제일 긴 밤이니까\n오늘은 일찍\n같이 눕자.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_spouse_03",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 출근길 춥다.\n목도리 하고\n장갑도 챙겨.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_spouse_04",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 제일 긴 겨울밤도\n당신이랑 있으면\n금방 지나가.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_spouse_05",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘 동지라고 애들이 팥죽 먹고 싶대.\n저녁엔 내가 새알심 반죽해 놓을 테니까 퇴근하고 다 같이 빚자. 애들 손은 느려도 재밌어할 거야. 모양 이상한 건 당신이 먹어.",
+   "topic": "family",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_spouse_06",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 동지 지나면 해가 길어진다잖아.\n올해 우리 집에 어두운 날도 있었지만, 당신 덕분에 잘 지나왔어. 내년엔 밝은 날이 더 길었으면 좋겠다. 고마워.",
+   "topic": "newyear",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_spouse_07",
+   "occasion": "dongji",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 연말이라\n야근 많죠. 오늘은\n일찍 들어와요. 팥죽 해 놨어요.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_children_01",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 새알심은 원래\n네 나이만큼만\n먹는 거야. 열두 개!",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_children_02",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘 밤이\n1년 중에 제일 길대.\n일찍 자자.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_children_03",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 등굣길 추워.\n패딩 지퍼 끝까지\n올리고 가.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_children_04",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 오늘 저녁에\n같이 새알심 빚자.\n제일 동그란 사람 승.",
+   "topic": "family",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_children_05",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 팥죽이 왜 붉은 줄 알아? 옛날 사람들은 붉은색이 나쁜 기운을 쫓는다고 믿었대.\n그래서 엄마가 너 감기 안 걸리라고 오늘 한 그릇 끓였어. 다 먹어.",
+   "topic": "patjuk",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_children_06",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 기숙사 많이 춥지? 동지라서 팥죽 몇 개 택배로 보냈어.\n전자레인지에 데워서 친구랑 나눠 먹고, 감기약도 넣었으니까 아프면 참지 말고 먹어. 방학하면 엄마가 제대로 끓여 줄게.",
+   "topic": "health",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_children_07",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "long",
+   "text": "{name} 우리 아들에게.\n오늘은 동지야. 옛날에는 동지를 작은설이라고 해서, 이날부터 새해가 시작된다고 생각했대. 그러니 오늘부터 너도 마음속으로 새해를 하나 미리 시작해 봐.\n올해 시험이며 친구 일로 힘든 날이 많았던 거 알아. 그래도 끝까지 해낸 네가 정말 자랑스러워. 밤이 가장 긴 날이 지나면 해는 하루에 조금씩 길어진대. 너의 날들도 꼭 그럴 거야.\n저녁에 팥죽 먹으면서 이야기하자. 사랑해.",
+   "topic": "newyear",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_children_08",
+   "occasion": "dongji",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 긴 밤 지나면\n해가 길어지듯\n힘든 일도 곧 지나가.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_friend_01",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 팥죽\n한 그릇 하러\n갈래?",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_friend_02",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 제일 긴 밤,\n술 말고\n잠으로 채워라.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_friend_03",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지 추위\n장난 아니다.\n따뜻하게 입어.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_friend_04",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 동지면\n사실상\n한 해 끝이다.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_friend_05",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 긴 겨울\n너 있어서\n덜 춥다.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_friend_06",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 연말 일\n몰려도\n몸은 챙겨.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_friend_07",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘 동지라고 회사 앞 죽집에 줄이 엄청 길더라.\n너 팥죽 좋아하잖아. 지나가다 생각나서 연락했다. 이번 주에 시간 되면 같이 한 그릇 먹자. 새알심 많이 넣어 주는 집으로.",
+   "topic": "patjuk",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_friend_08",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 오늘이 1년 중 밤이 제일 길대.\n이 긴 밤에 혼자 고민 붙잡고 있지 말고 일찍 자라. 고민은 해 뜨면 같이 하자. 전화는 언제든 해도 된다. 새벽이어도 받는다.",
+   "topic": "night",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_friend_09",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 동지 지나니까 진짜 한 해가 끝나 가는 게 실감 난다.\n올해 우리 둘 다 정신없이 살았지. 그래도 이렇게 연락할 친구 한 명 있는 게 올해 제일 잘한 일인 것 같다.\n연말에 얼굴 한번 보자. 이번엔 진짜로.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_friend_10",
+   "occasion": "dongji",
+   "relation": "friend",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 요즘 독감 유행이래. 동지 추위까지 겹쳤으니까 무리하지 말고, 회식 2차는 빠져라. 몸이 먼저다. 우리 나이엔 한번 아프면 오래간다. 따뜻한 물 많이 마시고, 꼭 챙겨.",
+   "topic": "health",
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_boss_01",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 오늘 동지라\n팥죽 사 왔습니다.\n따뜻하게 드세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_boss_02",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지 추위가\n매섭습니다.\n건강 유의하십시오.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_boss_03",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 연말 업무\n마무리까지\n곁에서 돕겠습니다.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_boss_04",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 겨울밤,\n가족분들과\n따뜻하게 보내세요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_boss_05",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 지나면\n해가 길어진답니다.\n내년도 잘 부탁드려요.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_boss_06",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 동지를 맞아 인사드립니다.\n연말 결산으로 바쁘신 와중에도 팀원들 퇴근부터 챙겨 주셔서 감사합니다. 남은 업무는 저희가 꼼꼼히 마무리하겠습니다. 오늘은 따뜻한 팥죽 드시고 일찍 들어가십시오.",
+   "topic": "work",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_boss_07",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 팀장님, 오늘 동지라 추위가 유난하네요.\n요즘 감기 기운 있으시다고 하셨는데 무리하지 마시고, 오늘은 일찍 들어가서 쉬세요. 남은 자료는 제가 정리해 두겠습니다.",
+   "topic": "health",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_boss_08",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지 팥죽 한 그릇처럼\n따뜻한 연말\n보내십시오.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_boss_09",
+   "occasion": "dongji",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부장님, 오늘은 동지입니다.\n예부터 작은설이라 하여 이날부터 새해를 준비했다고 합니다. 돌아보면 올해 팀이 큰 고비를 여러 번 넘었는데, 그때마다 부장님께서 방향을 잡아 주셨기에 무사히 여기까지 올 수 있었습니다.\n남은 한 해 마무리도 차질 없이 하겠습니다. 긴 겨울 건강 잘 챙기시고, 가족분들과 따뜻한 연말 보내십시오.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_coworker_01",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 점심에\n팥죽 먹으러\n가요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_coworker_02",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위\n장난 아니에요.\n따뜻하게요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_coworker_03",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 연말 마감\n조금만 더\n힘내요.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_coworker_04",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 밤엔\n야근 말고\n푹 자요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_coworker_05",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 지나면\n올해도\n거의 끝이네요.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_coworker_06",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 탕비실에\n팥죽 사 뒀어요.\n하나 드세요.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_coworker_07",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 연말 정산에 결산까지 겹쳐서 요즘 정말 정신없죠.\n오늘 동지라고 팥죽 하나 책상에 올려 뒀어요. 따뜻할 때 먹고 힘내요. 이번 주만 버티면 우리도 좀 숨 돌릴 수 있어요.",
+   "topic": "work",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_coworker_08",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 요즘 사무실에 감기 도는 것 같아요. 오늘 동지라 더 춥다니까 퇴근길에 따뜻하게 입고, 집에 가면 바로 쉬어요. 내일 아프면 꼭 말하고요. 업무는 나눠서 하면 돼요.",
+   "topic": "health",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_coworker_09",
+   "occasion": "dongji",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 오늘이 동지래요.\n같이 일한 지 벌써 한 해가 다 됐네요. 처음엔 서로 어색했는데 이제는 점심 메뉴 고르는 것까지 손발이 척척 맞아요.\n밤이 제일 긴 날이니 오늘은 둘 다 정시 퇴근해요. 내년에도 잘 부탁해요.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_client_01",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지 추위에\n건강 유의하시고\n따뜻한 연말 되십시오.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_client_02",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지를 맞아\n올 한 해의 감사를\n마음 담아 전합니다.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_client_03",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 연말 결산으로\n바쁘신 줄 압니다.\n무리하지 마십시오.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_client_04",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 긴 겨울밤,\n가족분들과\n평안히 보내십시오.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_client_05",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 동지 팥죽처럼\n귀사에 액운은 가고\n복만 깃들길 바랍니다.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_client_06",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 동지를 맞아 인사드립니다.\n예부터 동지가 지나면 해가 다시 길어진다고 했습니다. 내년에는 귀사의 하루하루가 더 밝고 길어지기를 기원합니다. 따뜻한 연말 보내십시오.",
+   "topic": "newyear",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_client_07",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 어느덧 동지입니다.\n올 한 해 저희를 믿고 함께해 주셔서 진심으로 감사드립니다. 남은 납품 일정도 차질 없이 마무리하겠습니다. 건강한 연말 보내십시오.",
+   "topic": "work",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_client_08",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 대표님, 동지 추위가 매섭습니다.\n연말 행사와 결산으로 일정이 많으실 텐데 건강도 꼭 함께 챙기시길 바랍니다. 따뜻한 차 한 잔의 여유가 있는 연말 되십시오.",
+   "topic": "health",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_client_09",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "long",
+   "text": "{name} 동지를 맞아 감사의 인사를 드립니다.\n돌아보면 올해는 원자재와 물류 사정으로 쉽지 않은 해였습니다. 그 와중에도 귀사께서 일정을 함께 조율해 주시고 저희 사정을 헤아려 주셨기에 한 해를 무사히 마무리할 수 있었습니다.\n예부터 동지는 묵은 것을 보내고 새해를 맞는 날이라고 했습니다. 올해의 어려움은 여기서 보내고, 내년에는 더 좋은 소식으로 찾아뵙겠습니다.\n가족분들과 따뜻한 겨울 보내십시오.",
+   "topic": "warm",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_client_10",
+   "occasion": "dongji",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 작은 정성으로\n팥죽 세트를\n보내 드렸습니다.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_kids_teacher_01",
+   "occasion": "dongji",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위에\n감기 조심하시고\n따뜻하게 지내세요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_kids_teacher_02",
+   "occasion": "dongji",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 올 한 해 우리 아이\n따뜻하게 품어 주셔서\n감사합니다.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_kids_teacher_03",
+   "occasion": "dongji",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 오늘 동지라 아이가 학교에서 팥죽 이야기를 듣고 와서 집에서 같이 끓여 먹었어요.\n이런 이야기까지 챙겨 가르쳐 주셔서 감사합니다. 남은 겨울 건강하세요.",
+   "topic": "patjuk",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_kids_teacher_04",
+   "occasion": "dongji",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 지나면\n방학이네요.\n한 해 정말 고생 많으셨어요.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_acquaintance_01",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모임 식구들\n오늘 팥죽 한 그릇씩\n꼭 챙겨 드세요.",
+   "topic": "patjuk",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_acquaintance_02",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 추위가\n매서워요. 다들\n감기 조심하세요.",
+   "topic": "health",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_acquaintance_03",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 제일 긴 밤이래요.\n따뜻한 차 한잔하며\n편히 쉬세요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_acquaintance_04",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 동지 지나면\n금방 새해네요.\n올해 고마웠어요.",
+   "topic": "newyear",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ph_dongji_acquaintance_05",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 겨울도\n좋은 사람들 덕분에\n따뜻해요.",
+   "topic": "warm",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 5
+  },
+  {
+   "id": "ph_dongji_acquaintance_06",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이들이랑\n새알심 빚으며\n즐거운 동지 보내세요.",
+   "topic": "family",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 6
+  },
+  {
+   "id": "ph_dongji_acquaintance_07",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 오늘 동지라 동네 죽집에 팥죽 사러 갔다가 줄이 너무 길어서 그냥 집에서 끓였어요.\n의외로 맛있게 돼서 단톡방에 자랑하러 왔어요. 다들 팥죽 드시고 따뜻한 저녁 보내세요.",
+   "topic": "patjuk",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_acquaintance_08",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 동지 지나고 한파가 온다고 하네요.\n등산 모임은 날 풀릴 때까지 쉬엄쉬엄 해요. 다들 건강하게 겨울 나고 봄에 산에서 만나요. 그때 정상에서 따뜻한 차 한잔해요.",
+   "topic": "health",
+   "order": 2
+  },
+  {
+   "id": "ph_dongji_acquaintance_09",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 동지라는 말 들으니 올해도 다 갔구나 싶네요.\n올 한 해 학부모 모임에서 서로 정보 나누고 아이들 함께 챙겨 주셔서 정말 든든했어요. 내년에도 잘 부탁드려요.",
+   "topic": "newyear",
+   "order": 3
+  },
+  {
+   "id": "ph_dongji_acquaintance_10",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "long",
+   "text": "{name} 여러분, 오늘이 동지예요.\n어릴 땐 동짓날이면 할머니가 팥죽을 쑤어 이웃집마다 한 그릇씩 돌리곤 했는데, 요즘은 그런 정을 나눌 일이 많지 않죠. 그래서 이 모임이 더 소중하게 느껴져요. 힘든 일 있으면 반찬 나르고, 좋은 일 있으면 같이 박수 쳐 주는 사이가 흔하지 않잖아요.\n올해도 정말 고마웠어요. 긴 겨울 다들 건강하게 나고, 새해에도 지금처럼 오래 함께해요.",
+   "topic": "warm",
+   "order": 1
+  },
+  {
+   "id": "ph_dongji_acquaintance_11",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 연말 모임 몰려도\n술은 조금만,\n다들 몸 챙기세요.",
+   "topic": "work",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 7
+  },
+  {
+   "id": "ph_dongji_acquaintance_12",
+   "occasion": "dongji",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 긴 겨울밤에\n보고 싶은 얼굴들이에요.\n연말에 꼭 봬요.",
+   "topic": "night",
+   "imageSub": [
+    "winter",
+    "tea"
+   ],
+   "order": 8
   },
   {
    "id": "ph_get_well_parents_01",
@@ -19137,6 +20566,1160 @@
    "length": "long",
    "text": "{name} 한 해 동안 정말 고마웠어요.\n올해는 나도 회사 일로 정신없어서 연락도 자주 못 했는데, 그래도 부모님 일이며 집안일이며 늘 먼저 챙겨 줘서 얼마나 든든했는지 몰라요. 어릴 때는 몰랐는데 나이가 들수록 형제가 있다는 게 큰 복이라는 걸 느껴요.\n새해에는 내가 더 많이 할게요. 우리 둘 다 건강하고, 가족 모두 웃을 일 많은 한 해 되길 바라요. 연말 따뜻하게 보내요.",
    "order": 2
+  }
+ ],
+ "zodiac": [
+  {
+   "id": "rat",
+   "name": "쥐띠",
+   "hanja": "子",
+   "years": [
+    1960,
+    1972,
+    1984,
+    1996,
+    2008,
+    2020
+   ],
+   "image": "부지런함·눈치 빠름·알뜰함",
+   "phrases": [
+    {
+     "id": "zd_rat_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 부지런한 쥐띠답게\n올해도 알차게\n복을 모으세요."
+    },
+    {
+     "id": "zd_rat_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 곳간에 곡식 쌓듯\n새해엔 좋은 일만\n차곡차곡 쌓이길."
+    },
+    {
+     "id": "zd_rat_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 눈치 빠르고 정 많은\n우리 쥐띠 생일,\n진심으로 축하해요."
+    },
+    {
+     "id": "zd_rat_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 먼저 움직이시는\n부지런함을 본받겠습니다.\n강건하십시오."
+    },
+    {
+     "id": "zd_rat_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 쥐띠는 원래\n잘 사는 띠래.\n올해 대박 나자."
+    },
+    {
+     "id": "zd_rat_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 작고 빠른 쥐처럼\n올해도 쏙쏙\n기회 잡아라. 생일 축하해."
+    },
+    {
+     "id": "zd_rat_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 열심히 모은 만큼\n넉넉히 쓰고\n마음껏 쉬는 해 되세요."
+    },
+    {
+     "id": "zd_rat_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 집 쥐띠 아가,\n올해도 건강하게\n쑥쑥 자라."
+    }
+   ]
+  },
+  {
+   "id": "ox",
+   "name": "소띠",
+   "hanja": "丑",
+   "years": [
+    1961,
+    1973,
+    1985,
+    1997,
+    2009,
+    2021
+   ],
+   "image": "성실함·우직함·묵묵함",
+   "phrases": [
+    {
+     "id": "zd_ox_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 묵묵히 걸어온 길이\n올해는 넉넉한\n열매로 돌아오길."
+    },
+    {
+     "id": "zd_ox_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 늘 우직하게\n가족을 지켜 주셔서\n감사해요. 복 받으세요."
+    },
+    {
+     "id": "zd_ox_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 성실한 소띠 생일,\n오늘만큼은 일 말고\n푹 쉬세요."
+    },
+    {
+     "id": "zd_ox_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 한결같은 성실함에\n늘 존경을 드립니다.\n새해 강건하십시오."
+    },
+    {
+     "id": "zd_ox_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 소처럼 일만 하지 말고\n올해는 좀\n놀면서 살자."
+    },
+    {
+     "id": "zd_ox_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 느려도 꾸준한 게\n제일 무섭다.\n생일 축하해, 소띠야."
+    },
+    {
+     "id": "zd_ox_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 짊어진 짐\n조금 내려놓고\n가볍게 걸으세요."
+    },
+    {
+     "id": "zd_ox_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 집 소띠 꼬마,\n밥 잘 먹고\n튼튼하게 자라자."
+    }
+   ]
+  },
+  {
+   "id": "tiger",
+   "name": "범띠",
+   "hanja": "寅",
+   "years": [
+    1962,
+    1974,
+    1986,
+    1998,
+    2010,
+    2022
+   ],
+   "image": "용기·추진력·당당함",
+   "phrases": [
+    {
+     "id": "zd_tiger_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 범띠의 당당함으로\n새해 계획 모두\n힘차게 이루세요."
+    },
+    {
+     "id": "zd_tiger_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해도 호랑이처럼\n씩씩하게, 그러나\n아프지 말고요."
+    },
+    {
+     "id": "zd_tiger_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 용감한 범띠 생일\n축하해요. 하고 싶은 일\n겁내지 마세요."
+    },
+    {
+     "id": "zd_tiger_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 앞장서 주시는\n든든함에 감사드립니다.\n새해 복 많이 받으십시오."
+    },
+    {
+     "id": "zd_tiger_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 호랑이 기운\n아직 남았지?\n올해도 밀고 가자."
+    },
+    {
+     "id": "zd_tiger_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 어흥 한 번 하고\n촛불 끄자.\n범띠 생일 축하해."
+    },
+    {
+     "id": "zd_tiger_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 앞만 보지 말고\n가끔 쉬어 가며\n멀리 가세요."
+    },
+    {
+     "id": "zd_tiger_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 아기 호랑이야,\n올해도 씩씩하게\n유치원 잘 다니자."
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "name": "토끼띠",
+   "hanja": "卯",
+   "years": [
+    1963,
+    1975,
+    1987,
+    1999,
+    2011,
+    2023
+   ],
+   "image": "다정함·영리함·재치",
+   "phrases": [
+    {
+     "id": "zd_rabbit_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 토끼처럼 가볍게\n좋은 일 쪽으로\n껑충 뛰는 해 되세요."
+    },
+    {
+     "id": "zd_rabbit_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 다정한 토끼띠 덕분에\n주변이 늘\n따뜻해요. 복 받으세요."
+    },
+    {
+     "id": "zd_rabbit_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 재치 있는 토끼띠\n생일 축하해요.\n오늘 많이 웃으세요."
+    },
+    {
+     "id": "zd_rabbit_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 세심하게\n살펴 주셔서 감사합니다.\n평안한 한 해 되십시오."
+    },
+    {
+     "id": "zd_rabbit_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 올해는 우리\n토끼처럼 높이\n깡충 뛰어올라 보자."
+    },
+    {
+     "id": "zd_rabbit_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 귀 쫑긋 세우고\n좋은 소식만 들어라.\n생일 축하해."
+    },
+    {
+     "id": "zd_rabbit_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 보름달 속 토끼처럼\n넉넉하고 둥근\n한 해 보내세요."
+    },
+    {
+     "id": "zd_rabbit_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 아기 토끼,\n올해도 깡충깡충\n건강하게 크자."
+    }
+   ]
+  },
+  {
+   "id": "dragon",
+   "name": "용띠",
+   "hanja": "辰",
+   "years": [
+    1964,
+    1976,
+    1988,
+    2000,
+    2012,
+    2024
+   ],
+   "image": "기개·꿈·큰 뜻",
+   "phrases": [
+    {
+     "id": "zd_dragon_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 용이 하늘로 오르듯\n올해 품은 꿈이\n높이 날아오르길."
+    },
+    {
+     "id": "zd_dragon_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 큰 꿈 품은\n용띠의 새해를\n힘껏 응원해요."
+    },
+    {
+     "id": "zd_dragon_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 기운 넘치는\n용띠 생일 축하해요.\n올해도 멋지게 가요."
+    },
+    {
+     "id": "zd_dragon_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 큰 그림을\n보여 주셔서 감사합니다.\n새해 더 크게 이루십시오."
+    },
+    {
+     "id": "zd_dragon_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 용띠는\n올해도 승천이다.\n복 많이 받아."
+    },
+    {
+     "id": "zd_dragon_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 여의주는 못 줘도\n케이크는 줄게.\n용띠 생일 축하해."
+    },
+    {
+     "id": "zd_dragon_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 구름 뒤에도\n늘 해는 있어요.\n올해 꼭 빛 보세요."
+    },
+    {
+     "id": "zd_dragon_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 꼬마 용아,\n올해도 꿈 크게\n꾸면서 자라자."
+    }
+   ]
+  },
+  {
+   "id": "snake",
+   "name": "뱀띠",
+   "hanja": "巳",
+   "years": [
+    1965,
+    1977,
+    1989,
+    2001,
+    2013,
+    2025
+   ],
+   "image": "지혜·침착함·새 출발(허물 벗기)",
+   "phrases": [
+    {
+     "id": "zd_snake_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 묵은 허물 벗듯\n걱정은 털어 내고\n새롭게 시작하세요."
+    },
+    {
+     "id": "zd_snake_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 지혜로운 뱀띠답게\n올해도 차분히\n좋은 길 찾으세요."
+    },
+    {
+     "id": "zd_snake_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 침착하고 속 깊은\n뱀띠 생일 축하해요.\n늘 고마워요."
+    },
+    {
+     "id": "zd_snake_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 지혜롭게\n이끌어 주셔서 감사합니다.\n새해 강녕하십시오."
+    },
+    {
+     "id": "zd_snake_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 뱀띠는\n조용히 다 이룬다.\n올해도 그렇게 가자."
+    },
+    {
+     "id": "zd_snake_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 한 해 묵은 껍질\n오늘 싹 벗고\n새로 시작해. 축하해."
+    },
+    {
+     "id": "zd_snake_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 서두르지 않아도\n원하는 곳에 닿는\n한 해 되시길 바라요."
+    },
+    {
+     "id": "zd_snake_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 집 막내 뱀띠,\n올해도 똑똑하게\n건강하게 크자."
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "name": "말띠",
+   "hanja": "午",
+   "years": [
+    1966,
+    1978,
+    1990,
+    2002,
+    2014,
+    2026
+   ],
+   "image": "활력·자유·달리는 기운",
+   "phrases": [
+    {
+     "id": "zd_horse_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 말이 들판을 달리듯\n올해 하시는 일\n시원하게 풀리길."
+    },
+    {
+     "id": "zd_horse_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 활기찬 말띠 덕분에\n우리 집이 늘\n환해요. 복 받으세요."
+    },
+    {
+     "id": "zd_horse_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 에너지 넘치는\n말띠 생일 축하해요.\n오늘은 쉬어 가요."
+    },
+    {
+     "id": "zd_horse_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 앞서 달려 주셔서\n든든했습니다.\n새해 건승하십시오."
+    },
+    {
+     "id": "zd_horse_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 달리는 말에\n채찍질은 그만.\n올해는 좀 쉬어."
+    },
+    {
+     "id": "zd_horse_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 말띠답게\n오늘은 신나게\n달려라. 생일 축하해."
+    },
+    {
+     "id": "zd_horse_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 멀리\n여행도 다니시며\n바람처럼 자유롭게 지내세요."
+    },
+    {
+     "id": "zd_horse_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 아기 망아지야,\n올해도 신나게\n뛰어놀며 크자."
+    }
+   ]
+  },
+  {
+   "id": "goat",
+   "name": "양띠",
+   "hanja": "未",
+   "years": [
+    1967,
+    1979,
+    1991,
+    2003,
+    2015,
+    2027
+   ],
+   "image": "온화함·배려·평화 (2027 정미년 양띠 해)",
+   "phrases": [
+    {
+     "id": "zd_goat_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 양띠 해를 맞은\n양띠께 두 배의 복을\n보내 드려요."
+    },
+    {
+     "id": "zd_goat_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 온화한 양띠처럼\n올해는 마음 편한 일만\n가득하세요."
+    },
+    {
+     "id": "zd_goat_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 늘 남 먼저 챙기는\n양띠 생일이에요.\n오늘은 본인 먼저요."
+    },
+    {
+     "id": "zd_goat_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 정미년 자기 띠 해를\n진심으로 축하드립니다.\n만사형통하십시오."
+    },
+    {
+     "id": "zd_goat_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 올해 네 띠 해다.\n복이 줄 서서\n기다린다."
+    },
+    {
+     "id": "zd_goat_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 순한 양 같은\n내 친구 생일 축하해.\n오늘은 큰소리 좀 쳐."
+    },
+    {
+     "id": "zd_goat_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 푸른 들판의 양처럼\n넉넉하고 평화로운\n한 해 보내세요."
+    },
+    {
+     "id": "zd_goat_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 자기 띠 해에\n태어난 우리 아가,\n첫 설 축하해."
+    }
+   ]
+  },
+  {
+   "id": "monkey",
+   "name": "원숭이띠",
+   "hanja": "申",
+   "years": [
+    1968,
+    1980,
+    1992,
+    2004,
+    2016,
+    2028
+   ],
+   "image": "재주·유머·영리함",
+   "phrases": [
+    {
+     "id": "zd_monkey_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 재주 많은 원숭이띠,\n올해는 그 재주\n마음껏 펼치세요."
+    },
+    {
+     "id": "zd_monkey_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 늘 분위기 살리는\n웃음 덕분에 고마웠어요.\n복 많이 받으세요."
+    },
+    {
+     "id": "zd_monkey_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 센스 넘치는\n원숭이띠 생일\n진심으로 축하해요."
+    },
+    {
+     "id": "zd_monkey_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 지혜로운 해법을\n주셔서 감사합니다.\n새해 건승하십시오."
+    },
+    {
+     "id": "zd_monkey_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 나무에서 떨어져도\n다시 오르는 게\n원숭이띠다. 파이팅."
+    },
+    {
+     "id": "zd_monkey_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 바나나 한 송이\n대신 케이크다.\n생일 축하해."
+    },
+    {
+     "id": "zd_monkey_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 가지마다\n좋은 열매\n주렁주렁 열리길 바라요."
+    },
+    {
+     "id": "zd_monkey_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 장난꾸러기 원숭이야,\n올해도 신나게\n웃으며 크자."
+    }
+   ]
+  },
+  {
+   "id": "rooster",
+   "name": "닭띠",
+   "hanja": "酉",
+   "years": [
+    1969,
+    1981,
+    1993,
+    2005,
+    2017,
+    2029
+   ],
+   "image": "부지런함·새벽·시작",
+   "phrases": [
+    {
+     "id": "zd_rooster_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 새벽을 여는 닭처럼\n올해 첫 소식은\n좋은 소식이길."
+    },
+    {
+     "id": "zd_rooster_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 늘 제일 먼저 일어나는\n부지런함, 올해는\n복으로 돌아오길."
+    },
+    {
+     "id": "zd_rooster_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 꼼꼼한 닭띠 생일\n축하해요. 오늘은\n늦잠도 괜찮아요."
+    },
+    {
+     "id": "zd_rooster_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 한결같이 아침을 여시는\n모습 본받겠습니다.\n강건하십시오."
+    },
+    {
+     "id": "zd_rooster_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 닭띠라고\n새벽마다 일어나지 말고\n올해는 좀 자."
+    },
+    {
+     "id": "zd_rooster_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 꼬끼오 하고\n축하 인사 보낸다.\n생일 축하해."
+    },
+    {
+     "id": "zd_rooster_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 울음 대신\n웃음소리로\n아침을 여세요."
+    },
+    {
+     "id": "zd_rooster_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 병아리,\n올해도 삐약삐약\n건강하게 크자."
+    }
+   ]
+  },
+  {
+   "id": "dog",
+   "name": "개띠",
+   "hanja": "戌",
+   "years": [
+    1970,
+    1982,
+    1994,
+    2006,
+    2018,
+    2030
+   ],
+   "image": "의리·충직함·정",
+   "phrases": [
+    {
+     "id": "zd_dog_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 의리 있는 개띠 덕분에\n늘 든든했어요.\n새해 복 많이 받으세요."
+    },
+    {
+     "id": "zd_dog_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 한결같은 마음처럼\n올해도 좋은 사람들과\n함께하세요."
+    },
+    {
+     "id": "zd_dog_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 정 많은 개띠 생일,\n받은 만큼 오늘은\n많이 받으세요."
+    },
+    {
+     "id": "zd_dog_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 변함없이\n곁을 지켜 주셔서 감사합니다.\n평안하십시오."
+    },
+    {
+     "id": "zd_dog_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 개띠는\n의리로 산다.\n올해도 같이 가자."
+    },
+    {
+     "id": "zd_dog_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 꼬리 흔들며\n축하한다.\n생일 축하해, 개띠야."
+    },
+    {
+     "id": "zd_dog_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 올해는 좋은 일이\n먼저 꼬리 치며\n찾아오길 바라요."
+    },
+    {
+     "id": "zd_dog_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 강아지띠 아가,\n올해도 꼬물꼬물\n건강하게 크자."
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "name": "돼지띠",
+   "hanja": "亥",
+   "years": [
+    1971,
+    1983,
+    1995,
+    2007,
+    2019,
+    2031
+   ],
+   "image": "복·넉넉함·재물",
+   "phrases": [
+    {
+     "id": "zd_pig_01",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 복을 부르는 돼지띠,\n올해는 그 복이\n두 배로 오길."
+    },
+    {
+     "id": "zd_pig_02",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 넉넉한 마음만큼\n곳간도 넉넉한\n한 해 되세요."
+    },
+    {
+     "id": "zd_pig_03",
+     "use": [
+      "birthday"
+     ],
+     "tone": "polite",
+     "mood": "warm",
+     "text": "{name} 복덩이 돼지띠\n생일 축하해요.\n오늘 맛있는 거 드세요."
+    },
+    {
+     "id": "zd_pig_04",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "formal",
+     "mood": "respectful",
+     "text": "{name} 늘 너그럽게 품어\n주셔서 감사합니다.\n새해 복 가득하십시오."
+    },
+    {
+     "id": "zd_pig_05",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 돼지띠는\n원래 복 많다.\n올해 로또 가자."
+    },
+    {
+     "id": "zd_pig_06",
+     "use": [
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 오늘은 다이어트\n잊고 실컷 먹어.\n생일 축하해."
+    },
+    {
+     "id": "zd_pig_07",
+     "use": [
+      "new_year",
+      "seollal"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 올해는 돼지 저금통처럼\n좋은 일이\n묵직하게 차오르길."
+    },
+    {
+     "id": "zd_pig_08",
+     "use": [
+      "new_year",
+      "seollal",
+      "birthday"
+     ],
+     "tone": "casual",
+     "mood": "friendly",
+     "text": "{name} 우리 복덩이 아가,\n올해도 잘 먹고\n잘 자고 잘 크자."
+    }
+   ]
   }
  ],
  "sayings": [
