@@ -454,7 +454,41 @@
    "group": "family_event",
    "category": "family",
    "calendarKey": null,
-   "textOnly": true
+   "textOnly": true,
+   "topics": [
+    {
+     "id": "formal",
+     "name": "삼가 조의"
+    },
+    {
+     "id": "comfort",
+     "name": "깊은 위로"
+    },
+    {
+     "id": "absent",
+     "name": "찾아가지 못할 때"
+    },
+    {
+     "id": "memory",
+     "name": "고인을 기억하며"
+    },
+    {
+     "id": "care",
+     "name": "몸 상하지 않게"
+    },
+    {
+     "id": "help",
+     "name": "도울 일이 있으면"
+    },
+    {
+     "id": "faith",
+     "name": "하늘나라·평안"
+    },
+    {
+     "id": "after",
+     "name": "장례 후 안부"
+    }
+   ]
   },
   {
    "id": "condolence_reply",
@@ -1525,6 +1559,11 @@
    "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
   },
   {
+   "occasion": "condolence",
+   "relation": "kids_teacher",
+   "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
+  },
+  {
    "occasion": "get_well",
    "relation": "kids_teacher",
    "text": "선생님께는 근무 시간(평일 낮)에 보내고, 밤늦게·주말에는 피하세요."
@@ -1736,6 +1775,21 @@
   },
   {
    "occasion": "condolence",
+   "relation": "parents",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "wife_parents",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
    "relation": "siblings",
    "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
   },
@@ -1761,11 +1815,41 @@
   },
   {
    "occasion": "condolence",
+   "relation": "kids_teacher",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
    "relation": "acquaintance",
    "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
   },
   {
    "occasion": "condolence",
+   "relation": "spouse",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "children",
+   "text": "조문 문자에는 이모티콘·느낌표를 쓰지 않고, 돌아가신 이유는 묻지 않습니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "parents",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "wife_parents",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
    "relation": "siblings",
    "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
   },
@@ -1791,11 +1875,41 @@
   },
   {
    "occasion": "condolence",
+   "relation": "kids_teacher",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
    "relation": "acquaintance",
    "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
   },
   {
    "occasion": "condolence",
+   "relation": "spouse",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "children",
+   "text": "'명복을 빕니다'는 불교에서 온 말이에요. 종교를 모르면 '삼가 조의를 표합니다'가 무난해요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "parents",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "wife_parents",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
    "relation": "siblings",
    "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
   },
@@ -1821,8 +1935,38 @@
   },
   {
    "occasion": "condolence",
+   "relation": "kids_teacher",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
    "relation": "acquaintance",
    "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "spouse",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "children",
+   "text": "부의금 봉투 앞면에는 '부의(賻儀)'나 '근조(謹弔)'라고 쓰고, 뒷면에 이름을 씁니다."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "parents",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "wife_parents",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
   },
   {
    "occasion": "condolence",
@@ -1851,7 +1995,22 @@
   },
   {
    "occasion": "condolence",
+   "relation": "kids_teacher",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
+  },
+  {
+   "occasion": "condolence",
    "relation": "acquaintance",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "spouse",
+   "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
+  },
+  {
+   "occasion": "condolence",
+   "relation": "children",
    "text": "'호상'이라는 말은 유족 앞에서 하지 않는 것이 예의예요."
   },
   {
@@ -8913,483 +9072,14 @@
    "order": 3
   },
   {
-   "id": "ph_condolence_boss_01",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 슬픔에 깊은 위로를 드립니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_boss_02",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 부고를 듣고 마음이 무겁습니다.\n삼가 조의를 표합니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_boss_03",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 직접 조문하지 못해 죄송합니다.\n삼가 고인의 명복을 빕니다.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_boss_04",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 깊은 애도를 표합니다.\n업무는 염려 마시고\n고인을 잘 모시길 바랍니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_boss_05",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 삼가 조의를 표합니다.\n마음 깊이 위로를 전합니다.",
-   "order": 6
-  },
-  {
-   "id": "ph_condolence_boss_06",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 얼마나 상심이 크십니까.\n삼가 위로의 말씀을 드립니다.",
-   "order": 7
-  },
-  {
-   "id": "ph_condolence_boss_07",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 업무는 염려 마시고\n고인을 잘 모시길 바랍니다.",
-   "order": 8
-  },
-  {
-   "id": "ph_condolence_boss_08",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 깊은 위로를 드립니다.\n경황없으시겠지만\n몸 잘 챙기세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_boss_09",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 부고에 팀원 모두 마음이 무겁습니다. 업무는 저희가 잘 챙기고 있으니 아무 염려 마시고 고인을 편히 모시는 데만 마음 쓰시길 바랍니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_boss_10",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 삼가 조의를 표합니다.\n평소 부친에 대한 이야기를 하실 때마다 깊은 존경이 느껴졌기에 그 슬픔이 얼마나 크실지 감히 짐작조차 어렵습니다. 부디 마음 잘 추스르시길 바랍니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_boss_11",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 부고를 듣고 마음이 무겁습니다.\n직접 찾아뵙고 위로를 드려야 하나 부득이한 사정으로 글로 먼저 인사드립니다. 삼가 고인의 명복을 빌며 유가족분들께 깊은 위로를 전합니다.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_boss_12",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 깊은 위로를 드립니다.\n경황없으실 텐데 끼니 거르지 마시고 몸 상하지 않게 챙기세요. 회사 일은 저희가 잘 정리해 두겠습니다. 삼가 고인의 명복을 빕니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_boss_13",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 모친상의 비보를 접하고 깊은 슬픔을 느낍니다.\n늘 강인하신 모습만 뵈어 왔기에 지금 겪고 계실 아픔이 더 크게 느껴집니다. 삼가 고인의 명복을 빕니다. 장례 잘 치르시길 바랍니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_boss_14",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 부고를 듣고 한동안 아무 말도 할 수 없었습니다. 평소 회의 중에도 가끔 어머님 이야기를 하시며 웃으시던 모습이 떠올라 마음이 더욱 무겁습니다. 그 따뜻한 미소가 어디에서 왔는지 알 것 같았습니다.\n지금은 어떤 말씀도 위로가 되기 어려우시리라 생각합니다. 업무는 팀원들이 나누어 차질 없이 챙기고 있으니 아무 염려 마시고 고인을 편히 보내 드리는 데에만 마음을 쓰시길 바랍니다. 깊은 위로를 전합니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_boss_15",
-   "occasion": "condolence",
-   "relation": "boss",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 부친상의 비보를 접하고 깊은 애도를 표합니다.\n오랜 시간 투병하신 부친 곁을 지키시느라 회사 일과 병행하며 얼마나 힘드셨을지, 저희는 미처 다 헤아리지 못했던 것 같아 죄송한 마음입니다. 그 와중에도 늘 팀을 먼저 챙기셨던 모습이 떠오릅니다.\n이제는 아무것도 염려하지 마시고 고인을 잘 모시는 데에만 집중하십시오. 장례를 마치신 뒤에도 충분히 쉬신 다음 복귀하셔도 괜찮습니다. 삼가 고인의 명복을 빌며, 유가족분들께도 깊은 위로를 전합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_coworker_01",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n얼마나 마음이 아프실지요. 깊은 위로를 전합니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_coworker_02",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 회사 일은 걱정 말고 잘 모셔요.\n삼가 조의를 표합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_coworker_03",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 경황없을 텐데 끼니 거르지 마세요.\n고인의 명복을 빕니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_coworker_04",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 깊은 위로를 전해요.\n일은 걱정 말고\n잘 모시고 와요.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_coworker_05",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 무슨 말을 해야 할지\n모르겠어요. 곁에 있을게요.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_coworker_06",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 일 걱정은 말고\n잘 모셔요.\n깊은 위로를 전해요.",
-   "order": 6
-  },
-  {
-   "id": "ph_condolence_coworker_07",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "short",
-   "text": "{name} 소식 들었어.\n곧 갈게.\n끼니는 꼭 챙겨.",
-   "order": 9
-  },
-  {
-   "id": "ph_condolence_coworker_08",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 삼가 조의를 표합니다.\n몸 상하지 않게 챙겨요.",
-   "order": 7
-  },
-  {
-   "id": "ph_condolence_coworker_09",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 마음이 많이 아프네요.\n깊은 위로를 보내요.",
-   "order": 8
-  },
-  {
-   "id": "ph_condolence_coworker_10",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 갑작스러운 소식에 마음이 무거워요.\n하던 일은 제가 이어서 챙기고 있으니 아무 걱정 말고 고인을 잘 모셔요. 경황없겠지만 끼니는 꼭 챙겨요. 깊은 위로를 전해요.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_coworker_11",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n바로 달려가고 싶지만 오늘은 사정이 있어 내일 찾아갈게요. 그 전에 필요한 거 있으면 언제든 연락해요. 마음 잘 추스르길 바라요.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_coworker_12",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 소식 듣고 한참 아무것도 못 했어.\n무슨 말을 해도 위로가 안 될 거 알아. 그냥 옆에 있을게. 회사 일은 내가 다 정리해 놓을 테니까 아무 생각 말고 잘 보내 드려.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_coworker_13",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 깊은 위로를 전해요.\n지난번에 어머님 건강이 안 좋으시다고 걱정하던 모습이 떠올라서 마음이 더 아파요. 그동안 정말 애 많이 썼어요. 장례 잘 치르고 와요.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_coworker_14",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 부고 듣고 팀 사람들 모두 마음이 무거워요.\n조문은 다 같이 오늘 저녁에 갈게요. 일은 하나도 신경 쓰지 말아요. 복귀도 서두르지 말고 충분히 쉬고 와요. 삼가 조의를 표합니다.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_coworker_15",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 소식을 듣고 한동안 아무 일도 손에 잡히지 않았어요. 얼마 전까지만 해도 주말에 아버님 모시고 낚시 다녀왔다며 사진을 보여 주던 모습이 떠올라 마음이 더 아파요.\n지금은 어떤 말도 위로가 되지 않을 거라는 거 알아요. 그래서 그냥 곁에 있겠다는 말만 하고 싶어요. 하던 일은 팀원들이랑 나눠서 잘 챙기고 있으니 아무 걱정 말고 아버님 잘 보내 드려요. 몸 상하지 않게 꼭 챙기고요.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_coworker_16",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "casual",
-   "mood": "friendly",
-   "length": "long",
-   "text": "{name} 소식 듣고 바로 연락하고 싶었는데 무슨 말을 해야 할지 몰라서 한참 망설였어.\n입사하고 처음 힘들 때 네가 어머님이 싸 주신 반찬을 나눠 주던 거 아직도 기억나. 그 반찬 맛이 아직도 생생한데, 이렇게 갑자기 떠나셨다니 믿기지가 않는다.\n지금은 아무 생각 하지 말고 어머님 곁에만 있어. 회사 일은 내가 다 챙길게. 장례 끝나고도 마음 정리될 때까지 충분히 쉬고 와. 언제든 이야기하고 싶으면 연락해. 늦은 밤이어도 괜찮아.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_coworker_17",
-   "occasion": "condolence",
-   "relation": "coworker",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 깊은 위로를 전해요.\n오랫동안 간병하면서 회사 일까지 놓지 않으려고 애쓰던 모습을 옆에서 지켜봤기에 지금 얼마나 마음이 무너질지 조금은 짐작이 가요. 그 시간 동안 정말 최선을 다했어요. 누구보다 잘 모셨다는 거, 어머님도 분명히 아실 거예요.\n이제는 스스로를 탓하지 말고 마음껏 슬퍼해도 괜찮아요. 일은 하나도 걱정하지 말아요. 장례 잘 치르고, 복귀는 마음이 준비될 때 해요. 그때까지 제가 자리 잘 지키고 있을게요.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_client_01",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n유가족분들께 깊은 위로를 드립니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_client_02",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 부고 소식에 마음이 무겁습니다.\n삼가 조의를 표합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_client_03",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 직접 찾아뵙지 못해 글로 대신합니다.\n깊은 애도를 표합니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_client_04",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 삼가 조의를 표합니다.\n유가족분들께\n깊은 위로를 드립니다.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_client_05",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 깊은 애도의 뜻을\n전합니다. 부디 마음\n잘 추스르시길 바랍니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_client_06",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 슬픔을 함께 나눕니다.\n삼가 고인의 명복을 빕니다.",
-   "order": 6
-  },
-  {
-   "id": "ph_condolence_client_07",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 유가족분들께\n깊은 위로를 드립니다.\n삼가 조의를 표합니다.",
-   "order": 7
-  },
-  {
-   "id": "ph_condolence_client_08",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 황망한 소식에\n위로의 말씀을 드립니다.\n삼가 고인의 명복을 빕니다.",
-   "order": 8
-  },
-  {
-   "id": "ph_condolence_client_09",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 비보를 접하고 저희 모두 마음이 무겁습니다. 진행 중인 일정은 저희가 조정해 두겠으니 아무 염려 마시고 고인을 잘 모시길 바랍니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_client_10",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 부고를 듣고 깊은 슬픔을 느낍니다.\n직접 찾아뵙고 위로를 드려야 하나 거리가 멀어 글로 먼저 조의를 전합니다. 유가족분들께도 깊은 위로의 말씀을 드립니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_client_11",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 삼가 조의를 표합니다.\n그동안 함께 일하며 많은 배려를 받았기에 이번 소식이 더욱 마음 아프게 다가옵니다. 부디 마음 잘 추스르시고 건강 잘 챙기시길 바랍니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_client_12",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 깊은 위로를 드립니다.\n경황없으실 텐데 일정은 전혀 신경 쓰지 않으셔도 됩니다. 고인을 편히 보내 드리는 데에만 마음 쓰시길 바랍니다. 삼가 고인의 명복을 빕니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_client_13",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "medium",
-   "text": "{name} 모친상의 비보를 접하고 깊은 애도를 표합니다.\n저희 회사 임직원 모두 마음을 모아 위로의 말씀을 드립니다. 부디 슬픔을 잘 이겨 내시길 바랍니다.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_client_14",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n갑작스러운 부고를 접하고 저희 모두 깊은 슬픔에 잠겼습니다. 그동안 여러 차례 함께 일하면서 가족 이야기를 하실 때마다 보여 주셨던 따뜻한 미소가 떠올라 마음이 더욱 무겁습니다.\n진행 중인 일은 담당자분과 협의하여 일정을 넉넉히 조정해 두겠습니다. 아무 염려 마시고 고인을 편히 보내 드리는 데에만 마음을 쓰시길 바랍니다. 유가족분들께도 깊은 위로의 말씀을 전해 주시기 바랍니다.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_client_15",
-   "occasion": "condolence",
-   "relation": "client",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "long",
-   "text": "{name} 부친상의 비보를 접하고 삼가 깊은 애도를 표합니다.\n멀리 있어 직접 찾아뵙고 위로를 드리지 못하는 송구한 마음을 이렇게 글로 대신합니다. 오랜 시간 함께 일해 오면서 늘 신뢰와 배려로 대해 주셨던 분이기에 이번 슬픔이 저희에게도 남의 일처럼 느껴지지 않습니다.\n지금은 어떤 말씀도 큰 위로가 되기 어려우시리라 생각합니다. 부디 몸과 마음을 잘 돌보시고, 장례를 무사히 마치시길 바랍니다. 마음이 정리되신 뒤 직접 찾아뵙고 인사드리겠습니다.",
-   "order": 2
-  },
-  {
    "id": "ph_condolence_friend_01",
    "occasion": "condolence",
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 소식 듣고 마음이 무겁다.\n삼가 고인의 명복을 빈다.",
+   "text": "{name} 갑작스러운 소식에\n무슨 말을 해야 할지\n모르겠다. 많이 힘들지.",
+   "topic": "comfort",
    "order": 1
   },
   {
@@ -9399,7 +9089,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 얼마나 힘드냐.\n무슨 말을 해야 할지 모르겠다. 곧 갈게.",
+   "text": "{name} 아버님의 명복을 빈다.\n지금 바로\n그쪽으로 가고 있다.",
+   "topic": "formal",
    "order": 2
   },
   {
@@ -9409,7 +9100,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 곁에 있을게.\n필요한 거 있으면 언제든 말해.",
+   "text": "{name} 밥은 꼭 챙겨 먹어라.\n상주가 쓰러지면\n안 된다.",
+   "topic": "care",
    "order": 3
   },
   {
@@ -9419,7 +9111,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 곁에 있을게.\n무슨 말을 해야 할지\n모르겠다. 곧 갈게.",
+   "text": "{name} 장례식장 일\n손 필요하면 말해라.\n접수든 뭐든 할게.",
+   "topic": "help",
    "order": 4
   },
   {
@@ -9429,7 +9122,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 소식 들었다.\n지금 갈게.\n조금만 버텨.",
+   "text": "{name} 해외에 있어서 바로 못 가 미안하다.\n마음은 그 자리에\n같이 있다.",
+   "topic": "absent",
    "order": 5
   },
   {
@@ -9439,7 +9133,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 무슨 말을 해야 할지\n모르겠다. 힘내라는 말은 안 할게.",
+   "text": "{name} 어머님이 해 주시던\n김치볶음밥이\n자꾸 생각난다.",
+   "topic": "memory",
    "order": 6
   },
   {
@@ -9449,7 +9144,8 @@
    "tone": "casual",
    "mood": "friendly",
    "length": "short",
-   "text": "{name} 밥은 꼭 챙겨 먹어.\n쓰러지면 안 된다.",
+   "text": "{name} 장례 치르느라\n고생 많았다.\n이제 좀 쉬어라.",
+   "topic": "after",
    "order": 7
   },
   {
@@ -9458,9 +9154,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "short",
-   "text": "{name} 필요한 거 있으면\n아무 때나 말해.",
-   "order": 8
+   "length": "medium",
+   "text": "{name} 부고 듣고 한참을 멍하니 있었다.\n너한테 아버님이 어떤 분이셨는지 잘 알아서 더 마음이 아프다. 지금은 아무 말도 위로가 안 되겠지만, 옆에 있을게. 오늘 저녁에 갈게.",
+   "topic": "comfort",
+   "order": 1
   },
   {
    "id": "ph_condolence_friend_09",
@@ -9468,9 +9165,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "short",
-   "text": "{name} 오늘 밤은\n내가 같이 있을게.",
-   "order": 9
+   "length": "medium",
+   "text": "{name} 어머님 소식 듣고 고등학교 때 너희 집에 놀러 가면 늘 과일 깎아 주시던 모습이 떠올랐다.\n우리 같은 말썽꾸러기들한테도 한 번도 싫은 내색 안 하셨지. 좋은 곳으로 가셨을 거다. 삼가 고인의 명복을 빈다.",
+   "topic": "memory",
+   "order": 2
   },
   {
    "id": "ph_condolence_friend_10",
@@ -9478,9 +9176,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 소식 듣고 한참 멍하니 있었다.\n무슨 말을 해도 위로가 안 될 거 안다. 그냥 옆에 있어 줄게. 오늘 저녁에 갈 테니까 그때까지 정신 놓지 말고 버텨.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 지방 출장 중이라 오늘은 못 가고 내일 아침 일찍 갈게.\n먼저 마음만 전한다. 많이 힘들 텐데 정신 놓지 말고 버텨라. 조의금은 계좌로 보냈다.",
+   "topic": "absent",
+   "order": 8
   },
   {
    "id": "ph_condolence_friend_11",
@@ -9488,9 +9187,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 삼가 고인의 명복을 빈다.\n어머님이 우리 어릴 때 너희 집 가면 늘 밥 차려 주시던 게 생각난다. 그 따뜻한 밥상이 아직도 기억나. 잘 보내 드려라. 내가 끝까지 같이 있을게.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 사흘 동안 거의 못 잤을 텐데 잠깐이라도 눈 붙여라.\n조문객 맞는 건 우리가 교대로 도울게. 네가 버텨야 어머님도 편히 가신다.",
+   "topic": "care",
+   "order": 9
   },
   {
    "id": "ph_condolence_friend_12",
@@ -9498,9 +9198,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 지금 출장 중이라 바로 못 가서 정말 미안하다.\n내일 아침 첫 비행기로 돌아가서 바로 갈게. 그 전에 필요한 거 있으면 아무 때나 전화해. 잠 못 자도 괜찮으니까.",
-   "order": 3
+   "length": "short",
+   "text": "{name} 발인까지 무사히 마쳤다고 들었다.\n이제부터가 더 허전하고 힘들 거다. 갑자기 생각나서 울컥할 때 혼자 있지 말고 연락해라. 언제든 받는다.",
+   "topic": "after",
+   "order": 10
   },
   {
    "id": "ph_condolence_friend_13",
@@ -9508,9 +9209,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 장례 치르느라 많이 힘들지?\n조문객 맞느라 제대로 쉬지도 못했을 텐데 몸 상하지 않게 꼭 챙겨라. 손님 받는 거나 정리하는 거 필요하면 말해. 내가 도울게.",
-   "order": 4
+   "length": "long",
+   "text": "{name} 친구야, 부고를 받고 한참 동안 휴대폰만 들여다봤다.\n네가 아버님 병간호하느라 몇 년을 얼마나 애썼는지 알기에 더 마음이 아프다. 주말마다 병원에서 밤을 새우고, 회사와 병원을 오가며 버티던 네 모습을 기억한다. 넌 정말 최선을 다했다. 그러니 스스로를 탓하지 마라.\n지금은 그냥 마음껏 슬퍼해도 된다. 장례 끝나고 허전해질 때쯤 내가 찾아갈게. 삼가 아버님의 명복을 빈다.",
+   "topic": "comfort",
+   "order": 1
   },
   {
    "id": "ph_condolence_friend_14",
@@ -9518,9 +9220,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "medium",
-   "text": "{name} 아버님 소식 들었다.\n지난번에 병원 다녀왔다고 할 때 괜찮다길래 그런 줄만 알았는데. 그동안 혼자 얼마나 마음 졸였을지 생각하니 마음이 아프다. 곧 갈게.",
-   "order": 5
+   "length": "short",
+   "text": "{name} 장례식장 가는 중이다.\n필요한 거 있으면 문자로 보내라. 오는 길에 사 갈게. 애들은 우리 집에서 봐도 된다.",
+   "topic": "help",
+   "order": 11
   },
   {
    "id": "ph_condolence_friend_15",
@@ -9528,9 +9231,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 소식 듣고 한동안 아무것도 손에 안 잡혔다.\n어릴 때 너희 집에 놀러 가면 아버님이 늘 우리한테 용돈 쥐여 주시면서 공부 열심히 하라고 하셨잖아. 그때는 쑥스러워서 인사도 제대로 못 했는데, 그게 이렇게 마음에 걸릴 줄 몰랐다.\n지금 네 마음이 어떨지 감히 짐작도 못 하겠다. 무슨 말을 해도 위로가 안 된다는 거 안다. 그래서 그냥 곁에 있을게. 장례 끝날 때까지 손님 맞는 거, 정리하는 거 다 같이 하자. 혼자 다 짊어지지 마라.",
-   "order": 1
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빈다.\n힘내라는 말 대신 곁에 있을게.",
+   "topic": "formal",
+   "order": 12
   },
   {
    "id": "ph_condolence_friend_16",
@@ -9538,9 +9242,10 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 삼가 고인의 명복을 빈다.\n어머님 편찮으시다는 얘기 듣고도 바쁘다는 핑계로 한 번도 찾아뵙지 못한 게 너무 죄송하고 후회된다. 대학 때 내가 자취하면서 힘들 때 반찬 보따리 싸서 보내 주시던 분인데. 그 고마움을 제대로 갚지도 못했네.\n너는 그동안 정말 최선을 다했어. 일하면서 주말마다 병원 다니던 거 다 안다. 그러니까 절대 스스로를 탓하지 마라. 지금은 마음껏 슬퍼해도 된다. 오늘 밤은 내가 같이 있을게.",
-   "order": 2
+   "length": "short",
+   "text": "{name} 어머님께서\n하늘나라에서 평안하시길\n기도할게.",
+   "topic": "faith",
+   "order": 13
   },
   {
    "id": "ph_condolence_friend_17",
@@ -9548,9 +9253,593 @@
    "relation": "friend",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 부고 문자 받고 한참을 그냥 보고만 있었다.\n너한테 어떤 말을 해야 할지 몇 번을 썼다 지웠다 했어. 결국 이 말밖에 못 하겠다. 많이 슬프지, 많이 힘들지. 지금은 그냥 그 마음 그대로 있어도 괜찮아.\n장례 치르는 동안은 정신이 없어서 오히려 버틸 수 있는데, 다 끝나고 나서 더 힘들다고 하더라. 그때도 내가 옆에 있을게. 한 달 뒤든 일 년 뒤든 생각나면 언제든 연락해라. 같이 밥 먹고 같이 이야기하자. 너는 혼자가 아니다.",
+   "length": "short",
+   "text": "{name} 사십구재\n잘 지냈는지 궁금했다.\n요즘은 좀 어떠냐.",
+   "topic": "after",
+   "order": 14
+  },
+  {
+   "id": "ph_condolence_coworker_01",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 위로를 전합니다.",
+   "topic": "formal",
+   "order": 9
+  },
+  {
+   "id": "ph_condolence_coworker_02",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 갑작스러운 소식에\n많이 놀랐어요.\n마음 깊이 위로드려요.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_coworker_03",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 업무는 제가\n다 챙길게요.\n아무 걱정 마세요.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_coworker_04",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 식사라도\n꼭 챙기세요.\n몸 상하지 않게요.",
+   "topic": "care",
    "order": 3
+  },
+  {
+   "id": "ph_condolence_coworker_05",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 직접 찾아뵙지 못해\n죄송해요. 마음으로\n함께하겠습니다.",
+   "topic": "absent",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_coworker_06",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장례 치르느라\n고생 많으셨어요.\n복귀는 천천히 하세요.",
+   "topic": "after",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_coworker_07",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 부고 소식 들었어요. 깊은 위로를 드립니다.\n진행하던 일은 제가 맡아서 정리해 둘게요. 회사 연락은 신경 쓰지 마시고 가족분들 곁에 계세요. 저녁에 팀원들과 조문 가겠습니다.",
+   "topic": "help",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_coworker_08",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님 소식을 듣고 마음이 무거웠어요.\n평소 어머님 이야기를 하실 때마다 얼굴이 밝아지셨던 게 기억나서 더 마음이 아파요. 삼가 고인의 명복을 빕니다.",
+   "topic": "comfort",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_coworker_09",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 육아휴직 중이라 바로 찾아뵙지 못해 정말 죄송해요.\n조의금은 팀을 통해 전달했어요. 마음만이라도 곁에 있겠습니다. 삼가 조의를 표합니다.",
+   "topic": "absent",
+   "order": 6
+  },
+  {
+   "id": "ph_condolence_coworker_10",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 복귀하신 첫날이라 아직 마음이 많이 힘드시죠.\n괜찮은 척 안 하셔도 돼요. 업무는 천천히 따라오셔도 되니 무리하지 마세요. 필요하면 언제든 말 걸어 주세요.",
+   "topic": "after",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_coworker_11",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 부친상에\n깊은 애도를\n표합니다.",
+   "topic": "formal",
+   "order": 10
+  },
+  {
+   "id": "ph_condolence_coworker_12",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장례식장에서 사흘 동안 거의 서 계셨다고 들었어요.\n지금은 슬픔이 더 크겠지만 몸도 꼭 챙기세요. 복귀하면 제가 점심 따뜻한 걸로 살게요.",
+   "topic": "care",
+   "order": 7
+  },
+  {
+   "id": "ph_condolence_coworker_13",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 고인께서\n하늘에서 평안히\n쉬시길 기도합니다.",
+   "topic": "faith",
+   "order": 11
+  },
+  {
+   "id": "ph_condolence_coworker_14",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 회사 행사 때\n뵈었던 아버님 웃음이\n아직 선합니다.",
+   "topic": "memory",
+   "order": 12
+  },
+  {
+   "id": "ph_condolence_coworker_15",
+   "occasion": "condolence",
+   "relation": "coworker",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장례식장\n접수 맡을 사람 필요하면\n저 불러 주세요.",
+   "topic": "help",
+   "order": 8
+  },
+  {
+   "id": "ph_condolence_boss_01",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 위로를 드립니다.",
+   "topic": "formal",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_boss_02",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 부고를 듣고\n마음이 무겁습니다.\n삼가 조의를 표합니다.",
+   "topic": "formal",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_boss_03",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 업무는 저희가\n빈틈없이 챙기겠습니다.\n염려 마십시오.",
+   "topic": "help",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_boss_04",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 상심이 크시겠지만\n건강 상하지 않도록\n살피시길 바랍니다.",
+   "topic": "care",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_boss_05",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 직접 조문드리지 못해\n송구합니다.\n마음으로 애도합니다.",
+   "topic": "absent",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_boss_06",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 팀장님, 모친상 소식에 깊은 슬픔을 느낍니다.\n늘 어머님 건강을 걱정하시던 모습을 기억하기에 더욱 마음이 아픕니다. 삼가 고인의 명복을 빌며, 저희 팀 모두 저녁에 조문드리겠습니다.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_boss_07",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부장님, 갑작스러운 부고에 놀라움과 슬픔을 금할 수 없습니다.\n진행 중인 업무는 팀에서 나누어 차질 없이 챙기고 있으니 회사 일은 잠시 내려놓으십시오. 장례 절차에 필요한 일이 있으시면 언제든 말씀해 주십시오.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_boss_08",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장례를 마치고 복귀하셨지만 마음은 아직 많이 무거우시리라 생각합니다.\n저희가 더 꼼꼼히 챙기겠습니다. 당분간은 무리하지 마시고 건강을 먼저 살피십시오.",
+   "topic": "after",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_boss_09",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 상무님, 부친상을 당하셨다는 소식을 해외 출장지에서 들었습니다.\n직접 찾아뵙고 조문드리지 못해 송구한 마음입니다. 귀국하는 대로 찾아뵙겠습니다. 삼가 고인의 명복을 빕니다.",
+   "topic": "absent",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_boss_10",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 본부장님, 깊은 애도를 표합니다.\n작년 가족 초청 행사 때 뵈었던 어머님께서 직원들 한 명 한 명에게 '우리 아들 잘 부탁한다'고 손을 잡아 주시던 모습이 지금도 생생합니다. 그 따뜻한 손을 기억하며 삼가 고인의 명복을 빕니다.",
+   "topic": "memory",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_boss_11",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 슬픔 속에서도\n평안을 찾으시길\n바랍니다.",
+   "topic": "comfort",
+   "order": 6
+  },
+  {
+   "id": "ph_condolence_boss_12",
+   "occasion": "condolence",
+   "relation": "boss",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 고인께서\n주님 품에서 영원한 안식을\n누리시길 기도합니다.",
+   "topic": "faith",
+   "order": 7
+  },
+  {
+   "id": "ph_condolence_client_01",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 애도를 표합니다.",
+   "topic": "formal",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_client_02",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 갑작스러운 부고를 접하고\n삼가 조의를\n표합니다.",
+   "topic": "formal",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_client_03",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 직접 찾아뵙지 못해\n송구합니다.\n마음으로 애도합니다.",
+   "topic": "absent",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_client_04",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 업무 일정은\n염려하지 마시고\n슬픔을 추스르십시오.",
+   "topic": "help",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_client_05",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 대표님, 부친상의 비보를 접하고 깊은 슬픔을 느낍니다.\n저희 임직원 모두 삼가 고인의 명복을 빌며, 유가족께 진심 어린 위로를 전합니다. 근조 화환을 보내 드렸습니다.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_client_06",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 부고 소식을 전해 듣고 삼가 조의를 표합니다.\n진행 중인 건은 실무진과 일정을 조정해 두었으니 염려 마시고 장례에 전념하십시오. 필요하신 부분이 있으면 언제든 말씀해 주십시오.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_client_07",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 회장님의 별세 소식에 깊은 애도를 표합니다.\n저희 회사가 처음 거래를 시작하던 날, 젊은 사업가였던 저에게 '정직하면 오래 간다'고 하시던 말씀을 지금도 마음에 새기고 있습니다. 한 시대를 일구신 분을 보내 드리는 마음이 무겁습니다.\n고인께서 남기신 뜻이 귀사와 유가족께 오래 이어지기를 바랍니다. 삼가 고인의 명복을 빕니다.",
+   "topic": "memory",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_client_08",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 상심이 크시겠지만\n부디 건강을\n잘 살피시기 바랍니다.",
+   "topic": "care",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_client_09",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "medium",
+   "text": "{name} 장례를 무사히 마치셨다는 소식을 들었습니다.\n아직 마음 추스르기 어려우시리라 생각합니다. 업무 복귀는 서두르지 않으셔도 됩니다. 다시 한번 깊은 위로를 드립니다.",
+   "topic": "after",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_client_10",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 해외 일정으로 직접 조문드리지 못하는 점 깊이 양해 구합니다.\n삼가 고인의 명복을 빌며, 귀국 후 찾아뵙고 인사드리겠습니다.",
+   "topic": "absent",
+   "order": 6
+  },
+  {
+   "id": "ph_condolence_client_11",
+   "occasion": "condolence",
+   "relation": "client",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 유가족 여러분께\n깊은 위로의 마음을\n전합니다.",
+   "topic": "comfort",
+   "order": 7
+  },
+  {
+   "id": "ph_condolence_acquaintance_01",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 위로를 드려요.",
+   "topic": "formal",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_acquaintance_02",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 갑작스러운 소식에\n마음이 아파요.\n얼마나 힘드세요.",
+   "topic": "comfort",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_acquaintance_03",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 직접 찾아뵙지 못해\n죄송해요. 마음으로\n함께하겠습니다.",
+   "topic": "absent",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_acquaintance_04",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아이들 등하원은\n저희가 챙길게요.\n걱정 마세요.",
+   "topic": "help",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_acquaintance_05",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 식사 꼭 챙기시고\n몸 상하지 않게\n조심하세요.",
+   "topic": "care",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_acquaintance_06",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장례 치르시느라\n고생 많으셨어요.\n천천히 추스르세요.",
+   "topic": "after",
+   "order": 6
+  },
+  {
+   "id": "ph_condolence_acquaintance_07",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 모임 때 뵈었던\n어머님 미소가\n아직 생생해요.",
+   "topic": "memory",
+   "order": 7
+  },
+  {
+   "id": "ph_condolence_acquaintance_08",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 부고 소식 듣고 마음이 너무 아팠어요.\n어머님 편찮으실 때 병원 오가시며 애쓰시던 모습을 알기에 더 마음이 무거워요. 삼가 고인의 명복을 빌어요. 저녁에 모임 식구들과 함께 갈게요.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_acquaintance_09",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장례 기간 동안 아이들 식사는 저희가 번갈아 챙길게요.\n아무 걱정 마시고 어머님 곁을 지켜 드리세요. 필요한 거 있으면 언제든 연락 주세요. 깊은 위로를 드립니다.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_acquaintance_10",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 멀리 있어서 직접 조문 가지 못하는 게 너무 마음에 걸려요.\n조의금은 총무님께 부탁드렸어요. 마음만이라도 그 자리에 함께하고 싶어요. 삼가 조의를 표합니다.",
+   "topic": "absent",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_acquaintance_11",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 장례 마치시고 조금은 정리가 되셨는지 조심스럽게 안부 여쭤요.\n괜찮으실 때 연락 주세요. 그때 따뜻한 밥 한 끼 같이 해요. 그 전까지는 답장 안 하셔도 돼요.",
+   "topic": "after",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_acquaintance_12",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 단톡방 여러분, 슬픈 소식을 전합니다.\n회원 한 분의 부친께서 별세하셨습니다. 빈소와 발인 일정은 따로 공지하겠습니다. 함께 조문하실 분은 오늘 저녁 7시에 장례식장 앞에서 만나요. 조의금은 모임 회비로도 따로 준비하겠습니다.",
+   "topic": "formal",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_acquaintance_13",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 고인께서\n하늘나라에서\n평안히 쉬시길 기도해요.",
+   "topic": "faith",
+   "order": 8
+  },
+  {
+   "id": "ph_condolence_acquaintance_14",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 상주 노릇에\n많이 지치셨을 거예요.\n잠깐이라도 쉬세요.",
+   "topic": "care",
+   "order": 9
+  },
+  {
+   "id": "ph_condolence_acquaintance_15",
+   "occasion": "condolence",
+   "relation": "acquaintance",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 아버님 소식 듣고 지난 가을 모임 때 직접 키우신 대추를 한 봉지씩 나눠 주시던 모습이 떠올랐어요.\n그 대추 맛을 아직 기억해요. 그렇게 정 많으셨던 분이라 더 마음이 아파요. 삼가 고인의 명복을 빕니다.",
+   "topic": "memory",
+   "order": 6
   },
   {
    "id": "ph_condolence_siblings_01",
@@ -9559,7 +9848,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 갑작스러운 소식에 마음이 무거워요.\n삼가 고인의 명복을 빕니다.",
+   "text": "{name} 형님 상심이\n얼마나 크실지.\n저도 마음이 무너져요.",
+   "topic": "comfort",
    "order": 1
   },
   {
@@ -9569,7 +9859,8 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 경황없을 텐데 몸 상하지 않게 챙겨요.\n곧 갈게요.",
+   "text": "{name} 장례 준비는\n같이 나눠서 해요.\n혼자 하지 마요.",
+   "topic": "help",
    "order": 2
   },
   {
@@ -9579,18 +9870,20 @@
    "tone": "polite",
    "mood": "warm",
    "length": "short",
-   "text": "{name} 깊은 위로를 전해요.\n힘든 일 있으면 언제든 말해요.",
+   "text": "{name} 장례식장에서\n밤새우지 말고\n교대로 쉬어요.",
+   "topic": "care",
    "order": 3
   },
   {
    "id": "ph_condolence_siblings_04",
    "occasion": "condolence",
    "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 깊은 위로를 전해요.\n아이들은 걱정 말고\n잘 모시고 와요.",
-   "order": 4
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 누나, 시아버님 소식 들었어.\n누나가 결혼하고 얼마나 아버님을 따랐는지 알아서 마음이 아프다. 지금 바로 그쪽으로 갈게. 매형 옆에 꼭 있어 줘.",
+   "topic": "comfort",
+   "order": 3
   },
   {
    "id": "ph_condolence_siblings_05",
@@ -9598,19 +9891,21 @@
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
-   "length": "short",
-   "text": "{name} 얼마나 마음 아파요.\n곧 갈게요.\n끼니 거르지 말아요.",
-   "order": 5
+   "length": "medium",
+   "text": "{name} 언니, 장례 치르느라 정말 고생 많았어요.\n이제 집에 오면 더 허전하고 생각이 많이 날 거예요. 이번 주말엔 우리 집에 와서 같이 밥 먹어요. 혼자 있지 말고요.",
+   "topic": "after",
+   "order": 1
   },
   {
    "id": "ph_condolence_siblings_06",
    "occasion": "condolence",
    "relation": "siblings",
-   "tone": "casual",
-   "mood": "friendly",
+   "tone": "polite",
+   "mood": "warm",
    "length": "short",
-   "text": "{name} 많이 힘들지.\n지금 갈게.\n혼자 다 하려고 하지 마.",
-   "order": 8
+   "text": "{name} 멀리 있어서\n바로 못 가 미안해요.\n내일 첫차로 갈게요.",
+   "topic": "absent",
+   "order": 4
   },
   {
    "id": "ph_condolence_siblings_07",
@@ -9618,248 +9913,262 @@
    "relation": "siblings",
    "tone": "polite",
    "mood": "warm",
-   "length": "short",
-   "text": "{name} 사돈어른의 명복을 빕니다.\n얼마나 상심이 클지\n마음이 아파요.",
-   "order": 6
-  },
-  {
-   "id": "ph_condolence_siblings_08",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 애들은 내가 볼게요.\n아무 걱정 말고\n잘 모시고 와요.",
-   "order": 7
-  },
-  {
-   "id": "ph_condolence_siblings_09",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
    "length": "medium",
-   "text": "{name} 갑작스러운 소식에 너무 놀랐어요.\n얼마나 마음이 아플지 짐작도 안 돼요. 아이들은 우리 집에서 데리고 있을 테니 아무 걱정 말고 장례 잘 치러요. 곧 갈게요.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_siblings_10",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 사돈어른의 명복을 빕니다.\n매제가 얼마나 상심이 클지 생각하면 마음이 아파요. 옆에서 많이 다독여 줘요. 필요한 거 있으면 바로 말해요. 우리 식구들도 다 같이 갈게요.",
+   "text": "{name} 사돈어른께서 결혼식 날 우리 부모님 손을 꼭 잡고 '이제 한 식구'라고 하셨던 게 기억나요.\n그 따뜻한 분을 보내 드려야 한다니 마음이 아파요. 삼가 고인의 명복을 빌어요.",
+   "topic": "memory",
    "order": 2
   },
   {
-   "id": "ph_condolence_siblings_11",
+   "id": "ph_condolence_spouse_01",
    "occasion": "condolence",
-   "relation": "siblings",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 아무 말 안 해도 돼.\n오늘은 그냥\n내 옆에 있어.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_spouse_02",
+   "occasion": "condolence",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 장례 절차는\n내가 다 챙길게.\n당신은 아버님 곁에만 있어.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_spouse_03",
+   "occasion": "condolence",
+   "relation": "spouse",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 삼 일 동안\n한숨도 못 잤잖아.\n잠깐이라도 눈 붙여.",
+   "topic": "care",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_spouse_04",
+   "occasion": "condolence",
+   "relation": "spouse",
    "tone": "casual",
    "mood": "friendly",
    "length": "medium",
-   "text": "{name} 많이 힘들지.\n무슨 말을 해야 할지 모르겠어. 부모님 모시고 저녁에 갈게. 그때까지 끼니 거르지 말고, 잠깐이라도 눈 붙여. 혼자 다 하려고 하지 말고.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_siblings_12",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 장례 치르느라 고생 많았어요.\n며칠 동안 제대로 자지도 못했을 텐데 이제 좀 쉬어요. 정리는 천천히 해도 돼요. 반찬 좀 해서 보낼게요. 끼니 꼭 챙겨요.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_siblings_13",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 시아버님 소식 들었어요.\n그동안 병원 오가며 간병하느라 얼마나 애썼는지 알아요. 누구보다 잘 모셨어요. 스스로 탓하지 말고 마음 잘 추스러요. 곧 갈게요.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_siblings_14",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 갑작스러운 소식에 아무 말도 할 수 없었어요.\n지난 명절에 사돈어른께서 우리 아이들한테까지 덕담해 주시며 웃으시던 모습이 아직도 눈에 선해요. 그렇게 정정하시던 분이 이렇게 떠나셨다니 믿기지가 않아요.\n지금은 언니도 형부도 경황이 없을 테니 아이들이랑 집안일은 내가 맡을게요. 아무 걱정 말고 사돈어른 잘 보내 드리는 데만 마음 써요. 장례 끝나고도 한동안은 많이 힘들 거예요. 그때도 언제든 기대요. 내가 늘 옆에 있을게요.",
+   "text": "{name} 여보, 장모님 보내 드리고 당신이 얼마나 무너졌을지 알아.\n나한테는 괜찮은 척 안 해도 돼. 울고 싶으면 울어. 아이들은 내가 챙길게. 우리 같이 천천히 견디자.",
+   "topic": "comfort",
    "order": 1
   },
   {
-   "id": "ph_condolence_siblings_15",
+   "id": "ph_condolence_spouse_05",
    "occasion": "condolence",
-   "relation": "siblings",
+   "relation": "spouse",
    "tone": "casual",
    "mood": "friendly",
-   "length": "long",
-   "text": "{name} 소식 듣고 바로 출발했어. 금방 도착해.\n장인어른 오래 편찮으셨던 거 알면서도 이렇게 빨리 가실 줄은 몰랐다. 너도 그동안 처가랑 집 오가면서 정말 고생 많았어. 제수씨는 지금 많이 힘들 테니까 네가 옆에서 잘 챙겨 줘.\n손님 맞는 거나 장례식장 일은 내가 도울게. 너는 제수씨 곁에만 있어. 우리 형제가 이럴 때 서로 기대라고 있는 거잖아. 장례 끝나면 같이 밥이라도 제대로 먹자. 조금만 더 버텨.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_siblings_16",
-   "occasion": "condolence",
-   "relation": "siblings",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 삼가 사돈어른의 명복을 빌어요.\n결혼식 날 처음 뵈었을 때 우리 집안 사람들 한 명 한 명 손을 잡아 주시던 따뜻한 모습이 아직도 기억나요. 그런 분이 이렇게 떠나셨다니 마음이 너무 아파요.\n지금 매제도 많이 힘들 텐데, 옆에서 묵묵히 곁을 지켜 줘요. 위로한다고 이것저것 말하는 것보다 그냥 같이 있어 주는 게 더 힘이 될 거예요. 아이들은 우리가 데리고 있을게요. 필요한 거 있으면 밤이든 새벽이든 연락해요.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_acquaintance_01",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "formal",
-   "mood": "respectful",
    "length": "short",
-   "text": "{name} 삼가 고인의 명복을 빕니다.\n깊은 위로를 전합니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_acquaintance_02",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 슬픈 소식에 마음이 아픕니다.\n부디 마음 잘 추스르시길 바랍니다.",
-   "order": 6
-  },
-  {
-   "id": "ph_condolence_acquaintance_03",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "formal",
-   "mood": "respectful",
-   "length": "short",
-   "text": "{name} 찾아뵙지 못해 글로 대신합니다.\n삼가 조의를 표합니다.",
-   "order": 7
-  },
-  {
-   "id": "ph_condolence_acquaintance_04",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 깊은 위로를 드립니다.\n경황없으실 텐데\n몸 상하지 않게 챙기세요.",
-   "order": 1
-  },
-  {
-   "id": "ph_condolence_acquaintance_05",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 얼마나 마음 아프실지요.\n삼가 조의를 표합니다.",
-   "order": 2
-  },
-  {
-   "id": "ph_condolence_acquaintance_06",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 소식 듣고\n마음이 무거워요.\n깊은 위로를 드립니다.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_acquaintance_07",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "short",
-   "text": "{name} 필요한 일 있으면\n언제든 말씀하세요.\n깊은 위로를 드립니다.",
+   "text": "{name} 장례 끝나고 처음 맞는 주말이네.\n아버님 생각나서 힘들면 우리 같이 산소에 다녀오자. 당신이 좋아하던 아버님 막걸리도 한 병 챙겨 가자.",
+   "topic": "after",
    "order": 4
   },
   {
-   "id": "ph_condolence_acquaintance_08",
+   "id": "ph_condolence_spouse_06",
    "occasion": "condolence",
-   "relation": "acquaintance",
+   "relation": "spouse",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 어머님이 저한테\n처음 해 주셨던 갈비찜,\n평생 잊지 못할 거예요.",
+   "topic": "memory",
+   "order": 5
+  },
+  {
+   "id": "ph_condolence_parents_01",
+   "occasion": "condolence",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마, 이모 소식 들었어요.\n얼마나 마음 아프세요.\n바로 갈게요.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_parents_02",
+   "occasion": "condolence",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아빠, 친구분 보내 드리고 많이 허전하시죠.\n장례식장에서 밤새우지 마시고 꼭 들어와서 주무세요. 내일 제가 모시러 갈게요.",
+   "topic": "care",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_parents_03",
+   "occasion": "condolence",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 외삼촌 장례 일은\n제가 같이 챙길게요.\n엄마는 쉬세요.",
+   "topic": "help",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_parents_04",
+   "occasion": "condolence",
+   "relation": "parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 엄마, 큰아버지 장례 마치고 많이 지치셨죠.\n오늘은 아무것도 하지 마시고 푹 쉬세요. 저녁은 제가 사 갈게요. 아빠도 같이 드세요.",
+   "topic": "after",
+   "order": 4
+  },
+  {
+   "id": "ph_condolence_wife_parents_01",
+   "occasion": "condolence",
+   "relation": "wife_parents",
    "tone": "formal",
    "mood": "respectful",
    "length": "short",
    "text": "{name} 삼가 고인의\n명복을 빕니다.\n깊은 위로를 드립니다.",
-   "order": 8
-  },
-  {
-   "id": "ph_condolence_acquaintance_09",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 갑작스러운 소식에 마음이 무겁습니다.\n모임 사람들 모두 함께 슬퍼하고 있어요. 경황없으실 텐데 몸 상하지 않게 잘 챙기세요. 삼가 고인의 명복을 빕니다.",
+   "topic": "formal",
    "order": 1
   },
   {
-   "id": "ph_condolence_acquaintance_10",
+   "id": "ph_condolence_wife_parents_02",
    "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 깊은 위로를 드립니다.\n직접 찾아뵙지 못해 죄송한 마음에 글로 먼저 인사드려요. 아이들 등하원이나 식사처럼 도울 수 있는 일이 있으면 부담 갖지 말고 말씀해 주세요.",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 장례 기간 동안\n필요한 일은\n제가 다 하겠습니다.",
+   "topic": "help",
    "order": 2
   },
   {
-   "id": "ph_condolence_acquaintance_11",
+   "id": "ph_condolence_wife_parents_03",
    "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 삼가 조의를 표합니다.\n지난 모임 때 어머님 건강 이야기를 하시며 걱정하시던 모습이 떠올라 마음이 더 아파요. 그동안 정말 애 많이 쓰셨어요. 부디 마음 잘 추스르세요.",
-   "order": 3
-  },
-  {
-   "id": "ph_condolence_acquaintance_12",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "medium",
-   "text": "{name} 장례 치르시느라 많이 힘드셨죠.\n이제 조금이라도 쉬셨으면 좋겠어요. 반찬 조금 챙겨서 문 앞에 두고 갈게요. 마음 정리되시면 그때 천천히 연락 주세요.",
-   "order": 4
-  },
-  {
-   "id": "ph_condolence_acquaintance_13",
-   "occasion": "condolence",
-   "relation": "acquaintance",
+   "relation": "wife_parents",
    "tone": "formal",
    "mood": "respectful",
    "length": "medium",
-   "text": "{name} 부고를 듣고 깊은 슬픔을 느낍니다.\n멀리 있어 직접 조문하지 못하는 아쉬움을 글로 대신합니다. 삼가 고인의 명복을 빌며 유가족분들께 깊은 위로를 전합니다.",
-   "order": 5
-  },
-  {
-   "id": "ph_condolence_acquaintance_14",
-   "occasion": "condolence",
-   "relation": "acquaintance",
-   "tone": "polite",
-   "mood": "warm",
-   "length": "long",
-   "text": "{name} 갑작스러운 소식을 듣고 한동안 아무 말도 할 수 없었어요.\n모임에서 늘 부모님 이야기를 하시며 다정하게 웃으시던 모습이 떠올라 마음이 더 무거워요. 그만큼 사랑하셨던 분을 보내 드리는 마음이 얼마나 아프실지 감히 짐작조차 되지 않아요.\n지금은 어떤 말도 위로가 되기 어렵다는 걸 알아요. 그래도 혼자가 아니라는 것만은 꼭 전하고 싶었어요. 장례 끝나고 마음이 조금 정리되시면 그때 차 한잔하면서 천천히 이야기 나눠요. 삼가 고인의 명복을 빕니다.",
+   "text": "{name} 장모님, 외할머님을 보내 드리는 마음이 얼마나 아프실지 감히 짐작이 되지 않습니다.\n장례 기간 동안 제가 곁에서 필요한 일을 챙기겠습니다. 부디 건강 상하지 않으시길 바랍니다.",
+   "topic": "comfort",
    "order": 1
   },
   {
-   "id": "ph_condolence_acquaintance_15",
+   "id": "ph_condolence_wife_parents_04",
    "occasion": "condolence",
-   "relation": "acquaintance",
+   "relation": "wife_parents",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 장인어른, 많이 지치셨을 텐데\n잠깐이라도\n쉬셨으면 합니다.",
+   "topic": "care",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_husband_parents_01",
+   "occasion": "condolence",
+   "relation": "husband_parents",
    "tone": "polite",
    "mood": "warm",
-   "length": "long",
-   "text": "{name} 깊은 위로를 드립니다.\n오랫동안 간병하시면서도 모임에서는 늘 밝은 얼굴로 다른 사람들을 먼저 챙기셨잖아요. 그 뒤에서 얼마나 많은 밤을 지새우셨을지 생각하면 마음이 아파요. 정말 최선을 다하셨어요.\n이제는 스스로를 탓하지 마시고 충분히 슬퍼하셔도 괜찮아요. 아이들 챙기는 일이나 식사는 모임 사람들이 돌아가며 도울게요. 부담 갖지 마시고 필요한 것 있으면 언제든 편하게 말씀해 주세요. 늘 곁에 있을게요.",
+   "length": "short",
+   "text": "{name} 삼가 고인의\n명복을 빕니다.\n마음 깊이 위로드려요.",
+   "topic": "formal",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_husband_parents_02",
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 장례 음식이며 손님맞이는\n제가 챙길게요.\n어머님은 쉬세요.",
+   "topic": "help",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_husband_parents_03",
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "medium",
+   "text": "{name} 어머님, 큰외삼촌 소식 듣고 너무 마음이 아팠어요.\n어머님께 어떤 오빠셨는지 늘 들어서 알기에 더 그래요. 지금 아범이랑 같이 가고 있어요. 조금만 기다리세요.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_husband_parents_04",
+   "occasion": "condolence",
+   "relation": "husband_parents",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 아버님, 장례 치르시느라\n많이 지치셨죠.\n식사 꼭 하세요.",
+   "topic": "care",
+   "order": 3
+  },
+  {
+   "id": "ph_condolence_kids_teacher_01",
+   "occasion": "condolence",
+   "relation": "kids_teacher",
+   "tone": "formal",
+   "mood": "respectful",
+   "length": "short",
+   "text": "{name} 슬픈 소식을 들었습니다.\n삼가 고인의\n명복을 빕니다.",
+   "topic": "formal",
+   "order": 2
+  },
+  {
+   "id": "ph_condolence_kids_teacher_02",
+   "occasion": "condolence",
+   "relation": "kids_teacher",
+   "tone": "polite",
+   "mood": "warm",
+   "length": "short",
+   "text": "{name} 상심이 크실 텐데\n아이들 걱정은 마시고\n마음 추스르세요.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_children_01",
+   "occasion": "condolence",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "short",
+   "text": "{name} 할아버지 보내 드리고\n많이 슬프지.\n엄마도 그래. 같이 울자.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_children_02",
+   "occasion": "condolence",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 우리 딸, 친구 소식 듣고 많이 놀랐지.\n지금은 아무것도 하기 싫을 거야. 그래도 돼. 혼자 있지 말고 엄마한테 와. 무슨 말을 안 해도 옆에 있을게.",
+   "topic": "comfort",
+   "order": 1
+  },
+  {
+   "id": "ph_condolence_children_03",
+   "occasion": "condolence",
+   "relation": "children",
+   "tone": "casual",
+   "mood": "friendly",
+   "length": "medium",
+   "text": "{name} 사돈어른 장례 소식 들었다.\n사위가 많이 힘들 텐데 네가 옆에서 잘 챙겨 줘. 아이들은 엄마 아빠가 봐줄 테니 걱정 말고. 장례식장에는 내일 아침 일찍 가마.",
+   "topic": "help",
    "order": 2
   },
   {
