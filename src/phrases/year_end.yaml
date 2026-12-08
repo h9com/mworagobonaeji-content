@@ -85,7 +85,7 @@ phrases:
   - { r: boss, t: party, s: "송년회에서 해 주신 | 말씀 오래 | 기억하겠습니다." }
   # 동료·후배 10
   - { r: coworker, t: rest, s: "올 한 해 | 진짜 | 고생했어요." }
-  - { r: coworker, t: thanks, s: "옆자리에 | 당신이 있어서 | 든든했어요." }
+  - { r: coworker, t: thanks, s: "옆자리에 | 같이 있어 줘서 | 든든했어요." }
   - { r: coworker, t: party, s: "송년회 | 끝나고 | 조심히 가요." }
   - { r: coworker, t: next, s: "내년엔 | 야근 반만 | 하기로 해요." }
   - { r: coworker, t: work, s: "연말 정산까지 | 같이 버텨서 | 고마웠어요." }
