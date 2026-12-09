@@ -7,43 +7,66 @@
 <style>
   body { font-family: system-ui, "Noto Sans KR", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.7; font-size: 18px; color: #221A14; background: #FFF8EF; }
   h1 { font-size: 26px; } h2 { font-size: 21px; margin-top: 32px; }
-  td, th { border: 1px solid #E6D9C8; padding: 8px; vertical-align: top; } table { border-collapse: collapse; width: 100%; }
+  td, th { border: 1px solid #E6D9C8; padding: 8px; vertical-align: top; text-align: left; } table { border-collapse: collapse; width: 100%; font-size: 16px; }
 </style>
 </head>
 <body>
 <h1>뭐라고보내지 개인정보처리방침</h1>
-<p>시행일: (출시일 입력)</p>
+<p>시행일: 2026년 12월 9일</p>
 
-<p>"뭐라고보내지"(이하 앱)는 회원가입이 없고, 개발자가 운영하는 서버가 없습니다. 앱에 입력한 이름과 즐겨찾기는 이용자의 휴대전화에만 저장되며 개발자에게 전송되지 않습니다.</p>
+<p>"뭐라고보내지"(이하 앱)는 회원가입 없이 쓰는 인사 카드 앱입니다. 앱에 입력한 이름과 즐겨찾기 같은 정보는 이용자의 휴대전화에만 저장합니다. 다만 AI 문구 만들기와 광고를 위해 아래와 같이 최소한의 정보를 처리합니다.</p>
 
 <h2>1. 휴대전화에만 저장하는 정보</h2>
 <ul>
-  <li>보내는 사람 이름, 받는 분 호칭(예: 어머니), 자주 보내는 관계 종류, 즐겨찾기, 알림 시각·글씨 크기 설정</li>
-  <li>이 정보는 기기 밖으로 나가지 않으며, 휴대전화 백업에서도 제외합니다. 앱을 삭제하면 함께 지워집니다.</li>
+  <li>보내는 사람 이름, 받는 분 호칭(예: 어머니), 내 기념일, 즐겨찾기, 알림 시각·글씨 크기 같은 설정</li>
+  <li>이 정보는 개발자에게 전송하지 않으며, 휴대전화 백업에서도 제외합니다. 앱을 삭제하면 함께 지워집니다.</li>
   <li>연락처, 문자, 사진첩은 읽지 않습니다. 카드를 보낼 때는 이용자가 직접 고른 앱(카카오톡, 문자 등)으로 넘길 뿐입니다.</li>
 </ul>
 
-<h2>2. 외부 서비스가 수집하는 정보</h2>
+<h2>2. AI 문구 만들기 (선택 기능)</h2>
+<p>AI 문구 만들기를 쓸 때만 아래 정보가 처리됩니다. 쓰지 않으면 전송되지 않습니다.</p>
 <table>
-  <tr><th>서비스</th><th>수집 항목</th><th>목적</th></tr>
-  <tr><td>Google AdMob</td><td>광고 ID, 기기 정보, 대략적인 위치(IP 기반), 광고 상호작용</td><td>광고 표시와 광고 성과 측정</td></tr>
-  <tr><td>Google Firebase Analytics</td><td>앱 사용 기록(화면 이동 등), 기기 정보, Firebase 설치 ID</td><td>앱 개선을 위한 통계</td></tr>
-  <tr><td>Google Firebase Crashlytics</td><td>앱 오류 기록, 기기 정보</td><td>오류 수정</td></tr>
-  <tr><td>Firebase Cloud Messaging</td><td>알림 수신용 토큰</td><td>공지 알림 발송</td></tr>
+  <tr><th>항목</th><th>목적</th><th>보관</th></tr>
+  <tr><td>이용자가 입력한 요청 문장, 다듬을 문구, 관계·날 종류</td><td>Google Gemini API로 문구를 만들기 위해 서버 함수(Google Cloud, 서울 리전)를 거쳐 전달</td><td>저장하지 않음 (문구를 만든 뒤 버림)</td></tr>
+  <tr><td>익명 사용자 ID(Firebase 익명 인증), 사용 횟수·크레딧, 사용 일시</td><td>하루 이용 한도 관리, 부정 사용 방지</td><td>사용 기록은 30일 뒤 자동 삭제</td></tr>
+  <tr><td>이용자가 신고한 AI 문구와 신고 이유</td><td>부적절한 AI 결과 개선</td><td>90일 뒤 자동 삭제</td></tr>
+  <tr><td>보상형 광고 시청 확인 기록</td><td>광고 시청 보상(크레딧) 지급 확인</td><td>7일 뒤 자동 삭제</td></tr>
 </table>
-<p>위 정보의 처리는 Google의 개인정보처리방침(https://policies.google.com/privacy)을 따릅니다. 휴대전화 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.</p>
+<p>익명 ID는 이름, 전화번호, 이메일과 연결되지 않습니다. 요청 문장에 실명 등 개인정보를 넣지 않기를 권합니다. 앱 위·변조를 막기 위해 Firebase App Check(Google Play Integrity)가 기기 무결성을 확인합니다.</p>
 
-<h2>3. 콘텐츠 내려받기</h2>
-<p>앱은 새 인사 그림과 문구를 GitHub Pages(GitHub, Inc.)에서 내려받습니다. 이때 일반적인 웹 접속과 같이 IP 주소 등이 GitHub 서버 기록에 남을 수 있으며, 개발자는 이 기록을 받지 않습니다.</p>
+<h2>3. 외부 서비스가 처리하는 정보</h2>
+<table>
+  <tr><th>서비스(제공자)</th><th>처리 항목</th><th>목적</th></tr>
+  <tr><td>Google AdMob (Google LLC)</td><td>광고 ID, 앱 세트 ID, IP 주소(대략적 위치 추정), 광고 노출·클릭 기록, 오류 등 진단 정보</td><td>광고 표시, 광고 성과 측정, 부정 클릭 방지</td></tr>
+  <tr><td>Google Firebase (Google LLC)</td><td>익명 사용자 ID, 기기 무결성 확인 결과, 위 2번의 AI 관련 정보</td><td>AI 기능 제공, 보안</td></tr>
+  <tr><td>Google Gemini API (Google LLC)</td><td>AI 요청 문장</td><td>문구 생성</td></tr>
+</table>
+<p>위 정보의 처리는 Google 개인정보처리방침(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)도 함께 따릅니다. 처음 실행 때 광고 동의 화면이 나오는 지역에서는 맞춤 광고 동의 여부를 고를 수 있고, 휴대전화 설정 › Google › 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+<p>앱은 분석 도구(Google Analytics 등)나 오류 수집 도구를 쓰지 않으며, 개인정보를 판매하지 않습니다.</p>
 
-<h2>4. 아동</h2>
+<h2>4. 음성 입력</h2>
+<p>검색창의 마이크 버튼을 누르면 휴대전화의 음성 인식 서비스(예: Google 앱)가 말을 글자로 바꿉니다. 앱은 녹음 파일을 받거나 저장하지 않고, 바뀐 글자만 검색에 씁니다. 마이크 권한은 버튼을 누를 때만 묻습니다.</p>
+
+<h2>5. 콘텐츠 내려받기</h2>
+<p>앱은 새 인사 그림과 문구를 GitHub Pages(GitHub, Inc.)에서 내려받습니다. 일반적인 웹 접속과 같이 IP 주소 등이 GitHub 서버 기록에 남을 수 있으며, 개발자는 이 기록을 받지 않습니다.</p>
+
+<h2>6. 국외 이전</h2>
+<p>광고와 AI 기능 제공을 위해 위 3번의 정보가 Google LLC(미국 등 Google 데이터센터 소재 국가)로 앱 사용 시점에 네트워크로 전송될 수 있습니다. 모든 전송은 암호화(TLS)됩니다. AI 기능을 쓰지 않거나 맞춤 광고를 끄면 전송 범위가 줄어듭니다.</p>
+
+<h2>7. 이용자의 권리와 삭제</h2>
+<ul>
+  <li>휴대전화에 저장된 정보는 앱을 삭제하면 모두 지워집니다.</li>
+  <li>서버에 남는 AI 사용 기록은 익명 ID로만 저장되며 위 기간이 지나면 자동 삭제됩니다. 더 빨리 지우기를 원하면 아래 문의처로 알려 주세요.</li>
+</ul>
+
+<h2>8. 아동</h2>
 <p>앱은 만 18세 이상을 대상으로 하며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 
-<h2>5. 출처</h2>
+<h2>9. 출처</h2>
 <p>명절·기념일·절기 날짜는 한국천문연구원 특일 정보(공공데이터포털)를 이용합니다.</p>
 
-<h2>6. 문의</h2>
-<p>개인정보 관련 문의: (문의 이메일 입력)</p>
+<h2>10. 문의</h2>
+<p>개인정보 보호 책임자·문의: (문의 이메일 입력)</p>
 <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
 </body>
 </html>
