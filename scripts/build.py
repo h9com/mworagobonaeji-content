@@ -225,6 +225,11 @@ def main() -> int:
     calendars = []
     (out / "calendar").mkdir(parents=True, exist_ok=True)
     for f in sorted((src / "calendar").glob("*.json")):
+        # 설·추석은 본날 하루에만 occasion이 있어야 한다 (연휴 사흘에 다 붙으면 앱 D-day·알림이 하루 일찍 나온다)
+        cal_days = json.loads(f.read_text(encoding="utf-8"))["days"]
+        for occasion in ("seollal", "chuseok"):
+            dates = [d["date"] for d in cal_days if d["occasion"] == occasion]
+            if len(dates) != 1: raise BuildError(f"calendar/{f.name}: {occasion}은 본날 하루만 있어야 함 {dates}")
         shutil.copyfile(f, out / "calendar" / f.name)
         calendars.append({"year": int(f.stem), "url": f"calendar/{f.name}", "sha256": hashlib.sha256(f.read_bytes()).hexdigest()})
     lunar = None

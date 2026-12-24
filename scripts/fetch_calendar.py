@@ -61,6 +61,19 @@ def call(op: str, key: str, year: int, month: int) -> list[dict]:
     return items if isinstance(items, list) else [items]
 
 
+# 천문연은 설·추석 연휴 사흘에 모두 같은 이름("설날"·"추석")을 준다. 앱은 occasion이 붙은 날을 명절 당일로 보고
+# D-day와 알림을 계산하므로, 가운데 날(본날)에만 occasion을 남긴다. 앞뒤 날도 쉬는 날(isHoliday)로는 그대로 둔다.
+THREE_DAY_HOLIDAYS = ("seollal", "chuseok")
+
+
+def keep_main_day(days: list[dict]) -> None:
+    for occasion in THREE_DAY_HOLIDAYS:
+        run = sorted((d for d in days if d["occasion"] == occasion), key=lambda d: d["date"])
+        if len(run) != 3:
+            raise RuntimeError(f"{occasion}: 연휴가 사흘이 아님 {[d['date'] for d in run]}. 응답을 확인하세요.")
+        run[0]["occasion"] = run[2]["occasion"] = None
+
+
 def fetch_year(key: str, year: int) -> dict:
     days: dict[tuple[str, str], dict] = {}
     for kind, op in OPERATIONS.items():
@@ -78,6 +91,7 @@ def fetch_year(key: str, year: int) -> dict:
                     entry["isHoliday"] = True
             time.sleep(0.1)
     ordered = sorted(days.values(), key=lambda d: (d["date"], d["name"]))
+    keep_main_day(ordered)
     return {"year": year, "source": "한국천문연구원 특일 정보 (공공데이터포털)", "days": ordered}
 
 
