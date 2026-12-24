@@ -35,7 +35,7 @@
    "name": "설날",
    "kind": "holiday",
    "isHoliday": true,
-   "occasion": "seollal"
+   "occasion": null
   },
   {
    "date": "2027-02-07",
@@ -49,7 +49,7 @@
    "name": "설날",
    "kind": "holiday",
    "isHoliday": true,
-   "occasion": "seollal"
+   "occasion": null
   },
   {
    "date": "2027-02-09",
@@ -833,7 +833,7 @@
    "name": "추석",
    "kind": "holiday",
    "isHoliday": true,
-   "occasion": "chuseok"
+   "occasion": null
   },
   {
    "date": "2027-09-15",
@@ -847,7 +847,7 @@
    "name": "추석",
    "kind": "holiday",
    "isHoliday": true,
-   "occasion": "chuseok"
+   "occasion": null
   },
   {
    "date": "2027-09-18",
