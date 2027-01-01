@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "src" / "images"
 STYLES = {"jeongmul", "drawn", "flower", "hanji"}
 HOLIDAYS = {"seol", "chuseok", "xmas", "yearend", "newyear", "dongji"}
-LISTS = ["final-image-list.csv", "winter-season-images.csv", "occasion-images.csv"]
+LISTS = ["final-image-list.csv", "winter-season-images.csv", "occasion-images.csv", "seol-sheep-2027-images.csv"]
 HOLIDAY_TAGS = {"seol": "seollal", "chuseok": "chuseok", "xmas": "christmas", "yearend": "year_end", "newyear": "new_year", "dongji": "dongji"}
 # today-<키>-... 파일의 태그 (오늘의 카드 기본 문구 고르기용)
 KEY_TAGS = {"mon": ["monday"], "tue": ["tuesday"], "wed": ["wednesday"], "thu": ["thursday"], "fri": ["friday"],
@@ -49,12 +49,18 @@ OBJECT_TAGS = {
     "ricecake": ["cake", "birthday", "celebrate"], "bouquet": ["bouquet", "flower", "celebrate"],
     "letter": ["letter", "thanks"], "window": ["comfort", "tea"], "sprout": ["sprout", "sunrise", "plant"],
     "twocoffee": ["welcome", "coffee", "flower"], "home": ["home"],
+    # 2027 양띠·설날 배경(seol-sheep-2027-images.csv, 2027-01-01). 양 그림은 아래 object_tags에서 sheep 태그를 붙인다.
+    "yugitteokguk": ["tteokguk"], "claytteokguk": ["tteokguk"], "twopouches": ["lucky_pouch"], "claypouch": ["lucky_pouch"],
+    "redbojagi": ["gift"], "sunrise": ["sunrise"], "flatsunrise": ["sunrise"], "sunrisesea": ["sunrise"],
+    "papermoon": ["full_moon"], "nighthanok": ["full_moon", "snow"], "moonplum": ["full_moon", "snow"], "hanokroof": ["snow"],
+    "tangerine": ["fruit"], "retrotangerine": ["fruit"], "tangerinebasket": ["fruit"], "yugifruit": ["fruit"],
+    "minhwapeony": ["flower"], "inkplum": ["flower"], "goldplum": ["flower"],
 }
 
 def object_tags(file):
     parts = file.removesuffix("-01").split("-")[2:]
     if file.startswith("home-"): parts = parts + ["home"]  # <묶음>-<계열|요일>-<소재...>
-    out = []
+    out = ["sheep"] if file.startswith(("sheep-", "redsheep-")) else []  # 2027 양띠 해 한정 배경
     for p in parts:
         for tag in OBJECT_TAGS.get(p, []):
             if tag not in out: out.append(tag)
@@ -183,6 +189,7 @@ def main():
     meta = []
     for r in rows:
         png = OUT / f"{r['file']}.png"
+        if (OUT / f"{r['file']}.jpg").exists(): png = OUT / f"{r['file']}.jpg"  # 생성 원본이 JPG인 장은 그대로 둔다
         if not png.exists():
             png.write_bytes(placeholder_png(r))
             ph[r["file"]] = sha256(png)
