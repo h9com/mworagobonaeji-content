@@ -66,8 +66,31 @@ def fit_card(im: Image.Image) -> Image.Image | None:
     return None
 
 
+def with_search_words(sub: list, tag_words: dict, extra: list, where: str, errors: list[str]) -> list:
+    """영어 태그 뒤에 한글 검색 낱말을 붙인다. 순서: 원래 태그 그대로, 그 뒤에 한글 (앱이 첫 태그를 이름으로 쓴다)."""
+    words = []
+    for tag in sub:
+        if tag_words and tag not in tag_words:
+            errors.append(f"{where}: 태그 '{tag}'의 한글 검색 낱말이 search-words.yaml tags에 없음 (필요 없으면 []로)")
+        words += tag_words.get(tag) or []
+    words += extra
+    out = list(sub)
+    for w in words:
+        if w not in out:
+            out.append(str(w))
+    return out
+
+
 def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
     meta = load_yaml(src / "images.yaml").get("images", [])
+    # 배경 검색용 한글 낱말 (src/images/search-words.yaml). 앱은 sub에 검색어가 들어 있는지만 본다.
+    sw_path = src / "images" / "search-words.yaml"
+    sw = load_yaml(sw_path) if sw_path.is_file() else {}
+    tag_words, image_words = sw.get("tags") or {}, sw.get("images") or {}
+    known_ids = {str(m.get("id")) for m in meta}
+    for iid in image_words:
+        if iid not in known_ids:
+            errors.append(f"search-words.yaml: 배경 {iid}가 images.yaml에 없음")
     result: dict[str, dict] = {}
     for m in meta:
         iid = m.get("id")
@@ -123,7 +146,7 @@ def build_images(src: Path, out: Path, errors: list[str]) -> dict[str, dict]:
             "textTone": tone,
             "shadow": bool(m.get("shadow", False)),
             "style": style,
-            "sub": m.get("sub") or [],
+            "sub": with_search_words(m.get("sub") or [], tag_words, image_words.get(iid) or [], where, errors),
         }
         if m.get("holiday"):
             result[iid]["holiday"] = m["holiday"]
