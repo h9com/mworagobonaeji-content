@@ -50,7 +50,7 @@ OBJECT_TAGS = {
     "letter": ["letter", "thanks"], "window": ["comfort", "tea"], "sprout": ["sprout", "sunrise", "plant"],
     "twocoffee": ["welcome", "coffee", "flower"], "home": ["home"],
     # 2027 양띠·설날 배경(seol-sheep-2027-images.csv, 2027-01-01). 양 그림은 아래 object_tags에서 sheep 태그를 붙인다.
-    "yugitteokguk": ["tteokguk"], "claytteokguk": ["tteokguk"], "twopouches": ["lucky_pouch"], "claypouch": ["lucky_pouch"],
+    "yugitteokguk": ["tteokguk"], "claytteokguk": ["tteokguk"], "claypouch": ["lucky_pouch"],
     "redbojagi": ["gift"], "sunrise": ["sunrise"], "flatsunrise": ["sunrise"], "sunrisesea": ["sunrise"],
     "papermoon": ["full_moon"], "nighthanok": ["full_moon", "snow"], "moonplum": ["full_moon", "snow"], "hanokroof": ["snow"],
     "tangerine": ["fruit"], "retrotangerine": ["fruit"], "tangerinebasket": ["fruit"], "yugifruit": ["fruit"],
